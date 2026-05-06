@@ -1,0 +1,132 @@
+[
+  {
+    "startupQuery": "Base44",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 623.1,
+    "avgPostComments": 169.4,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 2835
+  },
+  {
+    "startupQuery": "Bolt",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 26619.5,
+    "avgPostComments": 1175,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 55655
+  },
+  {
+    "startupQuery": "Builder.ai",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 5774.4,
+    "avgPostComments": 754.6,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 20426
+  },
+  {
+    "startupQuery": "Flexity",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 530.6,
+    "avgPostComments": 96.5,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 1339
+  },
+  {
+    "startupQuery": "FlutterFlow",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 1715.6,
+    "avgPostComments": 156.1,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 2981
+  },
+  {
+    "startupQuery": "Glide",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 1315.7,
+    "avgPostComments": 148,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 2441
+  },
+  {
+    "startupQuery": "Kilo",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 3088.9,
+    "avgPostComments": 507.5,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 19009
+  },
+  {
+    "startupQuery": "Lovable",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 23490.5,
+    "avgPostComments": 820.4,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 54462
+  },
+  {
+    "startupQuery": "OnSpace",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 77792.3,
+    "avgPostComments": 1553.8,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 108190
+  },
+  {
+    "startupQuery": "Replit",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 4321.6,
+    "avgPostComments": 340.9,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 12108
+  },
+  {
+    "startupQuery": "Softr",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 697.7,
+    "avgPostComments": 52.6,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 3519
+  },
+  {
+    "startupQuery": "Thunkable",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 31.3,
+    "avgPostComments": 17.9,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 143
+  },
+  {
+    "startupQuery": "v0",
+    "records": 10,
+    "posts": 10,
+    "comments": 0,
+    "avgPostUpVotes": 462.7,
+    "avgPostComments": 91,
+    "avgCommentUpVotes": null,
+    "maxPostUpVotes": 936
+  }
+]

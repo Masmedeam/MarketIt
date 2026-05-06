@@ -1,0 +1,164 @@
+[{
+  "url": "https://lovable.dev/pricing",
+  "crawl": {
+    "loadedUrl": "https://lovable.dev/pricing",
+    "loadedTime": "2026-05-06T19:00:22.391Z",
+    "referrerUrl": "https://lovable.dev/pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://lovable.dev/pricing",
+    "title": "Lovable Pricing",
+    "description": "Compare Lovable's transparent pricing plans for individuals and teams. Choose the right option to build apps, internal tools, and prototypes faster.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Lovable Pricing"
+      },
+      {
+        "property": "og:description",
+        "content": "Compare Lovable's transparent pricing plans for individuals and teams. Choose the right option to build apps, internal tools, and prototypes faster."
+      },
+      {
+        "property": "og:site_name",
+        "content": "Lovable"
+      },
+      {
+        "property": "og:locale",
+        "content": "en"
+      },
+      {
+        "property": "og:image",
+        "content": "https://lovable.dev/img/opengraph-image.png"
+      },
+      {
+        "property": "og:locale:alternate",
+        "content": "pt-BR"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Lovable",
+        "url": "https://lovable.dev",
+        "description": "Lovable is your superhuman full stack engineer. Chat with AI to build web apps. Sync with GitHub. One-click deploy."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Lovable and how does it work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lovable is an AI software engineer, which enables anyone to build for the web. Simply chat to instantly build websites and web apps, with no technical knowledge needed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the free plan include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the free plan, you get 5 credits per day, with a total limit of 30 credits per month. Example: If you use all 5 credits every day for 6 days (30 credits total), you'll reach the monthly limit and won't be able to use any more credits until it resets at the end of the 1-month period."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a credit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Credits are used when sending messages in Lovable. Pricing varies by mode: Default Mode: credits vary based on task complexity. Plan Mode: 1 credit per message. Agent is now the default mode (as of July 23, 2025) — replacing the legacy mode. With this change, credit usage now reflects the actual complexity of each task, rather than a flat rate of one credit per message. Read more here In most cases, this is now more affordable: Many actions will cost less than 1 credit Edits are more precise and get more done per message Here are some example prompts and their cost: \"Make the button gray\" — Updates the button styles (0.50 credits). \"Remove the footer\" — Removes the footer component (0.90 credits). \"Add authentication with sign up and login\" — Adds authentication pages and logic, updates routes (1.20 credits). \"Build me a landing page, use images\" — Creates a landing page with 3 generated images, theme, and 5 sections (1.70 credits). You can see the cost of each message in the message history by hovering over the three dots of an message."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What tech stacks does Lovable know?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lovable builds front-end using React, Tailwind & Vite, and can connect to OpenAPI backends. Support for data persistence and authentication is in alpha, using Supabase. Learn more."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who owns the projects and code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You do. You can collaborate at source or check out your changes using GitHub. Learn more."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free users can start public projects, and have a limited number of AI credits. Paid users can create private projects and have more AI credits. Learn more."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does pricing for Lovable Cloud + AI work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All plans include free usage: $25 of Cloud usage plus $1 of AI usage. Paid plans can add funds for additional usage-based billing beyond the included amounts. This is a temporary offering until the end of May 2026 as we refine our pricing model. More information in our docs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer a student discount?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we offer a student discount for students with a valid student email. You can read more and claim your discount on lovable.dev/students. Make sure you are logged in with your university email address."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I find out more?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Join the community on Discord or read up more on our documentation."
+            }
+          }
+        ]
+      }
+    ],
+    "headers": {
+      "date": "Wed, 06 May 2026 19:00:21 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "cf-ray": "9f7a3a330d85aaae-YYZ",
+      "cf-cache-status": "DYNAMIC",
+      "age": "0",
+      "cache-control": "private, no-cache, no-store, max-age=0, must-revalidate",
+      "content-encoding": "br",
+      "link": "</>; rel=preconnect; crossorigin=\"\", </_next/static/chunks/0ud~1n~6.2uy9.css?dpl=a1-f5814ed31bb4cef2106bf3b1c62a6>; rel=preload; as=\"style\"; nonce=\"gPwDD85BR1HbuGz9qobIdg==\", </_next/static/chunks/12i4uzg8o~jud.css?dpl=a1-f5814ed31bb4cef2106bf3b1c62a6>; rel=preload; as=\"style\"; nonce=\"gPwDD85BR1HbuGz9qobIdg==\"",
+      "server": "cloudflare",
+      "x-powered-by": "Next.js",
+      "strict-transport-security": "max-age=63072000",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, accept-encoding",
+      "content-security-policy": "object-src 'none'; base-uri 'self'; script-src 'nonce-gPwDD85BR1HbuGz9qobIdg==' 'strict-dynamic' 'wasm-unsafe-eval' 'self' 'report-sample'",
+      "x-browser-engine": "Gecko",
+      "x-lov-locale": "en",
+      "x-matched-path": "/[locale]/pricing",
+      "set-cookie": "USER_COUNTRY=US; Path=/; Expires=Wed, 13 May 2026 19:00:21 GMT; Max-Age=604800; Secure; SameSite=lax\nUSER_CURRENCY=USD; Path=/; Expires=Wed, 13 May 2026 19:00:21 GMT; Max-Age=604800; Secure; SameSite=lax\nrs_visitor_id=8d32ad22-c1cd-468b-8fc9-4ff8721ef722; Path=/; Expires=Thu, 10 Jun 2027 19:00:21 GMT; Max-Age=34560000; Secure; SameSite=lax\nLOCALE=en; Path=/; Expires=Thu, 06 May 2027 19:00:21 GMT; Max-Age=31536000; Secure; SameSite=lax\n__cf_bm=OO_.ACjV6.umqGjr6UeLmA3ZFdE0hXqVKi6NFZTlSGI-1778094021.6087012-1.0.1.1-zecDXf9sTSVrC14wCAhWhOk_asgj5fLcwT95NbvHjcCQ4OLwKpr50vq7MKjjMzj7TL1Jd_R1sHDNZgDcZ9AgMSKGatPGvzosBSvEYVADb.Z8tKwO_5Lv33F7OH84rHjX; HttpOnly; Secure; Path=/; Domain=lovable.dev; Expires=Wed, 06 May 2026 19:30:21 GMT",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Lovable Pricing\nStart for free. Upgrade to get the capacity that exactly matches your team's needs.\nFree\nDiscover what Lovable can do for you\n$0\nper month \nNo credit card needed\nFree forever\nFree for everyone\n5 daily credits (up to 30/month)\nPublic projects\nUnlimited collaborators\n5 lovable.app domains\nCloud\nPro\nDesigned for fast-moving teams building together in real time.\n$25\nper month \nshared across unlimited users\nAnnual\nAll features in Free, plus:\n100 monthly credits\n5 daily credits (up to 150/month)\nUsage-based Cloud + AI\nCredit rollovers\nOn-demand credit top-ups\nUnlimited lovable.app domains\nCustom domains\nRemove the Lovable badge\nUser roles & permissions\nBusiness\nAdvanced controls and power features for growing departments\n$50\nper month \nshared across unlimited users\nAnnual\nAll features in Pro, plus:\n100 monthly credits\nInternal publish\nSSO\nTeam workspace\nPersonal projects\nDesign templates\nRole-based access\nSecurity center\nEnterprise\nBuilt for large orgs needing flexibility, scale, and governance.\nPlatform fee\nBased on company size, covering all employees\nAll features in Business, plus:\nVolume-based credit pricing\nDedicated support\nOnboarding services\nDesign systems\nSCIM\nSupport for custom connectors\nPublishing controls\nSharing controls\nAudit logs\nFor additional or custom enterprise functionality, contact our team directly.\nLovable for students\nVerify student status and get access to up to 50% off Lovable Pro.\nGet started\nLovable for campus\nBilling and administrative controls for universities and colleges.\nContact sales\nLovable for kids\nCompliant access & curriculum for schools in partnership with imagi.\nLearn more\nSecurity and compliance\nEnterprise-grade security and compliance certifications\nLearn more",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Lovable Pricing\n\nStart for free. Upgrade to get the capacity that exactly matches your team's needs.\n\nFree\n\nDiscover what Lovable can do for you\n\n$0\n\nper month\n\nNo credit card needed\n\nFree forever\n\nFree for everyone\n\n*   5 daily credits (up to 30/month)\n*   Public projects\n*   Unlimited collaborators\n*   5 lovable.app domains\n*   Cloud\n\nPro\n\nDesigned for fast-moving teams building together in real time.\n\n$25\n\nper month\n\nshared across unlimited users\n\nAnnual\n\nAll features in Free, plus:\n\n*   100 monthly credits\n*   5 daily credits (up to 150/month)\n*   Usage-based Cloud + AI\n*   Credit rollovers\n*   On-demand credit top-ups\n*   Unlimited lovable.app domains\n*   Custom domains\n*   Remove the Lovable badge\n*   User roles & permissions\n\nBusiness\n\nAdvanced controls and power features for growing departments\n\n$50\n\nper month\n\nshared across unlimited users\n\nAnnual\n\nAll features in Pro, plus:\n\n*   100 monthly credits\n*   Internal publish\n*   SSO\n*   Team workspace\n*   Personal projects\n*   Design templates\n*   Role-based access\n*   Security center\n\nEnterprise\n\nBuilt for large orgs needing flexibility, scale, and governance.\n\nPlatform fee\n\nBased on company size, covering all employees\n\nAll features in Business, plus:\n\n*   Volume-based credit pricing\n*   Dedicated support\n*   Onboarding services\n*   Design systems\n*   SCIM\n*   Support for custom connectors\n*   Publishing controls\n*   Sharing controls\n*   Audit logs\n*   For additional or custom enterprise functionality, contact our team directly.\n\n![Gift cards](https://lovable.dev/gift-cards/stack-v2.svg)\n\n### Lovable for students\n\nVerify student status and get access to up to 50% off Lovable Pro.\n\n[Get started](https://lovable.dev/students)\n\n### Lovable for campus\n\nBilling and administrative controls for universities and colleges.\n\n[Contact sales](https://lovable.dev/enterprise-form)\n\n### Lovable for kids\n\nCompliant access & curriculum for schools in partnership with imagi.\n\n[Learn more](https://lovable.dev/classroom)\n\nSecurity and compliance\n\nEnterprise-grade security and compliance certifications\n\n[Learn more](https://lovable.dev/security)",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

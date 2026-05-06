@@ -1,0 +1,215 @@
+[{
+  "type": "profile",
+  "username": "replit",
+  "scrape_date": "2026-05-06T18:09:14.590819+00:00",
+  "fullname": "Replit ⠕",
+  "bio": "Idea to app, fast. Create beautiful, modern web applications at the speed of thought with the power of Replit's AI Agent.",
+  "location": "replit.com",
+  "website": "http://replit.com",
+  "joined": "Joined September 2011",
+  "avatar": "https://pbs.twimg.com/profile_images/2031733558952464384/ERrHv3jK.jpg",
+  "banner": "https://pbs.twimg.com/profile_banners/366289783/1773241038/1500x500",
+  "tweets": 14125,
+  "following": 571,
+  "followers": 232157,
+  "likes": 17256
+},
+{
+  "type": "tweet",
+  "profile_username": "replit",
+  "scrape_date": "2026-05-06T18:09:14.590819+00:00",
+  "tweet_url": "https://x.com/Replit/status/2031756892662636983",
+  "tweet_id": "2031756892662636983",
+  "is_retweet": false,
+  "is_quote": false,
+  "author": {
+    "fullname": "Replit ⠕",
+    "username": "@Replit",
+    "avatar": "https://pbs.twimg.com/profile_images/2031733558952464384/ERrHv3jK_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "a_fullname": "Replit ⠕",
+  "a_username": "@Replit",
+  "date": "Mar 11, 2026 · 3:39 PM UTC",
+  "date_short": "Mar 11",
+  "text": "Introducing Replit Agent 4 - built to unlock your creativity.\n \nPlan. Design. Build. All at once. Stay in the flow.\n \nWhat’s new: \n1. Design freely on an infinite canvas \n2. Move faster with parallel agents \n3. Ship anything like mobile apps, websites, slides, and data visualizations \n4. Build together with your team in real time",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HDI-HkJasAE1crG.jpg?name=small&format=webp",
+      "thumbnail": "https://pbs.twimg.com/media/HDI-HkJasAE1crG.jpg?name=small&format=webp"
+    }
+  ],
+  "stats": {
+    "comments": 135,
+    "retweets": 112,
+    "quotes": 0,
+    "likes": 802,
+    "views": 214725
+  }
+},
+{
+  "type": "tweet",
+  "profile_username": "replit",
+  "scrape_date": "2026-05-06T18:09:14.590819+00:00",
+  "tweet_url": "https://x.com/MannyBernabe/status/2051700953381011582",
+  "tweet_id": "2051700953381011582",
+  "is_retweet": true,
+  "retweet_text": "Replit ⠕ retweeted",
+  "is_quote": false,
+  "author": {
+    "fullname": "Manny Bernabe",
+    "username": "@MannyBernabe",
+    "avatar": "https://pbs.twimg.com/profile_images/1687156446511710220/6t1y2wMU_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "a_fullname": "Manny Bernabe",
+  "a_username": "@MannyBernabe",
+  "date": "May 5, 2026 · 4:30 PM UTC",
+  "date_short": "May 5",
+  "text": "You can now build your own customized financial apps on@Replit, using your real financial data, securely connected through@Plaid.\n\nWhatever finance app you've always wished existed, you can build it. In an afternoon. No coding experience required.\n\nThis Thursday at 9 AM PT, I'm going live with Tom Donovan from Plaid to show you what this looks like.\n\nWe'll walk through:\n→ Setting up the Plaid connector in Replit\n→ Building from scratch with the agent\n→ Two examples I built this way\n\n📆 Thursday, May 7 · 9 AM PT\n\nRSVP:luma.com/r55u4qmkSee you there!",
+  "hashtags": [],
+  "mentions": [
+    "@Replit",
+    "@Plaid"
+  ],
+  "urls": [
+    "https://luma.com/r55u4qmk"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HHkLv6RWwAIyprl.jpg?name=small&format=webp",
+      "thumbnail": "https://pbs.twimg.com/media/HHkLv6RWwAIyprl.jpg?name=small&format=webp"
+    }
+  ],
+  "stats": {
+    "comments": 7,
+    "retweets": 6,
+    "quotes": 0,
+    "likes": 48,
+    "views": 6011
+  }
+},
+{
+  "type": "tweet",
+  "profile_username": "replit",
+  "scrape_date": "2026-05-06T18:09:14.590819+00:00",
+  "tweet_url": "https://x.com/pirroh/status/2051736670823960623",
+  "tweet_id": "2051736670823960623",
+  "is_retweet": true,
+  "retweet_text": "Replit ⠕ retweeted",
+  "is_quote": false,
+  "author": {
+    "fullname": "Michele Catasta",
+    "username": "@pirroh",
+    "avatar": "https://pbs.twimg.com/profile_images/1921747874922045440/wAkYCjVY_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "a_fullname": "Michele Catasta",
+  "a_username": "@pirroh",
+  "date": "May 5, 2026 · 6:51 PM UTC",
+  "date_short": "23h",
+  "text": "Hundreds of thousands of you unleashed your creativity on Replit Agent this weekend -- completely free.\n\nOur infrastructure handled ~4× the usual load, with tens of thousands of agents running in parallel.\n\nA real test of our scale, and a powerful reminder of how passionate this community is.\n\nThank you for building with us 🧡",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/amplify_video_thumb/2051734600125390848/img/_JgnTSHc6E-2d3Ql.jpg?name=small&format=webp",
+      "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2051734600125390848/img/_JgnTSHc6E-2d3Ql.jpg?name=small&format=webp"
+    }
+  ],
+  "stats": {
+    "comments": 51,
+    "retweets": 47,
+    "quotes": 0,
+    "likes": 294,
+    "views": 44800
+  }
+},
+{
+  "type": "tweet",
+  "profile_username": "replit",
+  "scrape_date": "2026-05-06T18:09:14.590819+00:00",
+  "tweet_url": "https://x.com/Replit/status/2051693574148726829",
+  "tweet_id": "2051693574148726829",
+  "is_retweet": false,
+  "is_quote": false,
+  "author": {
+    "fullname": "Replit ⠕",
+    "username": "@Replit",
+    "avatar": "https://pbs.twimg.com/profile_images/2031733558952464384/ERrHv3jK_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "a_fullname": "Replit ⠕",
+  "a_username": "@Replit",
+  "date": "May 5, 2026 · 4:00 PM UTC",
+  "date_short": "May 5",
+  "text": "10 Year Buildathon Showcase & Retrospectivenitter.net/i/broadcasts/1yxBeMrXq…",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [
+    "https://nitter.net/i/broadcasts/1yxBeMrXqvaJN"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/card_img/2052085147630178304/igESKDXF?format=jpg&name=800x419",
+      "thumbnail": "https://pbs.twimg.com/card_img/2052085147630178304/igESKDXF?format=jpg&name=800x419"
+    }
+  ],
+  "stats": {
+    "comments": 5,
+    "retweets": 6,
+    "quotes": 0,
+    "likes": 44,
+    "views": 2519
+  }
+},
+{
+  "type": "tweet",
+  "profile_username": "replit",
+  "scrape_date": "2026-05-06T18:09:14.590819+00:00",
+  "tweet_url": "https://x.com/Replit/status/2051410227870711979",
+  "tweet_id": "2051410227870711979",
+  "is_retweet": false,
+  "is_quote": false,
+  "author": {
+    "fullname": "Replit ⠕",
+    "username": "@Replit",
+    "avatar": "https://pbs.twimg.com/profile_images/2031733558952464384/ERrHv3jK_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "a_fullname": "Replit ⠕",
+  "a_username": "@Replit",
+  "date": "May 4, 2026 · 9:14 PM UTC",
+  "date_short": "May 4",
+  "text": "Now it's time to really execute.\n\nEpisode 2 is coming. Two builders, two wildly different bets. One building AI voice tools from a farm. The other turning bartending gigs into a career engine. Who hits revenue first?\n\nRace To Revenue out Wednesday. Don't miss it.",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/ext_tw_video_thumb/2051410134207799296/pu/img/kKLn4kgDrhHTt9Ij.jpg?name=small&format=webp",
+      "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2051410134207799296/pu/img/kKLn4kgDrhHTt9Ij.jpg?name=small&format=webp"
+    }
+  ],
+  "stats": {
+    "comments": 10,
+    "retweets": 8,
+    "quotes": 0,
+    "likes": 106,
+    "views": 7877
+  }
+}]

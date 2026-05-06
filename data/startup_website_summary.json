@@ -1,0 +1,98 @@
+[
+  {
+    "startupQuery": "Base44",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Bolt",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Flexity",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "FlutterFlow",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Glide",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Kilo",
+    "pages": 1,
+    "kinds": [
+      "about"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Lovable",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "OnSpace",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Replit",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Softr",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "Thunkable",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  },
+  {
+    "startupQuery": "v0",
+    "pages": 1,
+    "kinds": [
+      "pricing"
+    ],
+    "pagesWithPriceKeyword": 1
+  }
+]

@@ -1,0 +1,18 @@
+[{
+  "type": "profile",
+  "username": "elonmusk",
+  "displayName": "elonmusk",
+  "bio": "",
+  "followerCount": 0,
+  "followingCount": 0,
+  "tweetCount": 0,
+  "likesCount": 0,
+  "verified": false,
+  "avatar": null,
+  "joinDate": null,
+  "location": null,
+  "website": null,
+  "profileUrl": "https://x.com/elonmusk",
+  "scrapedAt": "2026-05-06T18:06:54.259Z",
+  "scrapeStrategy": "nitter"
+}]

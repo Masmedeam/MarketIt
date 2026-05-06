@@ -1,0 +1,92 @@
+[{
+  "url": "https://base44.com/pricing",
+  "crawl": {
+    "loadedUrl": "https://base44.com/pricing",
+    "loadedTime": "2026-05-06T19:00:59.791Z",
+    "referrerUrl": "https://base44.com/pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentLengthBytes": 176924,
+    "contentType": "text/html; charset=UTF-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://base44.com/pricing",
+    "title": "Plans to Fit Every Interest | Base44 Pricing",
+    "description": "Find the right Base44 plan for you. See features, compare options, and pick what works for your next idea.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Plans to Fit Every Interest | Base44 Pricing "
+      },
+      {
+        "property": "og:description",
+        "content": "Find the right Base44 plan for you. See features, compare options, and pick what works for your next idea."
+      },
+      {
+        "property": "og:image",
+        "content": "https://static.wixstatic.com/media/343a2a_f4b4e128b1fb4ddf8b1b4ab22ba22453~mv2.jpg/v1/fill/w_1200,h_630,al_c/343a2a_f4b4e128b1fb4ddf8b1b4ab22ba22453~mv2.jpg"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      },
+      {
+        "property": "og:url",
+        "content": "https://base44.com/pricing"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Base44"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": null,
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "link": "<https://static.parastorage.com/>; rel=preconnect; crossorigin;, <https://static.parastorage.com/>; rel=preconnect;, <https://static.wixstatic.com/>; rel=preconnect; crossorigin;, <https://static.wixstatic.com/>; rel=preconnect;, <https://siteassets.parastorage.com>; rel=preconnect; crossorigin;, ",
+      "etag": "W/\"94d0dc860257f57b3a1b665bac22d333\"",
+      "x-meta-site-is-wix-site": "1",
+      "content-language": "en-US",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "x-cache-status": "HIT",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "server": "Pepyaka",
+      "x-content-type-options": "nosniff",
+      "content-encoding": "br",
+      "accept-ranges": "bytes",
+      "date": "Wed, 06 May 2026 19:00:58 GMT",
+      "age": "302287",
+      "x-served-by": "cache-den-kden1300056-DEN",
+      "x-cache": "HIT",
+      "vary": "Accept-Encoding",
+      "server-timing": "cache;desc=hit, varnish;desc=hit_hit, dc;desc=fastly_g",
+      "set-cookie": "ssr-caching=cache#desc=hit#varnish=hit_hit#dc#desc=fastly_g; max-age=20\nclient-session-bind=1a182e49-c367-4631-ba77-ef28df7eccf0; Path=/; Secure; SameSite=Lax;\nserver-session-bind=1a182e49-c367-4631-ba77-ef28df7eccf0; Path=/; Secure; SameSite=Lax; HttpOnly;\n_wixCIDX=e8cf6894-6a74-4fc8-8d13-ec2b6cd132f3; Max-Age=7776000; Expires=Tue, 04 Aug 2026 19:00:58 GMT; Path=/; Domain=base44.com; Secure; SameSite=None\n_wixUIDX=null-user-id; Max-Age=7776000; Expires=Tue, 04 Aug 2026 19:00:58 GMT; Path=/; Domain=base44.com; Secure; SameSite=None",
+      "x-wix-request-id": "1778094058.311929755905377633",
+      "strict-transport-security": "max-age=31556952",
+      "x-seen-by": "yvSunuo/8ld62ehjr5B7kA==",
+      "content-length": "176924",
+      "via": "1.1 google",
+      "glb-x-seen-by": "bS8wRlGzu0Hc+WrYuHB8QIg44yfcdCMJRkBoQ1h6Vjc=",
+      "alt-svc": "h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Plans to Fit Every Interest\nPlans from first idea to full scale\nStart for free. Upgrade when you're ready.\nElite\nScale your app effortlessly with top credits and dedicated support.\n$160\n/mo\nBilled annually\n1,200 message credits /mo\n50,000 integration credits /mo\nPlan highlights:\nUnlimited number of apps\nIn-app code edits\nBackend functions\nAI model select\nConnect a domain\nFree domain for 1 year\n25 credits to share with a friend\nGithub integration\nEarly access to beta features\nPremium support\nPro\nAccess advanced tools and support for developing complex applications.\n$80\n/mo\nBilled annually\n500 message credits /mo\n20,000 integration credits /mo\nPlan highlights:\nUnlimited number of apps\nIn-app code edits\nBackend functions\nAI model select\nConnect a domain\nFree domain for 1 year\n25 credits to share with a friend\nGithub integration\nEarly access to beta features\nBuilder\nTake your idea to the next level with tools to meet your professional needs.\n$40\n/mo\nBilled annually\n250 message credits /mo\n10,000 integration credits /mo\nPlan highlights:\nUnlimited number of apps\nIn-app code edits\nBackend functions\nAI model select\nConnect a domain\nFree domain for 1 year\n25 credits to share with a friend\nGithub integration\nStarter\nBuild out your first apps for personal projects or early-stage ideas.\n$16\n/mo\nBilled annually\n100 message credits /mo\n2,000 integration credits /mo\nPlan highlights:\nUnlimited number of apps\nIn-app code edits\nFree\nAccess all of Base44’s core features at no cost and see what it can do.\n$0\n25 message credits /mo\n100 integration credits /mo\nPlan highlights:\nCore Base44 features\nAuthentication, database functionality, analytics.\nFree\nAccess all of Base44’s core features at no cost and see what it can do.\n$0\n25 message credits / month\n100 integration credits / month\nPlan highlights:\nCore Base44 features\nAuthentication, database functionality, analytics.\nPro\n50% off\nAccess advanced tools and support for developing complex applications.\n$40\n/mo\n$80\nBilled annually\n500 message credits / month\n20,000 integration credits / month\nPlan highlights:\nUnlimited number of apps\nIn-app code edits\nBackend functions\nConnect a domain\nFree domain for 1 year\n25 credits to share with a friend\nGithub integration\nEarly access to beta features\nBuilder\nTake your idea to the next level with tools to meet your professional needs.\n$40\n/ mo\nBilled annually\n250 message credits / month\n10,000 integration credits / month\nPlan highlights:\nUnlimited number of apps\nIn-app code edits\nBackend functions\nConnect a domain\nFree domain for 1 year\n25 credits to share with a friend\nGithub integration\nStarter\nBuild out your first apps for personal projects or early-stage ideas.\n$16\n/ mo\nBilled annually\n100 message credits / month\n2,000 integration credits / month\nPlan highlights:\nUnlimited number of apps\nIn-app code edits\nOffer valid until December 1, 2025 at 11:59 PM PT. Applies only to the first year of a new subscription purchased during this sale and does not apply to renewals\nLooking for enterprise solutions?\nUnlock custom plans, a dedicated architect and account support to meet your organization’s unique needs.\nCyber Monday final hours\n30% off select yearly plans\n00\n:\n00\n:\n00\nEliminate costly, complex add-ons. Every Base44 plan includes:\nAI powered app building\nIntegrated backend and database system\nResponsive visual editor\nAnalytics dashboard\nMulti-user editing and collaboration\nCloud storage\nAuthentication and user management\nPayment processing\nEmail marketing tools\nDebugging and troubleshooting tools\nFrequently asked questions\nWhat's included in the free plan?\nThe free plan gives you a daily allowance of 5 messages and a monthly cap of 25 messages total. With the free plan, you have access to all core integration types, allowing you to build fully functional applications with user authentication, data storage, and more, all at no cost.\nYou also get 500 integration credits, which are used when a user of the app takes an action that requires the app to leverage any integration, such as calling an LLM. \nWhat are integration credits?\nIntegration credits are what allow your users to access Base44's various integrations within your application. These integrations include LLMs, file uploading, image understanding, image generation, email sending, SMS sending, database querying, and many more. \nCredits are used when a user of the app takes an action that requires the app to leverage integrations. For example, if an action in your app results in an LLM call, that is one integration credit. \nEach integration request costs 1 credit, regardless of which integration you're using.\nWhat happens if I reach my plan limits?\nTo avoid interruptions in your app development and usage, you can upgrade to a higher tier plan with increased limits at any time from your billing dashboard. \nIf you are not ready to upgrade and reach your daily message limit, you can wait until the next day to send more messages. If you hit your monthly limit, you won't be able to send additional messages or make integration requests until the beginning of your next billing cycle\nSo, what are we building?\nFAQs\nWhat's included in the free plan?\nThe free plan gives you a daily allowance of 5 messages and a monthly cap of 25 messages total. With the free plan, you have access to all core integration types, allowing you to build fully functional applications with user authentication, data storage, and more, all at no cost.\nYou also get 500 integration credits, which are used when a user of the app takes an action that requires the app to leverage any integration, such as calling an LLM. \nWhat are integration credits?\nIntegration credits are what allow your users to access Base44's various integrations within your application. These integrations include LLMs, file uploading, image understanding, image generation, email sending, SMS sending, database querying, and many more. \nCredits are used when a user of the app takes an action that requires the app to leverage integrations. For example, if an action in your app results in an LLM call, that is one integration credit. \nEach integration request costs 1 credit, regardless of which integration you're using.\nWhat happens if I reach my plan limits?\nTo avoid interruptions in your app development and usage, you can upgrade to a higher tier plan with increased limits at any time from your billing dashboard. \nIf you are not ready to upgrade and reach your daily message limit, you can wait until the next day to send more messages. If you hit your monthly limit, you won't be able to send additional messages or make integration requests until the beginning of your next billing cycle",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Plans to Fit Every Interest\n\n## Plans from first idea to full scale\n\nStart for free. Upgrade when you're ready.\n\n## Elite\n\nScale your app effortlessly with top credits and dedicated support.\n\n$160\n\n/mo\n\nBilled annually\n\n1,200 message credits /mo\n\n50,000 integration credits /mo\n\nPlan highlights:\n\nUnlimited number of apps\n\nIn-app code edits\n\nBackend functions\n\nAI model select\n\nConnect a domain\n\nFree domain for 1 year\n\n25 credits to share with a friend\n\nGithub integration\n\nEarly access to beta features\n\nPremium support\n\n## Pro\n\nAccess advanced tools and support for developing complex applications.\n\n$80\n\n/mo\n\nBilled annually\n\n500 message credits /mo\n\n20,000 integration credits /mo\n\nPlan highlights:\n\nUnlimited number of apps\n\nIn-app code edits\n\nBackend functions\n\nAI model select\n\nConnect a domain\n\nFree domain for 1 year\n\n25 credits to share with a friend\n\nGithub integration\n\nEarly access to beta features\n\n## Builder\n\nTake your idea to the next level with tools to meet your professional needs.\n\n$40\n\n/mo\n\nBilled annually\n\n250 message credits /mo\n\n10,000 integration credits /mo\n\nPlan highlights:\n\nUnlimited number of apps\n\nIn-app code edits\n\nBackend functions\n\nAI model select\n\nConnect a domain\n\nFree domain for 1 year\n\n25 credits to share with a friend\n\nGithub integration\n\n## Starter\n\nBuild out your first apps for personal projects or early-stage ideas.\n\n$16\n\n/mo\n\nBilled annually\n\n100 message credits /mo\n\n2,000 integration credits /mo\n\nPlan highlights:\n\nUnlimited number of apps\n\nIn-app code edits\n\n## Free\n\nAccess all of Base44’s core features at no cost and see what it can do.\n\n$0\n\n25 message credits /mo\n\n100 integration credits /mo\n\nPlan highlights:\n\nCore Base44 features\n\nAuthentication, database functionality, analytics.\n\n## Free\n\nAccess all of Base44’s core features at no cost and see what it can do.\n\n$0\n\n25 message credits / month\n\n100 integration credits / month\n\nPlan highlights:\n\nCore Base44 features\n\nAuthentication, database functionality, analytics.\n\n## Pro\n\n50% off\n\nAccess advanced tools and support for developing complex applications.\n\n$40\n\n/mo\n\n$80\n\nBilled annually\n\n500 message credits / month\n\n20,000 integration credits / month\n\nPlan highlights:\n\nUnlimited number of apps\n\nIn-app code edits\n\nBackend functions\n\nConnect a domain\n\nFree domain for 1 year\n\n25 credits to share with a friend\n\nGithub integration\n\nEarly access to beta features\n\n## Builder\n\nTake your idea to the next level with tools to meet your professional needs.\n\n$40\n\n/ mo\n\nBilled annually\n\n250 message credits / month\n\n10,000 integration credits / month\n\nPlan highlights:\n\nUnlimited number of apps\n\nIn-app code edits\n\nBackend functions\n\nConnect a domain\n\nFree domain for 1 year\n\n25 credits to share with a friend\n\nGithub integration\n\n## Starter\n\nBuild out your first apps for personal projects or early-stage ideas.\n\n$16\n\n/ mo\n\nBilled annually\n\n100 message credits / month\n\n2,000 integration credits / month\n\nPlan highlights:\n\nUnlimited number of apps\n\nIn-app code edits\n\nOffer valid until December 1, 2025 at 11:59 PM PT. Applies only to the first year of a new subscription purchased during this sale and does not apply to renewals\n\nLooking for enterprise solutions?\n\nUnlock custom plans, a dedicated architect and account support to meet your organization’s unique needs.\n\nCyber Monday final hours\n\n30% off select yearly plans\n\n00\n\n:\n\n00\n\n:\n\n00\n\n## Eliminate costly, complex add-ons. Every Base44 plan includes:\n\nAI powered app building\n\nIntegrated backend and database system\n\nResponsive visual editor\n\nAnalytics dashboard\n\nMulti-user editing and collaboration\n\nCloud storage\n\nAuthentication and user management\n\nPayment processing\n\nEmail marketing tools\n\nDebugging and troubleshooting tools\n\n## Frequently asked questions\n\n### What's included in the free plan?\n\nThe free plan gives you a daily allowance of 5 messages and a monthly cap of 25 messages total. With the free plan, you have access to all core integration types, allowing you to build fully functional applications with user authentication, data storage, and more, all at no cost.\n\nYou also get 500 integration credits, which are used when a user of the app takes an action that requires the app to leverage any integration, such as calling an LLM.  \n\n### What are integration credits?\n\nIntegration credits are what allow your users to access Base44's various integrations within your application. These integrations include LLMs, file uploading, image understanding, image generation, email sending, SMS sending, database querying, and many more. \n\nCredits are used when a user of the app takes an action that requires the app to leverage integrations. For example, if an action in your app results in an LLM call, that is one integration credit. \n\nEach integration request costs 1 credit, regardless of which integration you're using.\n\n### What happens if I reach my plan limits?\n\nTo avoid interruptions in your app development and usage, you can upgrade to a higher tier plan with increased limits at any time from your billing dashboard. \n\nIf you are not ready to upgrade and reach your daily message limit, you can wait until the next day to send more messages. If you hit your monthly limit, you won't be able to send additional messages or make integration requests until the beginning of your next billing cycle\n\n## So, what are we building?\n\n## FAQs\n\n### What's included in the free plan?\n\nThe free plan gives you a daily allowance of 5 messages and a monthly cap of 25 messages total. With the free plan, you have access to all core integration types, allowing you to build fully functional applications with user authentication, data storage, and more, all at no cost.\n\nYou also get 500 integration credits, which are used when a user of the app takes an action that requires the app to leverage any integration, such as calling an LLM.  \n\n### What are integration credits?\n\nIntegration credits are what allow your users to access Base44's various integrations within your application. These integrations include LLMs, file uploading, image understanding, image generation, email sending, SMS sending, database querying, and many more. \n\nCredits are used when a user of the app takes an action that requires the app to leverage integrations. For example, if an action in your app results in an LLM call, that is one integration credit. \n\nEach integration request costs 1 credit, regardless of which integration you're using.\n\n### What happens if I reach my plan limits?\n\nTo avoid interruptions in your app development and usage, you can upgrade to a higher tier plan with increased limits at any time from your billing dashboard. \n\nIf you are not ready to upgrade and reach your daily message limit, you can wait until the next day to send more messages. If you hit your monthly limit, you won't be able to send additional messages or make integration requests until the beginning of your next billing cycle",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

@@ -1,0 +1,375 @@
+{
+  "Replit": {
+    "startupQuery": "Replit",
+    "canonicalName": "Replit",
+    "website": "https://replit.com",
+    "capitalStatus": "venture-backed",
+    "linkedCompany": null,
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2026-03-11",
+      "type": "Series D",
+      "amountUsd": 400000000,
+      "valuationUsd": 9000000000,
+      "leadInvestors": [
+        "Georgian Partners"
+      ],
+      "participants": [
+        "G Squared",
+        "Prysm Capital",
+        "Coatue",
+        "Andreessen Horowitz",
+        "Craft Ventures",
+        "Y Combinator",
+        "Accenture Ventures",
+        "Okta Ventures",
+        "Databricks Ventures"
+      ],
+      "verification": "secondary",
+      "sourceUrls": [
+        "https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/"
+      ]
+    },
+    "businessModel": "Freemium and paid AI developer platform for building, deploying, and hosting apps; increasingly positioned as an agentic app builder.",
+    "notes": "Replit's official blog confirmed a $250M round in January 2025; TechCrunch later reported a March 2026 Series D at a $9B valuation.",
+    "sourceUrls": [
+      "https://replit.com/news/funding-announcement?_bhlid=8635edd76156266e4ad9a491c90341e10116fc16",
+      "https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/"
+    ]
+  },
+  "Bolt": {
+    "startupQuery": "Bolt",
+    "canonicalName": "Bolt",
+    "website": "https://bolt.new",
+    "capitalStatus": "venture-backed-parent-product",
+    "linkedCompany": "StackBlitz",
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2025-01-22",
+      "type": "Series B",
+      "amountUsd": 105500000,
+      "valuationUsd": 700000000,
+      "leadInvestors": [
+        "Emergence Capital",
+        "GV"
+      ],
+      "participants": [
+        "MANTIS Venture Capital",
+        "Madrona Venture Group",
+        "Tribe Capital",
+        "Flex Capital",
+        "Greylock Partners"
+      ],
+      "verification": "secondary",
+      "sourceUrls": [
+        "https://www.forbes.com/companies/stackblitz/?list=next-billion-dollar-startups",
+        "https://www.cbinsights.com/company/stackblitz/financials"
+      ]
+    },
+    "businessModel": "AI-native browser app builder inside StackBlitz's broader developer platform; monetizes through paid plans, enterprise distribution, and developer workflow tooling.",
+    "notes": "Bolt is a product of StackBlitz. Official StackBlitz blog documents the seed round and its open-source support work; secondary sources indicate a larger 2025 Series B.",
+    "sourceUrls": [
+      "https://blog.stackblitz.com/posts/seed-funding/",
+      "https://blog.stackblitz.com/posts/bolt-100k-oss-fund/"
+    ]
+  },
+  "Lovable": {
+    "startupQuery": "Lovable",
+    "canonicalName": "Lovable",
+    "website": "https://lovable.dev",
+    "capitalStatus": "venture-backed",
+    "linkedCompany": null,
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2025-12-18",
+      "type": "Series B",
+      "amountUsd": 330000000,
+      "valuationUsd": 6600000000,
+      "leadInvestors": [
+        "CapitalG",
+        "Menlo Ventures"
+      ],
+      "participants": [
+        "Khosla Ventures",
+        "Salesforce Ventures",
+        "Databricks Ventures"
+      ],
+      "verification": "secondary",
+      "sourceUrls": [
+        "https://techcrunch.com/2025/12/18/vibe-coding-startup-lovable-raises-330m-at-a-6-6b-valuation/"
+      ]
+    },
+    "businessModel": "Prompt-to-app SaaS for producing production-ready software, with enterprise expansion and infrastructure add-ons such as databases, payments, and hosting.",
+    "notes": "Lovable also raised a $15M pre-Series A in February 2025 before the much larger 2025 growth rounds.",
+    "sourceUrls": [
+      "https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth/",
+      "https://techcrunch.com/2025/12/18/vibe-coding-startup-lovable-raises-330m-at-a-6-6b-valuation/"
+    ]
+  },
+  "Base44": {
+    "startupQuery": "Base44",
+    "canonicalName": "Base44",
+    "website": "https://base44.com",
+    "capitalStatus": "acquired",
+    "linkedCompany": "Wix",
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2025-06-18",
+      "type": "Acquisition",
+      "amountUsd": 80000000,
+      "valuationUsd": null,
+      "leadInvestors": [],
+      "participants": [],
+      "verification": "primary",
+      "sourceUrls": [
+        "https://www.wix.com/press-room/home/post/wix-further-expands-into-vibe-coding-with-acquisition-of-base44-a-hyper-growth-startup-that-simplif",
+        "https://techcrunch.com/2025/06/18/six-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/"
+      ]
+    },
+    "businessModel": "AI app builder now folded into Wix's product family; the public story points to a Wix-owned software-creation platform rather than an independent capitalized startup.",
+    "notes": "Base44 appears to have been bootstrapped and then sold to Wix for $80M cash.",
+    "sourceUrls": [
+      "https://www.wix.com/press-room/home/post/wix-further-expands-into-vibe-coding-with-acquisition-of-base44-a-hyper-growth-startup-that-simplif",
+      "https://techcrunch.com/2025/06/18/six-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/"
+    ]
+  },
+  "v0": {
+    "startupQuery": "v0",
+    "canonicalName": "v0",
+    "website": "https://v0.dev",
+    "capitalStatus": "venture-backed-parent-product",
+    "linkedCompany": "Vercel",
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2025-09-30",
+      "type": "Series F",
+      "amountUsd": 300000000,
+      "valuationUsd": 9300000000,
+      "leadInvestors": [
+        "Accel",
+        "GIC"
+      ],
+      "participants": [],
+      "verification": "primary",
+      "sourceUrls": [
+        "https://vercel.com/blog/series-f",
+        "https://www.businesswire.com/news/home/20250930898216/en/Vercel-Closes-Series-F-at-%249.3B-Valuation-to-Scale-the-AI-Cloud"
+      ]
+    },
+    "businessModel": "AI builder inside Vercel's platform, monetized through Vercel plans and credits plus the broader deployment and cloud infrastructure business.",
+    "notes": "v0 is a Vercel product, not a separate capitalized company. The funding context is Vercel's latest public Series F.",
+    "sourceUrls": [
+      "https://vercel.com/docs/v0",
+      "https://vercel.com/blog/series-f"
+    ]
+  },
+  "FlutterFlow": {
+    "startupQuery": "FlutterFlow",
+    "canonicalName": "FlutterFlow",
+    "website": "https://flutterflow.io",
+    "capitalStatus": "venture-backed",
+    "linkedCompany": null,
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2024-01-11",
+      "type": "Series A",
+      "amountUsd": 25500000,
+      "valuationUsd": 170000000,
+      "leadInvestors": [
+        "GV"
+      ],
+      "participants": [
+        "Gradient Ventures",
+        "Xoogler Ventures",
+        "Y Combinator"
+      ],
+      "verification": "secondary",
+      "sourceUrls": [
+        "https://techcrunch.com/2024/01/11/flutterflow-attracts-cash-for-its-low-code-mobile-app-dev-platform/"
+      ]
+    },
+    "businessModel": "Freemium low-code app platform with paid plans for teams and enterprises, centered on mobile and cross-platform app development.",
+    "notes": "TechCrunch reported the round brought total funding to about $30M.",
+    "sourceUrls": [
+      "https://techcrunch.com/2024/01/11/flutterflow-attracts-cash-for-its-low-code-mobile-app-dev-platform/"
+    ]
+  },
+  "Thunkable": {
+    "startupQuery": "Thunkable",
+    "canonicalName": "Thunkable",
+    "website": "https://thunkable.com",
+    "capitalStatus": "venture-backed",
+    "linkedCompany": null,
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2022-04-05",
+      "type": "Series B",
+      "amountUsd": 30000000,
+      "valuationUsd": null,
+      "leadInvestors": [
+        "Owl Ventures"
+      ],
+      "participants": [
+        "Lightspeed Venture Partners",
+        "NEA",
+        "PJC",
+        "Diplo",
+        "Sky9 Capital"
+      ],
+      "verification": "secondary",
+      "sourceUrls": [
+        "https://techcrunch.com/2022/04/05/thunkable-raises-30m-after-its-no-code-mobile-app-development-platform-hits-3m-users-and-6m-apps/"
+      ]
+    },
+    "businessModel": "Freemium no-code mobile app builder with subscription tiers for individuals, teams, and enterprise users.",
+    "notes": "Thunkable had previously raised about $41M total when the 2022 round was announced.",
+    "sourceUrls": [
+      "https://techcrunch.com/2022/04/05/thunkable-raises-30m-after-its-no-code-mobile-app-development-platform-hits-3m-users-and-6m-apps/"
+    ]
+  },
+  "Kilo": {
+    "startupQuery": "Kilo",
+    "canonicalName": "Kilo",
+    "website": "https://kilo.ai",
+    "capitalStatus": "venture-backed",
+    "linkedCompany": null,
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2025-12-10",
+      "type": "Seed",
+      "amountUsd": 8000000,
+      "valuationUsd": null,
+      "leadInvestors": [
+        "Cota Capital"
+      ],
+      "participants": [
+        "Breakers",
+        "General Catalyst",
+        "Quiet Capital",
+        "Tokyo Black"
+      ],
+      "verification": "primary",
+      "sourceUrls": [
+        "https://blog.kilo.ai/p/kilo-raised-8-million-seed-round"
+      ]
+    },
+    "businessModel": "Open-source, model-agnostic AI coding platform with transparent pricing and usage-based billing rather than a traditional locked plan model.",
+    "notes": "Kilo Code is explicitly open-source and positions the business around developer workflow tooling, not a closed builder-only product.",
+    "sourceUrls": [
+      "https://blog.kilo.ai/p/kilo-raised-8-million-seed-round",
+      "https://kilo.ai/about"
+    ]
+  },
+  "Softr": {
+    "startupQuery": "Softr",
+    "canonicalName": "Softr",
+    "website": "https://softr.io",
+    "capitalStatus": "venture-backed",
+    "linkedCompany": null,
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2022-01-19",
+      "type": "Series A",
+      "amountUsd": 13500000,
+      "valuationUsd": null,
+      "leadInvestors": [
+        "FirstMark Capital"
+      ],
+      "participants": [
+        "Atlantic Labs"
+      ],
+      "verification": "secondary",
+      "sourceUrls": [
+        "https://techcrunch.com/2022/01/19/softrs-series-a-is-a-reminder-that-the-no-code-boom-continues/"
+      ]
+    },
+    "businessModel": "Freemium no-code SaaS for websites, internal tools, portals, and lightweight apps built on Airtable and other data sources.",
+    "notes": "Softr was previously bootstrapped by the founders before raising seed and Series A capital.",
+    "sourceUrls": [
+      "https://techcrunch.com/2021/01/21/softr/",
+      "https://techcrunch.com/2022/01/19/softrs-series-a-is-a-reminder-that-the-no-code-boom-continues/"
+    ]
+  },
+  "Glide": {
+    "startupQuery": "Glide",
+    "canonicalName": "Glide",
+    "website": "https://glideapps.com",
+    "capitalStatus": "venture-backed",
+    "linkedCompany": null,
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2022-04-21",
+      "type": "Series A",
+      "amountUsd": 20000000,
+      "valuationUsd": null,
+      "leadInvestors": [],
+      "participants": [],
+      "verification": "secondary",
+      "sourceUrls": [
+        "https://techcrunch.com/2022/04/21/with-20m-series-a-glide-expands-no-code-application-building-capabilities/"
+      ]
+    },
+    "businessModel": "Freemium no-code app builder for business apps and internal tools with paid plans for more scale and collaboration.",
+    "notes": "TechCrunch's company profile listed Glide with $20M raised as of January 2025.",
+    "sourceUrls": [
+      "https://techcrunch.com/2022/04/21/with-20m-series-a-glide-expands-no-code-application-building-capabilities/",
+      "https://techcrunch.com/startup-battlefield/company/glide/"
+    ]
+  },
+  "Builder.ai": {
+    "startupQuery": "Builder.ai",
+    "canonicalName": "Builder.ai",
+    "website": "https://www.builder.ai",
+    "capitalStatus": "venture-backed-insolvent",
+    "linkedCompany": "Engineer.ai Corporation",
+    "publicFundingFound": true,
+    "latestPublicCapitalEvent": {
+      "date": "2025-05-20",
+      "type": "Insolvency proceedings",
+      "amountUsd": null,
+      "valuationUsd": null,
+      "leadInvestors": [],
+      "participants": [],
+      "verification": "primary",
+      "sourceUrls": [
+        "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/"
+      ]
+    },
+    "businessModel": "Managed app-building platform that combines software automation with service-heavy delivery for businesses that want apps built for them.",
+    "notes": "Builder.ai raised more than $450M before running into insolvency proceedings in 2025.",
+    "sourceUrls": [
+      "https://techcrunch.com/2023/05/23/modular-app-building-platform-builder-ai-raises-250-million-series-d-funding/",
+      "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/"
+    ]
+  },
+  "Flexity": {
+    "startupQuery": "Flexity",
+    "canonicalName": "Flexity",
+    "website": "https://www.flexity.ai",
+    "capitalStatus": "no_public_funding_found",
+    "linkedCompany": "Flexity Automation LLC",
+    "publicFundingFound": false,
+    "latestPublicCapitalEvent": null,
+    "businessModel": "Freemium AI app builder with usage-based and subscription pricing, aimed at building software in a live cloud sandbox.",
+    "notes": "I did not find a public funding round or acquisition announcement for Flexity in this pass.",
+    "sourceUrls": [
+      "https://www.flexity.ai/",
+      "https://www.flexity.ai/about"
+    ]
+  },
+  "OnSpace": {
+    "startupQuery": "OnSpace",
+    "canonicalName": "OnSpace",
+    "website": "https://www.onspace.ai",
+    "capitalStatus": "no_public_funding_found",
+    "linkedCompany": "OnSpace.AI",
+    "publicFundingFound": false,
+    "latestPublicCapitalEvent": null,
+    "businessModel": "Freemium AI app builder with usage-based credits and paid plans for mobile and web apps.",
+    "notes": "I did not find a public funding round or acquisition announcement for OnSpace in this pass.",
+    "sourceUrls": [
+      "https://www.onspace.ai/",
+      "https://www.onspace.ai/pricing"
+    ]
+  }
+}

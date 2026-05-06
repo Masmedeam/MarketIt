@@ -1,0 +1,5308 @@
+[{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR02445616981785706497",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR02445616981785706497",
+  "creativeRegions": [
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "China",
+    "Colombia",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Mexico",
+    "Netherlands",
+    "Nigeria",
+    "Norway",
+    "Pakistan",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "South Korea",
+    "Spain",
+    "Sweden",
+    "Turkiye",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Vietnam"
+  ],
+  "firstShown": "2022-01-23T08:02:21.364Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T09:28:14.018Z",
+  "numServedDays": 1489,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/6651729542152095658",
+  "regionStats": [
+    {
+      "regionCode": "AE",
+      "regionName": "United Arab Emirates",
+      "lastShown": "2026-02-01"
+    },
+    {
+      "regionCode": "AR",
+      "regionName": "Argentina",
+      "lastShown": "2026-04-06"
+    },
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-10-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "AU",
+      "regionName": "Australia",
+      "lastShown": "2026-04-05"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2023-03-27",
+      "lastShown": "2024-09-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2023-03-02",
+      "lastShown": "2026-05-02",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-29"
+    },
+    {
+      "regionCode": "CN",
+      "regionName": "China",
+      "lastShown": "2026-04-30"
+    },
+    {
+      "regionCode": "CO",
+      "regionName": "Colombia",
+      "lastShown": "2026-04-18"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-09-13",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2023-03-03",
+      "lastShown": "2026-05-03",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2023-03-02",
+      "lastShown": "2026-02-19",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2023-03-02",
+      "lastShown": "2024-11-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-07-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2023-03-01",
+      "lastShown": "2026-04-13",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2023-03-27",
+      "lastShown": "2025-09-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2023-03-01",
+      "lastShown": "2026-01-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-04-25"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2023-03-02",
+      "lastShown": "2026-02-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2023-03-06",
+      "lastShown": "2026-03-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-09-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2026-02-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2023-03-02",
+      "lastShown": "2026-01-31",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-03"
+    },
+    {
+      "regionCode": "IS",
+      "regionName": "Iceland",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-08-08",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2023-03-03",
+      "lastShown": "2026-04-03",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "KR",
+      "regionName": "South Korea",
+      "lastShown": "2026-04-25"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2023-03-02",
+      "lastShown": "2024-09-22",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2023-03-07",
+      "lastShown": "2025-05-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-10-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "NG",
+      "regionName": "Nigeria",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2023-03-01",
+      "lastShown": "2026-04-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-10-15",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PK",
+      "regionName": "Pakistan",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2023-03-01",
+      "lastShown": "2026-04-21",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2023-03-04",
+      "lastShown": "2026-01-20",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2023-03-01",
+      "lastShown": "2026-01-18",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-08-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SI",
+      "regionName": "Slovenia",
+      "firstShown": "2023-03-19",
+      "lastShown": "2024-09-20",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2023-03-07",
+      "lastShown": "2024-08-29",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2023-03-02",
+      "lastShown": "2026-03-27",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "VN",
+      "regionName": "Vietnam",
+      "lastShown": "2026-04-13"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/",
+      "description": "Build Flutter and Firebase Apps Visually",
+      "headline": "Drag&Drop Flutter App Builder"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR00605280807493304321",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR00605280807493304321",
+  "creativeRegions": [
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bangladesh",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Cambodia",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Cote d'Ivoire",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Ecuador",
+    "Egypt",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Guadeloupe",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Japan",
+    "Kazakhstan",
+    "Kenya",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Martinique",
+    "Mexico",
+    "Morocco",
+    "Netherlands",
+    "New Zealand",
+    "Norway",
+    "Pakistan",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Reunion",
+    "Romania",
+    "Saudi Arabia",
+    "Singapore",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "Taiwan",
+    "Thailand",
+    "Tunisia",
+    "Turkiye",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Vietnam"
+  ],
+  "firstShown": "2021-12-06T19:08:47.777Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T15:27:17.081Z",
+  "numServedDays": 1557,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/10189322357867183202",
+  "regionStats": [
+    {
+      "regionCode": "AE",
+      "regionName": "United Arab Emirates",
+      "lastShown": "2025-04-29"
+    },
+    {
+      "regionCode": "AR",
+      "regionName": "Argentina",
+      "lastShown": "2026-01-16"
+    },
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2023-03-05",
+      "lastShown": "2024-10-29",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "AU",
+      "regionName": "Australia",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "BD",
+      "regionName": "Bangladesh",
+      "lastShown": "2026-02-13"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-09-25",
+      "impressions": {
+        "lowerBound": 40000,
+        "upperBound": 45000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 15000,
+            "upperBound": 20000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 15000,
+            "upperBound": 20000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-01-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2025-07-28"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2024-10-25"
+    },
+    {
+      "regionCode": "CH",
+      "regionName": "Switzerland",
+      "lastShown": "2024-09-21"
+    },
+    {
+      "regionCode": "CI",
+      "regionName": "Cote d'Ivoire",
+      "lastShown": "2025-01-24"
+    },
+    {
+      "regionCode": "CL",
+      "regionName": "Chile",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "CO",
+      "regionName": "Colombia",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2023-03-07",
+      "lastShown": "2025-06-09",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2023-03-04",
+      "lastShown": "2025-03-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-02-25",
+      "impressions": {
+        "lowerBound": 125000,
+        "upperBound": 150000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 40000,
+            "upperBound": 45000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 60000,
+            "upperBound": 70000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2023-03-09",
+      "lastShown": "2024-11-07",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "EC",
+      "regionName": "Ecuador",
+      "lastShown": "2025-09-03"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2023-03-15",
+      "lastShown": "2024-10-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "EG",
+      "regionName": "Egypt",
+      "lastShown": "2025-06-11"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-11-10",
+      "impressions": {
+        "lowerBound": 125000,
+        "upperBound": 150000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 35000,
+            "upperBound": 40000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 70000,
+            "upperBound": 80000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-09-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-10-06",
+      "impressions": {
+        "lowerBound": 90000,
+        "upperBound": 100000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 35000,
+            "upperBound": 40000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 45000,
+            "upperBound": 50000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2024-11-08"
+    },
+    {
+      "regionCode": "GE",
+      "regionName": "Georgia",
+      "lastShown": "2025-01-25"
+    },
+    {
+      "regionCode": "GH",
+      "regionName": "Ghana",
+      "lastShown": "2025-08-11"
+    },
+    {
+      "regionCode": "GP",
+      "regionName": "Guadeloupe",
+      "firstShown": "2023-03-16",
+      "lastShown": "2024-08-26",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-04-19",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2023-03-25",
+      "lastShown": "2024-09-24",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-07-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2026-03-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-05-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IL",
+      "regionName": "Israel",
+      "lastShown": "2026-05-04"
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-04-27"
+    },
+    {
+      "regionCode": "IS",
+      "regionName": "Iceland",
+      "firstShown": "2023-03-16",
+      "lastShown": "2025-01-31",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-11-07",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "JP",
+      "regionName": "Japan",
+      "lastShown": "2026-05-03"
+    },
+    {
+      "regionCode": "KE",
+      "regionName": "Kenya",
+      "lastShown": "2025-08-25"
+    },
+    {
+      "regionCode": "KH",
+      "regionName": "Cambodia",
+      "lastShown": "2025-12-11"
+    },
+    {
+      "regionCode": "KR",
+      "regionName": "South Korea",
+      "lastShown": "2026-05-04"
+    },
+    {
+      "regionCode": "KZ",
+      "regionName": "Kazakhstan",
+      "lastShown": "2025-01-24"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2023-03-08",
+      "lastShown": "2024-12-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2023-03-06",
+      "lastShown": "2024-09-24",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2023-03-07",
+      "lastShown": "2024-09-09",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MA",
+      "regionName": "Morocco",
+      "lastShown": "2025-03-10"
+    },
+    {
+      "regionCode": "MQ",
+      "regionName": "Martinique",
+      "firstShown": "2023-03-07",
+      "lastShown": "2024-09-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2023-03-07",
+      "lastShown": "2024-08-09",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "MY",
+      "regionName": "Malaysia",
+      "lastShown": "2026-04-18"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-11-07",
+      "impressions": {
+        "lowerBound": 70000,
+        "upperBound": 80000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 20000,
+            "upperBound": 25000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 40000,
+            "upperBound": 45000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2023-03-08",
+      "lastShown": "2024-09-02",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NZ",
+      "regionName": "New Zealand",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "PE",
+      "regionName": "Peru",
+      "lastShown": "2026-02-26"
+    },
+    {
+      "regionCode": "PH",
+      "regionName": "Philippines",
+      "lastShown": "2025-10-15"
+    },
+    {
+      "regionCode": "PK",
+      "regionName": "Pakistan",
+      "lastShown": "2025-09-21"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2023-03-06",
+      "lastShown": "2025-04-24",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-12-12",
+      "impressions": {
+        "lowerBound": 80000,
+        "upperBound": 90000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 30000,
+            "upperBound": 35000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 30000,
+            "upperBound": 35000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RE",
+      "regionName": "Reunion",
+      "firstShown": "2023-03-09",
+      "lastShown": "2024-08-20",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-03-19",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SA",
+      "regionName": "Saudi Arabia",
+      "lastShown": "2025-04-25"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2023-03-06",
+      "lastShown": "2024-10-20",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SG",
+      "regionName": "Singapore",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "SI",
+      "regionName": "Slovenia",
+      "firstShown": "2023-04-16",
+      "lastShown": "2024-10-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2023-04-18",
+      "lastShown": "2024-09-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TH",
+      "regionName": "Thailand",
+      "lastShown": "2025-08-14"
+    },
+    {
+      "regionCode": "TN",
+      "regionName": "Tunisia",
+      "lastShown": "2025-01-24"
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-05-07",
+      "impressions": {
+        "lowerBound": 90000,
+        "upperBound": 100000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 60000,
+            "upperBound": 70000
+          }
+        },
+        {
+          "surfaceCode": "SHOPPING",
+          "surfaceName": "Google Shopping",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 25000,
+            "upperBound": 30000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TW",
+      "regionName": "Taiwan",
+      "lastShown": "2025-12-22"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2025-09-17"
+    },
+    {
+      "regionCode": "VN",
+      "regionName": "Vietnam",
+      "lastShown": "2026-04-29"
+    },
+    {
+      "regionCode": "ZA",
+      "regionName": "South Africa",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/",
+      "description": "Hundreds of screen templates and components.",
+      "headline": "Join over 100k users & build"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR16330101194292723713",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR16330101194292723713",
+  "creativeRegions": [
+    "Germany",
+    "United States"
+  ],
+  "firstShown": "2024-09-30T18:51:55.663Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T15:36:53.932Z",
+  "numServedDays": 584,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17601618033288366830",
+  "regionStats": [
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2024-10-28",
+      "lastShown": "2026-01-26",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/",
+      "description": "FlutterFlow makes it easy for designers, developers, & entrepreneurs to build mobile apps.",
+      "headline": "Drag&Drop Mobile App Builder"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR09605513556560707585",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR09605513556560707585",
+  "creativeRegions": [
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "China",
+    "Colombia",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Malta",
+    "Martinique",
+    "Mexico",
+    "Netherlands",
+    "Norway",
+    "Pakistan",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "South Korea",
+    "Spain",
+    "Sweden",
+    "Turkiye",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2022-01-23T08:08:48.775Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T16:18:11.273Z",
+  "numServedDays": 1493,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17602309376160772393",
+  "regionStats": [
+    {
+      "regionCode": "AR",
+      "regionName": "Argentina",
+      "lastShown": "2025-06-17"
+    },
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-01-26",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "AU",
+      "regionName": "Australia",
+      "lastShown": "2024-10-30"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-11-10",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2023-03-06",
+      "lastShown": "2025-03-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2025-11-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-03-26"
+    },
+    {
+      "regionCode": "CN",
+      "regionName": "China",
+      "lastShown": "2025-07-29"
+    },
+    {
+      "regionCode": "CO",
+      "regionName": "Colombia",
+      "lastShown": "2025-11-05"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2023-03-03",
+      "lastShown": "2024-10-09",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2023-03-17",
+      "lastShown": "2025-02-23",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2023-03-02",
+      "lastShown": "2026-03-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-04-13",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2023-03-14",
+      "lastShown": "2025-05-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2023-03-09",
+      "lastShown": "2025-04-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-09-14",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2025-04-19"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-01-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2023-03-17",
+      "lastShown": "2025-09-11",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-11-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2025-10-16"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-04-25",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-01-12"
+    },
+    {
+      "regionCode": "IS",
+      "regionName": "Iceland",
+      "firstShown": "2023-03-06",
+      "lastShown": "2025-01-31",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2023-03-07",
+      "lastShown": "2026-04-19",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "KR",
+      "regionName": "South Korea",
+      "lastShown": "2025-07-05"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2023-03-08",
+      "lastShown": "2024-11-11",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2023-04-22",
+      "lastShown": "2024-12-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MQ",
+      "regionName": "Martinique",
+      "firstShown": "2023-08-07",
+      "lastShown": "2023-12-14",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2023-04-10",
+      "lastShown": "2024-10-19",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-04-15"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-05-24",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2023-03-16",
+      "lastShown": "2025-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PK",
+      "regionName": "Pakistan",
+      "lastShown": "2026-05-01"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2023-03-03",
+      "lastShown": "2025-08-25",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2023-03-04",
+      "lastShown": "2025-05-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2023-03-05",
+      "lastShown": "2025-06-23",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2023-03-06",
+      "lastShown": "2025-05-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2023-03-15",
+      "lastShown": "2024-10-07",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2023-03-02",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/",
+      "description": "Hundreds of screen templates and components.",
+      "headline": "Join over 100k users & build"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR17627639298637430785",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR17627639298637430785",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-05-02T08:29:01.395Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T01:29:27.935Z",
+  "numServedDays": 328,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/7905444598582469212",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/",
+      "description": "FlutterFlow makes it easy to create customized mobile apps.",
+      "headline": "Build Apps Visually"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR12957880529184620545",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR12957880529184620545",
+  "creativeRegions": [
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bangladesh",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Chile",
+    "Colombia",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Ecuador",
+    "Egypt",
+    "Estonia",
+    "Finland",
+    "France",
+    "Georgia",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Israel",
+    "Italy",
+    "Japan",
+    "Kazakhstan",
+    "Kenya",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Martinique",
+    "Mexico",
+    "Morocco",
+    "Netherlands",
+    "New Zealand",
+    "Norway",
+    "Pakistan",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Saudi Arabia",
+    "Singapore",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "Sweden",
+    "Taiwan",
+    "Thailand",
+    "Tunisia",
+    "Turkiye",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Vietnam"
+  ],
+  "firstShown": "2021-12-06T18:12:15.038Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-05T23:42:43.256Z",
+  "numServedDays": 1556,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17446359263744681174",
+  "regionStats": [
+    {
+      "regionCode": "AE",
+      "regionName": "United Arab Emirates",
+      "lastShown": "2025-02-10"
+    },
+    {
+      "regionCode": "AR",
+      "regionName": "Argentina",
+      "lastShown": "2026-02-12"
+    },
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-10-29",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "AU",
+      "regionName": "Australia",
+      "lastShown": "2026-05-04"
+    },
+    {
+      "regionCode": "BD",
+      "regionName": "Bangladesh",
+      "lastShown": "2026-03-24"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-09-25",
+      "impressions": {
+        "lowerBound": 15000,
+        "upperBound": 20000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 6000,
+            "upperBound": 7000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 6000,
+            "upperBound": 7000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2023-03-18",
+      "lastShown": "2024-12-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2025-09-04"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2024-10-21"
+    },
+    {
+      "regionCode": "CL",
+      "regionName": "Chile",
+      "lastShown": "2026-05-04"
+    },
+    {
+      "regionCode": "CO",
+      "regionName": "Colombia",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-01-10",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2023-03-02",
+      "lastShown": "2024-11-07",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-10-29",
+      "impressions": {
+        "lowerBound": 60000,
+        "upperBound": 70000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 20000,
+            "upperBound": 25000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 20000,
+            "upperBound": 25000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2023-03-07",
+      "lastShown": "2024-11-07",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "EC",
+      "regionName": "Ecuador",
+      "lastShown": "2025-08-22"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2023-03-08",
+      "lastShown": "2024-11-08",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "EG",
+      "regionName": "Egypt",
+      "lastShown": "2025-02-10"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-12-04",
+      "impressions": {
+        "lowerBound": 50000,
+        "upperBound": 60000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 15000,
+            "upperBound": 20000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 15000,
+            "upperBound": 20000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-08-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-04-01",
+      "impressions": {
+        "lowerBound": 45000,
+        "upperBound": 50000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 15000,
+            "upperBound": 20000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 15000,
+            "upperBound": 20000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2024-12-24"
+    },
+    {
+      "regionCode": "GE",
+      "regionName": "Georgia",
+      "lastShown": "2025-01-24"
+    },
+    {
+      "regionCode": "GH",
+      "regionName": "Ghana",
+      "lastShown": "2025-03-23"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2023-03-09",
+      "lastShown": "2025-07-19",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2023-04-10",
+      "lastShown": "2024-09-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-11-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2026-04-23"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2023-03-03",
+      "lastShown": "2024-10-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IL",
+      "regionName": "Israel",
+      "lastShown": "2026-05-02"
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-04-26"
+    },
+    {
+      "regionCode": "IS",
+      "regionName": "Iceland",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-02-03",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2023-03-02",
+      "lastShown": "2024-11-07",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "JP",
+      "regionName": "Japan",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "KE",
+      "regionName": "Kenya",
+      "lastShown": "2026-03-10"
+    },
+    {
+      "regionCode": "KR",
+      "regionName": "South Korea",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "KZ",
+      "regionName": "Kazakhstan",
+      "lastShown": "2025-01-24"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2023-03-08",
+      "lastShown": "2024-10-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2023-03-08",
+      "lastShown": "2025-01-11",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2023-03-20",
+      "lastShown": "2024-11-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MA",
+      "regionName": "Morocco",
+      "lastShown": "2025-03-10"
+    },
+    {
+      "regionCode": "MQ",
+      "regionName": "Martinique",
+      "firstShown": "2023-03-03",
+      "lastShown": "2024-08-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2023-03-05",
+      "lastShown": "2025-06-21",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "MY",
+      "regionName": "Malaysia",
+      "lastShown": "2026-03-07"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2023-03-01",
+      "lastShown": "2024-11-20",
+      "impressions": {
+        "lowerBound": 35000,
+        "upperBound": 40000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 10000,
+            "upperBound": 15000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 10000,
+            "upperBound": 15000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2023-03-17",
+      "lastShown": "2024-10-31",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NZ",
+      "regionName": "New Zealand",
+      "lastShown": "2026-05-02"
+    },
+    {
+      "regionCode": "PE",
+      "regionName": "Peru",
+      "lastShown": "2025-11-17"
+    },
+    {
+      "regionCode": "PH",
+      "regionName": "Philippines",
+      "lastShown": "2026-04-03"
+    },
+    {
+      "regionCode": "PK",
+      "regionName": "Pakistan",
+      "lastShown": "2025-04-09"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-07-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2023-03-01",
+      "lastShown": "2025-04-11",
+      "impressions": {
+        "lowerBound": 35000,
+        "upperBound": 40000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 15000,
+            "upperBound": 20000
+          }
+        },
+        {
+          "surfaceCode": "SHOPPING",
+          "surfaceName": "Google Shopping",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 10000,
+            "upperBound": 15000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2023-03-02",
+      "lastShown": "2025-03-07",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SA",
+      "regionName": "Saudi Arabia",
+      "lastShown": "2025-05-14"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2023-03-06",
+      "lastShown": "2024-09-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SG",
+      "regionName": "Singapore",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "SI",
+      "regionName": "Slovenia",
+      "firstShown": "2023-04-20",
+      "lastShown": "2024-12-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2023-03-19",
+      "lastShown": "2024-08-26",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TH",
+      "regionName": "Thailand",
+      "lastShown": "2026-02-24"
+    },
+    {
+      "regionCode": "TN",
+      "regionName": "Tunisia",
+      "lastShown": "2025-12-22"
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2023-03-01",
+      "lastShown": "2026-01-29",
+      "impressions": {
+        "lowerBound": 100000,
+        "upperBound": 125000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 60000,
+            "upperBound": 70000
+          }
+        },
+        {
+          "surfaceCode": "SHOPPING",
+          "surfaceName": "Google Shopping",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 35000,
+            "upperBound": 40000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TW",
+      "regionName": "Taiwan",
+      "lastShown": "2025-06-25"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2025-07-17"
+    },
+    {
+      "regionCode": "VN",
+      "regionName": "Vietnam",
+      "lastShown": "2026-04-15"
+    },
+    {
+      "regionCode": "ZA",
+      "regionName": "South Africa",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/",
+      "description": "Build Flutter and Firebase Apps Visually",
+      "headline": "Drag&Drop Flutter App Builder"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR09204778315976540161",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR09204778315976540161",
+  "creativeRegions": [
+    "Australia",
+    "Belgium",
+    "Brazil",
+    "Canada",
+    "Denmark",
+    "France",
+    "Germany",
+    "Ireland",
+    "Japan",
+    "Netherlands",
+    "New Zealand",
+    "Singapore",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2025-08-28T07:31:12.627Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-05T22:40:41.416Z",
+  "numServedDays": 251,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17067746576699280532",
+  "regionStats": [
+    {
+      "regionCode": "AU",
+      "regionName": "Australia",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 4000,
+        "upperBound": 5000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 4000,
+            "upperBound": 5000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 10000,
+        "upperBound": 15000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 10000,
+            "upperBound": 15000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 10000,
+        "upperBound": 15000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 10000,
+            "upperBound": 15000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 20000,
+        "upperBound": 25000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 20000,
+            "upperBound": 25000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 2000,
+        "upperBound": 3000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 2000,
+            "upperBound": 3000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "JP",
+      "regionName": "Japan",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "KR",
+      "regionName": "South Korea",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 6000,
+        "upperBound": 7000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 6000,
+            "upperBound": 7000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NZ",
+      "regionName": "New Zealand",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "SG",
+      "regionName": "Singapore",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "ZA",
+      "regionName": "South Africa",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/flutter/app_builder",
+      "description": "Build apps 10x faster with FlutterFlow AI. Design, build & launch your mobile app today.",
+      "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAZAAACAwEAAAAAAAAAAAAAAAAFBgMEBwD/xAAoEAACAgIBAwMDBQAAAAAAAAABAgMEBREAEkFRITFhM5TSExQVVXH/xAAYAQACAwAAAAAAAAAAAAAAAAAAAwECB//EACMRAAEDAQgDAAAAAAAAAAAAAAEAAgMhEjFxgaGx4fARQVH/2gAMAwEAAhEDEQA/AFjlmrjr91GelQt2UU6ZoIHcA+CQOVj7enG3JUEMOOSrmErVUqpJXUQzliW9WdiiEdRbff06QO3NAmlseAPeJ2S0C/gs1/TZP7OT8eUZEeKRo5UZHU6ZXGip8EH2425apj1vxZa3lAalrczVoo5laV1+oi7UBQX860G/zivftzX7s9yyQZZnLtoaA32HwPblYJXSVN2BFfldUKAa2Opukd21vXzrmh5mpbrYwVqeYr46ClZ/RqlLrxCWNkDHr0BtydP3+ofjeecmsW7NpYVszySrAgjiDsSEXwPA4TwOlc0g3d4zQCiefvvLXqY83nvft9yS2XlaQPKwGwpb16VAA7bOzwNzudxsbAxtkKF//9k=",
+      "headline": "FlutterFlow Price Plans - FlutterFlow – Build Smarter"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR10613010200124194817",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR10613010200124194817",
+  "creativeRegions": [
+    "Australia",
+    "Belgium",
+    "Brazil",
+    "Canada",
+    "Denmark",
+    "France",
+    "Germany",
+    "Ireland",
+    "Japan",
+    "Netherlands",
+    "South Africa",
+    "South Korea",
+    "Spain",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2025-05-08T20:27:07.773Z",
+  "format": "TEXT",
+  "lastShown": "2026-02-20T15:20:06.136Z",
+  "numServedDays": 286,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/18395178779353053183",
+  "regionStats": [
+    {
+      "regionCode": "AU",
+      "regionName": "Australia",
+      "lastShown": "2026-02-20"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2025-05-13",
+      "lastShown": "2026-02-18",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2026-02-20"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-02-19"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-05-13",
+      "lastShown": "2026-02-20",
+      "impressions": {
+        "lowerBound": 4000,
+        "upperBound": 5000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2025-05-13",
+      "lastShown": "2026-02-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2025-05-13",
+      "lastShown": "2026-02-20",
+      "impressions": {
+        "lowerBound": 2000,
+        "upperBound": 3000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-05-13",
+      "lastShown": "2026-02-20",
+      "impressions": {
+        "lowerBound": 4000,
+        "upperBound": 5000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 3000,
+            "upperBound": 4000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-02-20"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2025-05-13",
+      "lastShown": "2026-02-18",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "JP",
+      "regionName": "Japan",
+      "lastShown": "2026-02-19"
+    },
+    {
+      "regionCode": "KR",
+      "regionName": "South Korea",
+      "lastShown": "2026-02-19"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-05-13",
+      "lastShown": "2026-02-20",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-02-20"
+    },
+    {
+      "regionCode": "ZA",
+      "regionName": "South Africa",
+      "lastShown": "2026-02-20"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.dreamflow.com/",
+      "description": "Build deployable, AI-integrated, cross-platform apps in minutes with DreamFlow.",
+      "headline": "Bring your ideas to life"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR05927725141076213761",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR05927725141076213761",
+  "creativeRegions": [
+    "Belgium",
+    "Brazil",
+    "Denmark",
+    "France",
+    "Germany",
+    "Ireland",
+    "Netherlands",
+    "Spain",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2025-08-22T08:31:53.860Z",
+  "format": "TEXT",
+  "lastShown": "2026-02-20T15:31:42.717Z",
+  "numServedDays": 180,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/1949196075241364103",
+  "regionStats": [
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2025-08-22",
+      "lastShown": "2026-02-20",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2026-02-20"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-08-22",
+      "lastShown": "2026-02-20",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2025-08-28",
+      "lastShown": "2026-02-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2025-08-31",
+      "lastShown": "2026-02-19",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-08-22",
+      "lastShown": "2026-02-19",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-02-20"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2025-09-06",
+      "lastShown": "2026-02-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-08-22",
+      "lastShown": "2026-02-17",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-02-20"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.dreamflow.app/",
+      "description": "Dreamflow AI App Builder: The #1 text-to-app tool in 2025. Create apps in minutes today.",
+      "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAZAAADAAMAAAAAAAAAAAAAAAABBwgAAgP/xAApEAABAwIFAwMFAAAAAAAAAAABAgMEABEFBhIxUSFBcQcWYRMUIpGh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwBO0K2abcedQ0y2txxZCUIQkqUonYADc0zsq+j8ucwZGY5SoAUk/Tjs2U4D2KjsPAufkVQrioJ3IHmsBvtVCekeX/bOD4orEwwp9cxaVOJspJbb/EEHi+o/HfrSFxWacTxSbiBTp+6kOPaeNSibf2g5xJT8KWxLir0PsOJcbVwoG4qh1SG84ZcjPRsRmQWJTYUsw1pSvhSCog2sbg2ttU40ClJNykfqgcmcczRMoYF7Rw+O+orw7Q1I1pGgK1JJNu/QnpzScHQUAANhbxRqD//Z",
+      "headline": "Dreamflow No Code App Builder"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273/creative/CR08128939551503679489",
+  "advertiserId": "AR05875407165191094273",
+  "advertiserName": "FLUTTERFLOW",
+  "creativeId": "CR08128939551503679489",
+  "creativeRegions": [
+    "Algeria",
+    "Argentina",
+    "Australia",
+    "Austria",
+    "Bangladesh",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Cambodia",
+    "Cameroon",
+    "Canada",
+    "Costa Rica",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Dominican Republic",
+    "Egypt",
+    "Estonia",
+    "Ethiopia",
+    "Finland",
+    "France",
+    "Germany",
+    "Ghana",
+    "Greece",
+    "Hong Kong",
+    "Hungary",
+    "Iceland",
+    "India",
+    "Indonesia",
+    "Iraq",
+    "Ireland",
+    "Italy",
+    "Jordan",
+    "Kenya",
+    "Kuwait",
+    "Latvia",
+    "Lebanon",
+    "Lithuania",
+    "Luxembourg",
+    "Malaysia",
+    "Malta",
+    "Mexico",
+    "Morocco",
+    "Myanmar (Burma)",
+    "Nepal",
+    "Netherlands",
+    "Nigeria",
+    "Norway",
+    "Pakistan",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Qatar",
+    "Reunion",
+    "Romania",
+    "Saudi Arabia",
+    "Slovakia",
+    "Slovenia",
+    "South Africa",
+    "Spain",
+    "Sri Lanka",
+    "Sweden",
+    "Tanzania",
+    "Thailand",
+    "Tunisia",
+    "Turkiye",
+    "Uganda",
+    "Ukraine",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Uzbekistan",
+    "Vietnam",
+    "Zambia",
+    "Zimbabwe"
+  ],
+  "firstShown": "2025-03-27T20:05:39.766Z",
+  "format": "TEXT",
+  "lastShown": "2026-03-17T02:01:10.559Z",
+  "numServedDays": 348,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17732204865066549999",
+  "regionStats": [
+    {
+      "regionCode": "AE",
+      "regionName": "United Arab Emirates",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "AR",
+      "regionName": "Argentina",
+      "lastShown": "2026-03-09"
+    },
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-02-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "AU",
+      "regionName": "Australia",
+      "lastShown": "2026-03-09"
+    },
+    {
+      "regionCode": "BD",
+      "regionName": "Bangladesh",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-15",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2025-03-29",
+      "lastShown": "2026-03-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "CM",
+      "regionName": "Cameroon",
+      "lastShown": "2026-03-13"
+    },
+    {
+      "regionCode": "CR",
+      "regionName": "Costa Rica",
+      "lastShown": "2026-03-14"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-13",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2025-04-02",
+      "lastShown": "2026-02-23",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-13",
+      "impressions": {
+        "lowerBound": 2000,
+        "upperBound": 3000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 2000,
+            "upperBound": 3000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2025-03-31",
+      "lastShown": "2026-03-11",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DO",
+      "regionName": "Dominican Republic",
+      "lastShown": "2026-03-07"
+    },
+    {
+      "regionCode": "DZ",
+      "regionName": "Algeria",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-02",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "EG",
+      "regionName": "Egypt",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-05",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ET",
+      "regionName": "Ethiopia",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-13",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-13",
+      "impressions": {
+        "lowerBound": 2000,
+        "upperBound": 3000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 2000,
+            "upperBound": 3000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "GH",
+      "regionName": "Ghana",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-13",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HK",
+      "regionName": "Hong Kong",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-02-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2025-03-30",
+      "lastShown": "2026-03-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "IQ",
+      "regionName": "Iraq",
+      "lastShown": "2026-03-15"
+    },
+    {
+      "regionCode": "IS",
+      "regionName": "Iceland",
+      "firstShown": "2025-03-30",
+      "lastShown": "2026-02-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2025-03-29",
+      "lastShown": "2026-03-13",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "JO",
+      "regionName": "Jordan",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "KE",
+      "regionName": "Kenya",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "KH",
+      "regionName": "Cambodia",
+      "lastShown": "2026-03-14"
+    },
+    {
+      "regionCode": "KW",
+      "regionName": "Kuwait",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "LB",
+      "regionName": "Lebanon",
+      "lastShown": "2026-03-09"
+    },
+    {
+      "regionCode": "LK",
+      "regionName": "Sri Lanka",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2025-04-03",
+      "lastShown": "2026-03-08",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2025-04-06",
+      "lastShown": "2025-11-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2025-03-30",
+      "lastShown": "2026-03-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MA",
+      "regionName": "Morocco",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "MM",
+      "regionName": "Myanmar (Burma)",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2025-03-30",
+      "lastShown": "2026-03-14",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "MY",
+      "regionName": "Malaysia",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "NG",
+      "regionName": "Nigeria",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-16",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2025-04-01",
+      "lastShown": "2026-03-09",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NP",
+      "regionName": "Nepal",
+      "lastShown": "2026-03-15"
+    },
+    {
+      "regionCode": "PE",
+      "regionName": "Peru",
+      "lastShown": "2026-03-10"
+    },
+    {
+      "regionCode": "PH",
+      "regionName": "Philippines",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "PK",
+      "regionName": "Pakistan",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-16",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-15",
+      "impressions": {
+        "lowerBound": 1000,
+        "upperBound": 2000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 1000,
+            "upperBound": 2000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "QA",
+      "regionName": "Qatar",
+      "lastShown": "2026-02-24"
+    },
+    {
+      "regionCode": "RE",
+      "regionName": "Reunion",
+      "firstShown": "2025-03-29",
+      "lastShown": "2026-02-26",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-15",
+      "impressions": {
+        "lowerBound": 2000,
+        "upperBound": 3000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 2000,
+            "upperBound": 3000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SA",
+      "regionName": "Saudi Arabia",
+      "lastShown": "2026-03-07"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-15",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SI",
+      "regionName": "Slovenia",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-13",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2025-03-31",
+      "lastShown": "2026-03-14",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TH",
+      "regionName": "Thailand",
+      "lastShown": "2026-03-14"
+    },
+    {
+      "regionCode": "TN",
+      "regionName": "Tunisia",
+      "lastShown": "2026-03-13"
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2025-03-28",
+      "lastShown": "2026-03-16",
+      "impressions": {
+        "lowerBound": 5000,
+        "upperBound": 6000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 5000,
+            "upperBound": 6000
+          }
+        },
+        {
+          "surfaceCode": "SHOPPING",
+          "surfaceName": "Google Shopping",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TZ",
+      "regionName": "Tanzania",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "UA",
+      "regionName": "Ukraine",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "UG",
+      "regionName": "Uganda",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "UZ",
+      "regionName": "Uzbekistan",
+      "lastShown": "2026-03-14"
+    },
+    {
+      "regionCode": "VN",
+      "regionName": "Vietnam",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "ZA",
+      "regionName": "South Africa",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "ZM",
+      "regionName": "Zambia",
+      "lastShown": "2026-03-16"
+    },
+    {
+      "regionCode": "ZW",
+      "regionName": "Zimbabwe",
+      "lastShown": "2026-03-16"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR05875407165191094273?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.flutterflow.io/",
+      "description": "Develop and launch apps with your team in weeks. Add custom code and own your code.",
+      "logoUri": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIACAAIAMBIgACEQEDEQH/xAAZAAACAwEAAAAAAAAAAAAAAAAFBgMEBwD/xAAoEAACAgIBAwMDBQAAAAAAAAABAgMEBREAEkFRITFhM5TSExQVVXH/xAAYAQACAwAAAAAAAAAAAAAAAAAAAwECB//EACMRAAEDAQgDAAAAAAAAAAAAAAEAAgMhEjFxgaGx4fARQVH/2gAMAwEAAhEDEQA/AFjlmrjr91GelQt2UU6ZoIHcA+CQOVj7enG3JUEMOOSrmErVUqpJXUQzliW9WdiiEdRbff06QO3NAmlseAPeJ2S0C/gs1/TZP7OT8eUZEeKRo5UZHU6ZXGip8EH2425apj1vxZa3lAalrczVoo5laV1+oi7UBQX860G/zivftzX7s9yyQZZnLtoaA32HwPblYJXSVN2BFfldUKAa2Opukd21vXzrmh5mpbrYwVqeYr46ClZ/RqlLrxCWNkDHr0BtydP3+ofjeecmsW7NpYVszySrAgjiDsSEXwPA4TwOlc0g3d4zQCiefvvLXqY83nvft9yS2XlaQPKwGwpb16VAA7bOzwNzudxsbAxtkKF//9k=",
+      "headline": "AI-Powered App Builder - Own Your App’s Code"
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/844016240618226053",
+      "clickUrl": "https://www.flutterflow.io/",
+      "headline": "6G FlutterFlow Al-Powered App Builder - Own Your App’s Code",
+      "description": "Develop and launch apps with your team in weeks. Add custom code and own your code."
+    }
+  ]
+}]

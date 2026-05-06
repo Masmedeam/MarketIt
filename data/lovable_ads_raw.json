@@ -1,0 +1,156 @@
+[{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857/creative/CR00575421447527202817",
+  "advertiserId": "AR00393402838056697857",
+  "advertiserName": "Lovable Labs Inc.",
+  "creativeId": "CR00575421447527202817",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-01-15T17:00:24.815Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T17:11:29.091Z",
+  "numServedDays": 108,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/10831480564716846789",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/10831480564716846789",
+      "clickUrl": "https://www.lovable.dev/",
+      "headline": "Build Websites With Al",
+      "description": "Describe your idea and let Al build a real website with code, design, and logic included."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857/creative/CR08363516543358730241",
+  "advertiserId": "AR00393402838056697857",
+  "advertiserName": "Lovable Labs Inc.",
+  "creativeId": "CR08363516543358730241",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-12-03T22:10:12.482Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T17:12:21.928Z",
+  "numServedDays": 152,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/13731341140126263869",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/13731341140126263869",
+      "clickUrl": "https://www.lovable.dev/shopify/page-builder",
+      "headline": "Lovable: Shopify Page Builder - Better Shopify Pages In Mins",
+      "description": "oO Lovable With Lovable x Shopify, describe your vision and we generate your entire store using Al. Build something Lovable: Al-built Shopify store, seamless integration, live in minutes. Design templates. Build with no code. Pricing Custom Shopify Builds With Al Best Sh"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857/creative/CR14119857001672474625",
+  "advertiserId": "AR00393402838056697857",
+  "advertiserName": "Lovable Labs Inc.",
+  "creativeId": "CR14119857001672474625",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-01-15T17:32:14.168Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T16:35:30.543Z",
+  "numServedDays": 102,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/5064695696558911526",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5064695696558911526",
+      "clickUrl": "https://www.lovable.dev/ailvibe-coding",
+      "headline": "Lovable: Vibe Coding - Build Apps by Vibe Coding",
+      "description": "oO Lovable Build full-stack apps faster — without losing control of the code. Stop wiring boilerplate. Describe what you want... Pricing Vibe Coding Your Idea, Instantly Built How To Guides How To Videos"
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5064695696558911526",
+      "clickUrl": "https://www.lovable.dev/ailvibe-coding",
+      "headline": "Lovable: Vibe Coding - Build Apps by Vibe Coding",
+      "description": "oO Lovable Build full-stack apps faster — without losing control of the code. Stop wiring boilerplate. Describe what you want... Pricing Vibe Coding Your Idea, Instantly Built How To Guides How To Videos"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857/creative/CR15237271977283551233",
+  "advertiserId": "AR00393402838056697857",
+  "advertiserName": "Lovable Labs Inc.",
+  "creativeId": "CR15237271977283551233",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-01-15T22:45:12.072Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T17:10:31.777Z",
+  "numServedDays": 100,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/11516957747355653963",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/11516957747355653963",
+      "clickUrl": "https://www.lovable.dev/",
+      "headline": "Vibe Code With Al",
+      "description": "Stop wiring boilerplate. Describe what you want and let Al build real, editable code."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857/creative/CR02410972547215523841",
+  "advertiserId": "AR00393402838056697857",
+  "advertiserName": "Lovable Labs Inc.",
+  "creativeId": "CR02410972547215523841",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-01-21T18:53:04.992Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T16:57:09.408Z",
+  "numServedDays": 106,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/1690946869439111339",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR00393402838056697857?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/1690946869439111339",
+      "clickUrl": "https://www.lovable.dev/",
+      "headline": "Vibe Code With Al",
+      "description": "Stop wiring boilerplate. Describe what you want and let Al build real, editable code."
+    }
+  ]
+}]

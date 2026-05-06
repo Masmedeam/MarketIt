@@ -1,0 +1,466 @@
+[{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR06307441206850748417",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR06307441206850748417",
+  "creativeRegions": [
+    "France",
+    "Germany",
+    "Netherlands",
+    "Spain",
+    "United States"
+  ],
+  "firstShown": "2025-09-17T13:42:02.144Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T17:09:15.969Z",
+  "numServedDays": 232,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/2719473153168411007",
+  "regionStats": [
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-09-18",
+      "lastShown": "2026-05-02",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2025-09-26",
+      "lastShown": "2026-05-03",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-09-20",
+      "lastShown": "2026-04-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-09-18",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": true
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      },
+      "advertiserList": {
+        "included": false,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/2719473153168411007",
+      "clickUrl": "https://www.based4.com/",
+      "headline": "Build with Zero Code",
+      "description": "Finally, an app builder that speaks your language. Create without the tech headaches"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR11791578045377150977",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR11791578045377150977",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-02-26T01:31:35.794Z",
+  "format": "VIDEO",
+  "lastShown": "2026-05-06T17:05:38.593Z",
+  "numServedDays": 71,
+  "previewUrl": "https://i.ytimg.com/vi/FXLmWojBELE/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Build it your way",
+      "headline": "Build it your way",
+      "videoUrl": "https://www.youtube.com/watch?v=FXLmWojBELE"
+    },
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Build it your way",
+      "headline": "Build it your way",
+      "videoUrl": "https://www.youtube.com/watch?v=FXLmWojBELE"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR08424733665711357953",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR08424733665711357953",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-03-19T20:20:59.537Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T17:11:32.375Z",
+  "numServedDays": 49,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/3461225736919223364",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/3461225736919223364",
+      "clickUrl": "https://based4.com",
+      "headline": "Game Creation, Simplified",
+      "description": "Turn your vision into reality. Build your game with Al, no coding experience needed"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR18411556866942304257",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR18411556866942304257",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-07-31T10:23:53.757Z",
+  "format": "VIDEO",
+  "lastShown": "2026-05-06T17:06:22.073Z",
+  "numServedDays": 280,
+  "previewUrl": "https://i.ytimg.com/vi/OugxDOargKI/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=OugxDOargKI"
+    },
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=OugxDOargKI"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR01464962913159610369",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR01464962913159610369",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-12-24T15:48:14.712Z",
+  "format": "VIDEO",
+  "lastShown": "2026-05-06T17:13:02.752Z",
+  "numServedDays": 134,
+  "previewUrl": "https://i.ytimg.com/vi/Wa66C56CFRE/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=Wa66C56CFRE"
+    },
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=Wa66C56CFRE"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR06161493132891389953",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR06161493132891389953",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-09-21T14:28:39.391Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T17:14:40.779Z",
+  "numServedDays": 218,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/48175949246656367",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": true
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      },
+      "advertiserList": {
+        "included": false,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.base44.com/",
+      "description": "Turn your vision into reality. Build your game with AI, no coding experience needed",
+      "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAJFBMVEVHcEz/mTz/mDr/mDr/mDr/mDr/lzr/mDv/mDv/lzr/mDr/mDtRYdGzAAAAC3RSTlMACU5CgNdjFTiVtbPYcREAAACXSURBVDiNrZJLEsQgCAUV+ajc/76z0JhIIJmqmd6+VoqnKf2Xyohco7R0nRA4sZBeoNs1rAbcc7S5an88b+4QL1ctSyBf0LVfkCtPoUcCTSHKVfPoNxYg3nGAUUkH7TvhlQwh8ramPDe9iko54hBqcTl/VfBal5/pVrGVIHKbL6YN2OdDTlYI5y949UHsxKN0bA3BTv+RDzgsE9IjuflIAAAAAElFTkSuQmCC",
+      "headline": "Your Game Vision, with Base44"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR07430575360913178625",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR07430575360913178625",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-08-06T14:58:14.234Z",
+  "format": "VIDEO",
+  "lastShown": "2026-05-06T17:12:28.669Z",
+  "numServedDays": 274,
+  "previewUrl": "https://i.ytimg.com/vi/OugxDOargKI/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=OugxDOargKI"
+    },
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=OugxDOargKI"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR18161016469490499585",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR18161016469490499585",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-09-22T00:44:54.601Z",
+  "format": "VIDEO",
+  "lastShown": "2026-05-06T17:02:27.989Z",
+  "numServedDays": 159,
+  "previewUrl": "https://i.ytimg.com/vi/xv83fdyJBPQ/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=xv83fdyJBPQ"
+    },
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Bring your ideas to life",
+      "headline": "Bring your ideas to life",
+      "videoUrl": "https://www.youtube.com/watch?v=xv83fdyJBPQ"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR01476362237399531521",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR01476362237399531521",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-03-24T00:07:27.102Z",
+  "format": "VIDEO",
+  "lastShown": "2026-05-06T17:15:45.118Z",
+  "numServedDays": 45,
+  "previewUrl": "https://i.ytimg.com/vi/EKCqFUnueso/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "clickUrl": "https://base44.com/lp-website",
+      "description": "From idea to website",
+      "headline": "From idea to website",
+      "videoUrl": "https://www.youtube.com/watch?v=EKCqFUnueso"
+    },
+    {
+      "clickUrl": "https://base44.com/lp-website",
+      "description": "From idea to website",
+      "headline": "From idea to website",
+      "videoUrl": "https://www.youtube.com/watch?v=EKCqFUnueso"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR05773566893533167617/creative/CR07900107327515131905",
+  "advertiserId": "AR05773566893533167617",
+  "advertiserName": "WIX.COM LTD.",
+  "creativeId": "CR07900107327515131905",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-02-16T17:23:19.618Z",
+  "format": "VIDEO",
+  "lastShown": "2026-05-06T17:09:21.946Z",
+  "numServedDays": 80,
+  "previewUrl": "https://i.ytimg.com/vi/cZgybqhi7FY/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=base44.com",
+  "variations": [
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Its app to you",
+      "headline": "Its app to you",
+      "videoUrl": "https://www.youtube.com/watch?v=cZgybqhi7FY"
+    },
+    {
+      "clickUrl": "https://base44.com/lp-en",
+      "description": "Its app to you",
+      "headline": "Its app to you",
+      "videoUrl": "https://www.youtube.com/watch?v=cZgybqhi7FY"
+    }
+  ]
+}]

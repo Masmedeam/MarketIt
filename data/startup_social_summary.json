@@ -1,0 +1,102 @@
+[
+  {
+    "startupQuery": "Base44",
+    "posts": 5,
+    "avgLikes": 15.6,
+    "avgReplies": 2.4,
+    "avgReposts": 1.8,
+    "avgViews": 1803.6,
+    "maxLikes": 61,
+    "maxReplies": 7
+  },
+  {
+    "startupQuery": "Bolt",
+    "posts": 5,
+    "avgLikes": 37,
+    "avgReplies": 2.2,
+    "avgReposts": 4.8,
+    "avgViews": 3154.2,
+    "maxLikes": 141,
+    "maxReplies": 8
+  },
+  {
+    "startupQuery": "FlutterFlow",
+    "posts": 5,
+    "avgLikes": 16.4,
+    "avgReplies": 0.6,
+    "avgReposts": 1,
+    "avgViews": 127935.8,
+    "maxLikes": 69,
+    "maxReplies": 2
+  },
+  {
+    "startupQuery": "Glide",
+    "posts": 5,
+    "avgLikes": 3.8,
+    "avgReplies": 0,
+    "avgReposts": 0.8,
+    "avgViews": 546.8,
+    "maxLikes": 5,
+    "maxReplies": 0
+  },
+  {
+    "startupQuery": "Kilo",
+    "posts": 5,
+    "avgLikes": 3.2,
+    "avgReplies": 0.4,
+    "avgReposts": 0.4,
+    "avgViews": 346.6,
+    "maxLikes": 5,
+    "maxReplies": 1
+  },
+  {
+    "startupQuery": "Lovable",
+    "posts": 5,
+    "avgLikes": 314.6,
+    "avgReplies": 30,
+    "avgReposts": 21.6,
+    "avgViews": 45564.6,
+    "maxLikes": 615,
+    "maxReplies": 56
+  },
+  {
+    "startupQuery": "Replit",
+    "posts": 5,
+    "avgLikes": 88.2,
+    "avgReplies": 22.2,
+    "avgReposts": 6.8,
+    "avgViews": 8665.8,
+    "maxLikes": 145,
+    "maxReplies": 51
+  },
+  {
+    "startupQuery": "Softr",
+    "posts": 5,
+    "avgLikes": 4.4,
+    "avgReplies": 0,
+    "avgReposts": 0.6,
+    "avgViews": 203.6,
+    "maxLikes": 8,
+    "maxReplies": 0
+  },
+  {
+    "startupQuery": "Thunkable",
+    "posts": 5,
+    "avgLikes": 0.4,
+    "avgReplies": 0,
+    "avgReposts": 0,
+    "avgViews": 123.6,
+    "maxLikes": 1,
+    "maxReplies": 0
+  },
+  {
+    "startupQuery": "v0",
+    "posts": 2,
+    "avgLikes": 207,
+    "avgReplies": 12,
+    "avgReposts": 11,
+    "avgViews": 15581.5,
+    "maxLikes": 269,
+    "maxReplies": 18
+  }
+]

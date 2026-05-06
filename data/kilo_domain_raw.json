@@ -1,0 +1,2283 @@
+[{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR05677445259160715265",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR05677445259160715265",
+  "creativeRegions": [
+    "Austria",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "United States"
+  ],
+  "firstShown": "2026-04-13T16:57:40.157Z",
+  "format": "TEXT",
+  "lastShown": "2026-04-17T20:11:23.640Z",
+  "numServedDays": 5,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/1686010755809420011",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-04-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/1686010755809420011",
+      "clickUrl": "http://www.kilo.ai/",
+      "headline": "What is MCP?",
+      "description": "[a Kilo Code Hosted OpenClaw Al agent with 500+ Al models and enterprise-level security. Tired of Al setup hassles? KiloClaw makes it easy. Set up in minutes. Introduction to the Model Context Protocol"
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/1686010755809420011",
+      "clickUrl": "http://www.kilo.ai/",
+      "headline": "What is MCP?",
+      "description": "[a Kilo Code Hosted OpenClaw Al agent with 500+ Al models and enterprise-level security. Tired of Al setup hassles? KiloClaw makes it easy. Set up in minutes. Introduction to the Model Context Protocol"
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/1686010755809420011",
+      "clickUrl": "http://www.kilo.ai/",
+      "headline": "What is MCP?",
+      "description": "[a Kilo Code Hosted OpenClaw Al agent with 500+ Al models and enterprise-level security. Tired of Al setup hassles? KiloClaw makes it easy. Set up in minutes. Introduction to the Model Context Protocol"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR14868681182475714561",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR14868681182475714561",
+  "creativeRegions": [
+    "Austria",
+    "Canada",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Luxembourg",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2026-02-24T19:05:09.805Z",
+  "format": "VIDEO",
+  "lastShown": "2026-04-17T20:16:53.428Z",
+  "numServedDays": 53,
+  "previewUrl": "https://i.ytimg.com/vi/FzFeij4-ub8/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CH",
+      "regionName": "Switzerland",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-02-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      },
+      "topicOfInterest": {
+        "included": true,
+        "excluded": false
+      },
+      "advertiserList": {
+        "included": true,
+        "excluded": false
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "https://kilo.ai/landing/vs-code/VS-Code/Extension",
+      "headline": "VS Code Extension",
+      "videoUrl": "https://www.youtube.com/watch?v=FzFeij4-ub8"
+    },
+    {
+      "clickUrl": "https://kilo.ai/landing/vs-code/VS-Code/Extension",
+      "cta": "DOWNLOAD",
+      "description": "Access Claude, GPT-5, Gemini 3 Pro & 500+ models. No API keys required.",
+      "headline": "Kilo — The #1 AI Coding Agent on OpenRouter. Generate, Debug & Ship Code Faster.",
+      "videoUrl": "https://www.youtube.com/watch?v=FzFeij4-ub8"
+    },
+    {
+      "clickUrl": "https://kilo.ai/landing/vs-code/VS-Code/Extension",
+      "cta": "DOWNLOAD",
+      "description": "Access Claude, GPT-5, Gemini 3 Pro & 500+ models. No API keys required.",
+      "headline": "Kilo — The #1 AI Coding Agent on OpenRouter. Generate, Debug & Ship Code Faster.",
+      "videoUrl": "https://www.youtube.com/watch?v=FzFeij4-ub8"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR15803313207646355457",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR15803313207646355457",
+  "creativeRegions": [
+    "Austria",
+    "Canada",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Luxembourg",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2026-04-02T21:41:03.495Z",
+  "format": "TEXT",
+  "lastShown": "2026-04-17T20:10:52.945Z",
+  "numServedDays": 16,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/14776620251457350182",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CH",
+      "regionName": "Switzerland",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-04-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/14776620251457350182",
+      "description": "E Kilo Code <dynamically generated based on landing page co... Create isolated worktrees per agent to avoid agents stepping on each other. Compare GPT-5.4, Claude, Gemini, and 500+ models on the same prompt."
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/14776620251457350182",
+      "description": "E Kilo Code <dynamically generated based on landing page co... Create isolated worktrees per agent to avoid agents stepping on each other. Compare GPT-5.4, Claude, Gemini, and 500+ models on the same prompt."
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/14776620251457350182",
+      "description": "E Kilo Code <dynamically generated based on landing page co... Create isolated worktrees per agent to avoid agents stepping on each other. Compare GPT-5.4, Claude, Gemini, and 500+ models on the same prompt."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR01939897785411174401",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR01939897785411174401",
+  "creativeRegions": [
+    "Austria",
+    "Canada",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Luxembourg",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2026-02-26T08:07:10.517Z",
+  "format": "TEXT",
+  "lastShown": "2026-04-17T20:24:57.158Z",
+  "numServedDays": 51,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/9729040326497355083",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CH",
+      "regionName": "Switzerland",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/9729040326497355083",
+      "clickUrl": "https://www.kilo.ai/vs-code/extension",
+      "headline": "Kilo Code vs Replit - Al Coding in Your IDE",
+      "description": "Kilo Code Compare Kilo Code and Replit. Get professional Al coding assistance in VS Code or JetBrains instead of the browser. 500+ models, BYOK, open source."
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/9729040326497355083",
+      "clickUrl": "https://www.kilo.ai/vs-code/extension",
+      "headline": "Kilo Code vs Replit - Al Coding in Your IDE",
+      "description": "Kilo Code Compare Kilo Code and Replit. Get professional Al coding assistance in VS Code or JetBrains instead of the browser. 500+ models, BYOK, open source."
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/9729040326497355083",
+      "clickUrl": "https://www.kilo.ai/vs-code/extension",
+      "headline": "Kilo Code vs Replit - Al Coding in Your IDE",
+      "description": "Kilo Code Compare Kilo Code and Replit. Get professional Al coding assistance in VS Code or JetBrains instead of the browser. 500+ models, BYOK, open source."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR10979343517171580929",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR10979343517171580929",
+  "creativeRegions": [
+    "Austria",
+    "Canada",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Luxembourg",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2026-02-25T16:35:01.483Z",
+  "format": "TEXT",
+  "lastShown": "2026-04-17T20:11:23.640Z",
+  "numServedDays": 52,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/7906666026613679272",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CH",
+      "regionName": "Switzerland",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-03-03",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/7906666026613679272",
+      "clickUrl": "https://kilo.ai",
+      "headline": "Execute CLI commands - Kilo Code Executes",
+      "description": "® www.kilo.ai/ Perform system operations, install dependencies, build projects, start servers Build, ship, and iterate faster with the most popular open source coding agent. #1 on OpenRouter. Latest Al Models. Install dependencies Open source coding agent"
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/7906666026613679272",
+      "clickUrl": "https://kilo.ai",
+      "headline": "Execute CLI commands - Kilo Code Executes",
+      "description": "® www.kilo.ai/ Perform system operations, install dependencies, build projects, start servers Build, ship, and iterate faster with the most popular open source coding agent. #1 on OpenRouter. Latest Al Models. Install dependencies Open source coding agent"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR14203869173322350593",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR14203869173322350593",
+  "creativeRegions": [
+    "Austria",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "United States"
+  ],
+  "firstShown": "2026-02-25T15:05:58.825Z",
+  "format": "TEXT",
+  "lastShown": "2026-04-17T20:14:55.207Z",
+  "numServedDays": 52,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/826953627512815714",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-03-02",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-02-27",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-03-02",
+      "lastShown": "2026-04-10"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-02-28",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-03-03",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-02-27",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-02-27",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-03-01",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-03-11",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-02-27",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-03-05",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-03-02",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-03-03",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-03-01",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-02-28",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-03-03",
+      "lastShown": "2026-04-13"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-03-04",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-16"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/826953627512815714",
+      "clickUrl": "https://www.kilo.ai/",
+      "headline": "Run OpenClaw for free - Scheduled Tasks & Cron",
+      "description": "E Kilo Code One-click deployment and transparent 1:1 pricing with zero markup on Al tokens. 500+ Models KiloClaw offers hosted OpenClaw with 500+ Al models. 50+ Chat Platforms Enterprise-grade Al, hosted and managed by Kilo. Experience the difference. Slack Products Explore Features"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR02289562136814288897",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR02289562136814288897",
+  "creativeRegions": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Canada",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Mexico",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2026-03-24T14:10:59.243Z",
+  "format": "VIDEO",
+  "lastShown": "2026-04-17T20:14:19.798Z",
+  "numServedDays": 25,
+  "previewUrl": "https://i.ytimg.com/vi/efA1eFRGezE/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SI",
+      "regionName": "Slovenia",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-03-24",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      },
+      "advertiserList": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "videoUrl": "https://rr5---sn-vgqsrnld.googlevideo.com/videoplayback?expire=1778117969&ei=0Xz7aauKMbmN2O4PkZbG0Aw&ip=107.175.71.174&id=79f0357854467b31&itag=22&source=youtube&requiressl=yes&xpc=Eghovf3BOnoBAQ==&met=1778089169,&mh=Wm&mm=31&mn=sn-vgqsrnld&ms=au&mv=u&mvi=5&pl=24&rms=au,au&susc=daps&obr=googlesyndication.com&ctier=L&mime=video/mp4&vprv=1&rqh=1&dur=29.860&lmt=1776142980507887&mt=1778088948&txp=5432534&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,susc,obr,ctier,mime,vprv,rqh,dur,lmt&sig=AHEqNM4wRQIhALKxH5E2aASCBUwH_AuXVRni-b8BT2LZnvZSaqZwWwPuAiACDrgl9cqRD7zn1Io29Whs-3eAH-gG4OXKE9K8MPw8QQ==&lsparams=met,mh,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRAIgF6Rsf4g5IVmDLEUraotv52H9WH_qlKjOiG5pfsHVsDsCIEd09ALLbNxDfqWTEvslD_KkQ5vx3f1klxnjtFTQmws_"
+    },
+    {
+      "videoUrl": "https://rr5---sn-vgqsrnzz.googlevideo.com/videoplayback?expire=1778117970&ei=0nz7advIA_rdsc8P5NDH2Ao&ip=107.175.71.174&id=8e85c4ba1656b602&itag=22&source=youtube&requiressl=yes&xpc=Eghovf3BOnoBAQ==&met=1778089170,&mh=cw&mm=31&mn=sn-vgqsrnzz&ms=au&mv=u&mvi=5&pl=24&rms=au,au&susc=daps&obr=googlesyndication.com&ctier=L&mime=video/mp4&vprv=1&rqh=1&dur=30.069&lmt=1776197931827238&mt=1778088691&txp=4432534&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,susc,obr,ctier,mime,vprv,rqh,dur,lmt&sig=AHEqNM4wRQIhAORV-aJHUKC8XKnmlhaJhHSV4Q4CDdquV7ZrMAiGbkN_AiBV_fen4M8tgdziZElS_N8hDLa2W9JnAzCcxQbKpg8yXg==&lsparams=met,mh,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRQIgXrnN8t0SbNwaq-lNHnbdbDlMl0bx0a3PG7ts4OMkVW8CIQDtvHMyrPHZcS1dn5-wqjFGhS4741nHoaLulwogWQLFyg=="
+    },
+    {
+      "clickUrl": "https://kilo.ai/kiloclaw",
+      "description": "Your personal AI agent, managed and secured by Kilo. Zero headaches.",
+      "headline": "KiloClaw — Hosted OpenClaw",
+      "videoUrl": "https://www.youtube.com/watch?v=efA1eFRGezE"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR08008731379758006273",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR08008731379758006273",
+  "creativeRegions": [
+    "Austria",
+    "Belgium",
+    "Canada",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Luxembourg",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Spain",
+    "Sweden",
+    "Switzerland",
+    "United Kingdom",
+    "United States"
+  ],
+  "firstShown": "2026-02-25T12:10:35.439Z",
+  "format": "TEXT",
+  "lastShown": "2026-04-17T20:22:02.583Z",
+  "numServedDays": 52,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/645974121554847759",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2026-03-04",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CH",
+      "regionName": "Switzerland",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-02-25",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/645974121554847759",
+      "clickUrl": "https://kilo.ai",
+      "headline": "Run OpenClaw for free - No SSH, No Docker, No YAML",
+      "description": "® www.kilo.ai/ Hosted OpenClaw Al agent with 500+ Al models and enterprise-level security. KiloClaw offers hosted OpenClaw with 500+ Al models. #1 on OpenRouter. Latest Al Models. 500+ Models One-click deployment and transparent 1:1 pricing with zero markup on Al tokens. 50+ Chat Platforms Enterprise-grade Al, hosted and managed by Kilo. Experience the difference."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR07808992310749822977",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR07808992310749822977",
+  "creativeRegions": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Canada",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Mexico",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "United States"
+  ],
+  "firstShown": "2026-03-13T16:34:56.136Z",
+  "format": "VIDEO",
+  "lastShown": "2026-04-17T20:19:14.764Z",
+  "numServedDays": 36,
+  "previewUrl": "https://i.ytimg.com/vi/RxZTd1zVdzQ/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-03-17",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2026-03-15",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-03-18",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-03-19",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-03-15",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2026-03-17",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-03-19",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2026-03-19",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-03-19",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-03-15",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SI",
+      "regionName": "Slovenia",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-03-18",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      },
+      "advertiserList": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "videoUrl": "https://rr2---sn-ab5l6nrz.googlevideo.com/videoplayback?expire=1778117979&ei=23z7aZ2-OLWpueEPqMH-4Aw&ip=107.172.148.58&id=471653775cd57734&itag=22&source=youtube&requiressl=yes&xpc=Eghovf3BOnoBAQ==&met=1778089179,&mh=O_&mm=31&mn=sn-ab5l6nrz&ms=au&mv=u&mvi=2&pl=24&rms=au,au&susc=daps&obr=googlesyndication.com&ctier=L&mime=video/mp4&vprv=1&rqh=1&dur=87.933&lmt=1771308159263535&mt=1778088015&txp=5532534&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,susc,obr,ctier,mime,vprv,rqh,dur,lmt&sig=AHEqNM4wRQIhAMpyfJE31RukfN46-SQ6Yqryx58o8bI-WnaXPOMORGumAiA9qTvxeVMMTA9fR6gNbM9ILAe0ai9LMbowaNNaOdSbgQ==&lsparams=met,mh,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRAIgXsMmFxHhYIQ2DMGvQCL7c463WSUtYL4FZ5dVDdEv4UECIEVNUWV5uT3V3yo4SBVJrfQ82OM2kZwm9Aset7DpWp0i"
+    },
+    {
+      "clickUrl": "https://kilo.ai/kiloclaw",
+      "description": "Your personal AI agent, managed and secured by Kilo. Zero headaches.",
+      "headline": "KiloClaw — Hosted OpenClaw",
+      "videoUrl": "https://www.youtube.com/watch?v=RxZTd1zVdzQ"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR12372306002307973121/creative/CR01033977582254555137",
+  "advertiserId": "AR12372306002307973121",
+  "advertiserName": "KILO CODE INC.",
+  "creativeId": "CR01033977582254555137",
+  "creativeRegions": [
+    "Austria",
+    "Belgium",
+    "Bulgaria",
+    "Canada",
+    "Croatia",
+    "Cyprus",
+    "Czechia",
+    "Denmark",
+    "Estonia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "Ireland",
+    "Italy",
+    "Latvia",
+    "Lithuania",
+    "Luxembourg",
+    "Malta",
+    "Mexico",
+    "Netherlands",
+    "Norway",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Slovakia",
+    "Slovenia",
+    "Spain",
+    "Sweden",
+    "United States"
+  ],
+  "firstShown": "2026-03-13T15:16:17.925Z",
+  "format": "VIDEO",
+  "lastShown": "2026-04-17T20:19:32.468Z",
+  "numServedDays": 36,
+  "previewUrl": "https://i.ytimg.com/vi/Y4bBVzAXDRo/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-03-17",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CY",
+      "regionName": "Cyprus",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-03-16",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "DK",
+      "regionName": "Denmark",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "EE",
+      "regionName": "Estonia",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "FI",
+      "regionName": "Finland",
+      "firstShown": "2026-03-15",
+      "lastShown": "2026-04-16"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2026-03-17",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-03-18",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LU",
+      "regionName": "Luxembourg",
+      "firstShown": "2026-03-16",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "LV",
+      "regionName": "Latvia",
+      "firstShown": "2026-03-14",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2026-03-19",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-03-16",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-03-19",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SE",
+      "regionName": "Sweden",
+      "firstShown": "2026-03-18",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SI",
+      "regionName": "Slovenia",
+      "firstShown": "2026-03-13",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "SK",
+      "regionName": "Slovakia",
+      "firstShown": "2026-03-18",
+      "lastShown": "2026-04-17"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-17"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=kilo.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      },
+      "advertiserList": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "videoUrl": "https://rr1---sn-vgqsrnd7.googlevideo.com/videoplayback?expire=1778117991&ei=53z7adPJK7DAruEPzYe5qAk&ip=192.210.230.215&id=6386c15730170d1a&itag=22&source=youtube&requiressl=yes&xpc=Eghovf3BOnoBAQ==&cps=245&met=1778089191,&mh=j-&mm=31&mn=sn-vgqsrnd7&ms=au&mv=u&mvi=1&pl=24&rms=au,au&susc=daps&obr=googlesyndication.com&ctier=L&mime=video/mp4&vprv=1&rqh=1&dur=98.824&lmt=1773913092116944&mt=1778088691&txp=5432534&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,susc,obr,ctier,mime,vprv,rqh,dur,lmt&sig=AHEqNM4wRQIhAOPiFWk1IfkkXftoauNUtKqpOhC6fSa1pvaSQt7j-bkEAiB5N5-7nS7H3taxOYN8pqAW_pGo_ukr3cjBzxYuvhiBIw==&lsparams=cps,met,mh,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRAIgS23KxvAwIi2NPbMvAqy2Pqqka99IHMyr_MFWjwu540YCIDATi3-ORAEmIHvNDhehYJ-O35MDppgXz0aVvada3S7d"
+    },
+    {
+      "clickUrl": "https://kilo.ai/kiloclaw",
+      "description": "Your personal AI agent, managed and secured by Kilo. Zero headaches.",
+      "headline": "KiloClaw — Hosted OpenClaw",
+      "videoUrl": "https://www.youtube.com/watch?v=Y4bBVzAXDRo"
+    }
+  ]
+}]

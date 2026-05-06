@@ -1,0 +1,690 @@
+[{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR05484031105021509633",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR05484031105021509633",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-10-28T07:00:00.000Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-05T16:17:50.055Z",
+  "numServedDays": 190,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/725569855441755327",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/725569855441755327",
+      "clickUrl": "https://www.onspace.ai/",
+      "headline": "Free Al app builder",
+      "description": "From idea to app with agentic Al in minutes"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR04109508804272455681",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR04109508804272455681",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-11-17T12:19:17.814Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T06:10:09.189Z",
+  "numServedDays": 170,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/16929116116414920731",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/16929116116414920731",
+      "clickUrl": "https://www.onspace.ai/",
+      "headline": "Al App Builder for Startups - Lovable for Mobile App Builder",
+      "description": "OnSpace Revenue-Ready App Generator Full Stack for Indie Hackers"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR09383545025318617089",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR09383545025318617089",
+  "creativeRegions": [
+    "Netherlands",
+    "United States"
+  ],
+  "firstShown": "2025-11-17T16:18:30.375Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-05T23:44:41.803Z",
+  "numServedDays": 170,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/9205357443383274235",
+  "regionStats": [
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-11-23",
+      "lastShown": "2026-04-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": true
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/9205357443383274235",
+      "clickUrl": "https://onspace.ai",
+      "description": "Build full-stack apps on OnSpace. Design, databases, and workflows—all without code."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR07148935551947636737",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR07148935551947636737",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-01-08T13:50:10.032Z",
+  "format": "TEXT",
+  "lastShown": "2026-02-03T03:47:39.497Z",
+  "numServedDays": 26,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/17748411499408264156",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-02-02"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/17748411499408264156",
+      "clickUrl": "https://onspace.ai",
+      "description": "Build full-stack apps on OnSpace. Design, databases, and workflows—all without code."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR15748993871490580481",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR15748993871490580481",
+  "creativeRegions": [
+    "France",
+    "United States"
+  ],
+  "firstShown": "2025-11-21T12:12:08.629Z",
+  "format": "TEXT",
+  "lastShown": "2025-12-25T06:54:20.307Z",
+  "numServedDays": 34,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/2866203524712757938",
+  "regionStats": [
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-11-21",
+      "lastShown": "2025-12-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2025-12-24"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": true
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/2866203524712757938",
+      "clickUrl": "https://www.onspace.ai/",
+      "headline": "No-Code Al App Builder",
+      "description": "Build stunning mobile and web apps instantly with our powerful no-code Al platform."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR05009630457982091265",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR05009630457982091265",
+  "creativeRegions": [
+    "Germany",
+    "United States"
+  ],
+  "firstShown": "2025-09-15T13:59:36.157Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-05T19:07:20.229Z",
+  "numServedDays": 231,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/12642879857341167342",
+  "regionStats": [
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-09-18",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": true
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "clickUrl": "www.onspace.ai/",
+      "description": "Revenue-Ready App Generator Full Stack for Indie Hackers",
+      "logoUri": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEJklEQVRYhc2XPSxsaRjHf+fYIYKZDC8K2S0MQYRkhi1kOorbYLdS3BAiJDQ2kWiVGo2r2G2IRCForKhElD6yVkQQHzu22A0JXq7LGB/DzBZnZszH8c7YvcX+u3Pe5zz//3nO8z7v/2i8A0KIH4APQC1QDNhDS5+BP4HfgUUp5XyqObUUSPOAUeDje8QCU0CflPLyXwsQQnwC+t5JHI9RKeVP7xIghLACHiD/P5KHcQGUSClvkgoQQnwL/JUsYzAY5PIytroWiwWbzaZ67Dsp5d9vChBC2IBrVYZAIMDV1RUAnZ2dOJ1OsrOzub6+Zn19nZmZGQDy8vLQNNMC26IrES/gHEXZb25ueHp6YmZmhpaWFtMYv9/P+Pg4vb295OTkkJGRER9yIaUsCF/oUeSfVORSSlwuFz6f701yMD5DT08P5+fnOBwOnp6e4kPyQ1yvAkJb7c1uv7+/p7KykrW1NTIzM98kj2HJz6ewsJCXlxez5b4QZ6QCo6pkd3d3LC8vp0QMRoO6XC4WFxdVgkejBbw5ZKSUDA4OUlhYmBJ5IBCgpqaGra0thBCq0I8Aemi8KtHa2goYDaaC3++nuro6FXLAGO06xmw3RTAYBKC0tBQwGmxpaYnn5+eE2P39fcrKytjd3aW7uxspZVIBwAdNCPEb8L3Z6uPjI2VlZWxsbMSI0nWdoaEhqqqq8Hq9zM3NMTs7i8fjweFwRGLsdjtpaWkqARvfYJxqpggGgwn7WNM0hoeHGRgYiLnf1taGw+GIxIyNjdHV1ZXsUxTrvB6pCUhPT2dlZSXhfmVlJQBCiAhBc3NzTExTU5OKOAy7rlrVdWP57Ows5r7X602IzcrKirkuKDCGXSAQUCrQMcyEEvPzsf5ibm4OMLZouNl2dnYSnnO73WaTMBqflU0Ir4fP8/MzaWlpHBwcUFFRQUdHB83NzWRlZbG3t0d/f38kJoza2lqOjo7MzoMwNjQhxM9Ar0qmlJL29nYmJiYoKSlhaWmJ4uLE3l1eXqahoSFyrWma6lQE+EULDaJfVQLCIsJDJtwbZvD7/VgsFg4PDykvL0+2C37UUzGQUkrq6urY3t5WkoMxrAAmJyeTpUVKOR/ONpWMfHV1NWnCME5OThgaGkr29lMQMiShozFhdvp8Purr61lYWEiZHIzRfXZ2pmo+ACGlvNQBQtY54Ui2WCwcHx9zenqaEvHt7S1OpxOPx5OMfDRs1yMfNGSdL+IFnJycUFRUxMjICD6fzzRbIBBgcnISq9XKwcFBstJfRNv0eE9oBb7EPxHtgBsbG3G73djtdm5vb9nc3GR6ehqA3NzcpE2KypSGRChtudfr5eHhIXJtsViwWq2qvR4NtS2PEmED/uDr/piUSikTqmtaLynll5B1VnrFFDEqpSwwI4f/+8+piZiv/nv+D3cdrF0KYGLXAAAAAElFTkSuQmCC",
+      "headline": "The Best AI Mobile App Builder"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR03790180803313401857/creative/CR12630785492187611137",
+  "advertiserId": "AR03790180803313401857",
+  "advertiserName": "BRANDON M ALLEN FUNY LLC",
+  "creativeId": "CR12630785492187611137",
+  "creativeRegions": [
+    "France",
+    "Germany",
+    "Greece",
+    "India",
+    "Italy",
+    "Netherlands",
+    "Pakistan",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Spain",
+    "United States"
+  ],
+  "firstShown": "2025-10-10T05:11:09.491Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-01T02:56:38.545Z",
+  "numServedDays": 198,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/7651828268450332447",
+  "regionStats": [
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-10-09",
+      "lastShown": "2026-04-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2025-10-10",
+      "lastShown": "2026-04-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-10-10",
+      "lastShown": "2026-04-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2025-10-10",
+      "lastShown": "2026-04-26",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-04-30"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2025-10-11",
+      "lastShown": "2026-04-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-10-10",
+      "lastShown": "2026-04-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PK",
+      "regionName": "Pakistan",
+      "lastShown": "2026-04-30"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2025-10-12",
+      "lastShown": "2026-04-27",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2025-10-10",
+      "lastShown": "2026-04-29",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2025-10-10",
+      "lastShown": "2026-04-28",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-04-30"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/7651828268450332447",
+      "clickUrl": "https://www.socialbu.com/",
+      "headline": "SocialBu - Best social media management",
+      "description": "Socialbu SocialBu is an easy to use Social Media Management and Automation Tool"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR17086256197075468289",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR17086256197075468289",
+  "creativeRegions": [
+    "France",
+    "India",
+    "United States"
+  ],
+  "firstShown": "2025-11-22T01:25:58.866Z",
+  "format": "TEXT",
+  "lastShown": "2025-12-24T06:28:51.594Z",
+  "numServedDays": 31,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/11693249517533763049",
+  "regionStats": [
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-11-22",
+      "lastShown": "2025-12-16",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2025-12-16"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2025-12-23"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": true
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/11693249517533763049",
+      "clickUrl": "https://www.onspace.ai/",
+      "headline": "OnSpace.Al - Leading No-Code Al App Builder",
+      "description": "S OnSpace Al Free Al app builder. From idea to app with agentic Al in minutes. Onspace Al's no-code platform enables you to craft tailored Al applications effortlessly, no coding skills needed."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR12325116861619372033",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR12325116861619372033",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-11-21T12:09:58.203Z",
+  "format": "VIDEO",
+  "lastShown": "2025-12-24T02:14:30.845Z",
+  "numServedDays": 15,
+  "previewUrl": "https://i.ytimg.com/vi/q8fBUmNqoCI/hqdefault.jpg",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2025-12-23"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "variations": [
+    {
+      "clickUrl": "https://www.onspace.ai/ppc/ai-app-builder-free?utm_source=google_sem",
+      "cta": "VISIT_SITE",
+      "description": "Build stunning mobile and web apps instantly with our powerful no-code AI platform.",
+      "videoUrl": "https://www.youtube.com/watch?v=q8fBUmNqoCI"
+    },
+    {
+      "clickUrl": "https://www.onspace.ai/ppc/ai-app-builder-free?utm_source=google_sem",
+      "headline": "No-Code AI App Builder",
+      "videoUrl": "https://www.youtube.com/watch?v=q8fBUmNqoCI"
+    },
+    {
+      "clickUrl": "https://www.onspace.ai/ppc/ai-app-builder-free?utm_source=google_sem",
+      "headline": "No-Code AI App Builder",
+      "videoUrl": "https://www.youtube.com/watch?v=q8fBUmNqoCI"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR16279209525506998273/creative/CR01283618235597455361",
+  "advertiserId": "AR16279209525506998273",
+  "advertiserName": "GLOBAL INTEGRATED MARKETING COMMUNICATION GROUP HOLDINGS LIMITED",
+  "creativeId": "CR01283618235597455361",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-12-16T13:05:06.582Z",
+  "format": "TEXT",
+  "lastShown": "2025-12-22T09:35:39.525Z",
+  "numServedDays": 7,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/16041024883740580856",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2025-12-22"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/?hl=en&region=US&domain=onspace.ai",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/16041024883740580856",
+      "clickUrl": "https://onspace.ai",
+      "description": "Build a Web, No Code — Launch your app faster than you thought possible with OnSpace."
+    }
+  ]
+}]

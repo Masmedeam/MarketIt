@@ -1,0 +1,127 @@
+[{
+  "url": "https://www.onspace.ai/pricing",
+  "crawl": {
+    "loadedUrl": "https://www.onspace.ai/pricing",
+    "loadedTime": "2026-05-06T19:04:59.987Z",
+    "referrerUrl": "https://www.onspace.ai/pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html"
+  },
+  "metadata": {
+    "canonicalUrl": "https://www.onspace.ai/pricing",
+    "title": "OnSpace.AI - Pricing",
+    "description": "Start free with 2,000 monthly credits. Pro plan started $15/month includes 6,000 credits.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "OnSpace.AI - Pricing"
+      },
+      {
+        "property": "og:description",
+        "content": "Start free with 2,000 monthly credits. Pro plan started $15/month includes 6,000 credits."
+      },
+      {
+        "property": "og:url",
+        "content": "https://www.onspace.ai/pricing"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      },
+      {
+        "property": "og:site_name",
+        "content": "OnSpace.AI"
+      },
+      {
+        "property": "og:image",
+        "content": "https://www.onspace.ai/static/onspace_2601.webp"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What can I build with OnSpace?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can build apps, landing pages, web applications, and more—all powered by AI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What's included in the free plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free Plan includes 500 daily credits with a 2,000 monthly maximum—once you've consumed 2,000 credits in any given month, you'll need to wait until the monthly cycle resets to access more credits, even if you haven't used your full daily allowance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is usage-based pricing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Agent Mode operates on usage-based pricing, where costs vary based on request complexity while consistently utilizing premium models like Claude Sonnet 4 throughout your entire workflow. This ensures you only pay for the actual computational resources consumed while maintaining top-tier AI performance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I own the code I create?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You maintain complete ownership. Collaborate at the code level or track changes using GitHub integration."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I export my project and host it somewhere else?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! By connecting your project to GitHub, you can export your code and host it on the server of your choice."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I add payment systems?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! OnSpace works with Stripe and other payment processors. Just ask OnSpace to configure your preferred payment method."
+            }
+          }
+        ]
+      }
+    ],
+    "headers": {
+      "date": "Wed, 06 May 2026 19:04:57 GMT",
+      "content-type": "text/html",
+      "last-modified": "Mon, 27 Apr 2026 06:22:35 GMT",
+      "etag": "W/\"69ef00ab-161aa\"",
+      "content-encoding": "gzip",
+      "strict-transport-security": "max-age=15724800; includeSubDomains",
+      "server": "zgw",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "OnSpace.AI - Pricing\nYou can build apps, landing pages, web applications, and more—all powered by AI.\nFree Plan includes 500 daily credits with a 2,000 monthly maximum—once you've consumed 2,000 credits in any given month, you'll need to wait until the monthly cycle resets to access more credits, even if you haven't used your full daily allowance. \nAgent Mode operates on usage-based pricing, where costs vary based on request complexity while consistently utilizing premium models like Claude Sonnet 4 throughout your entire workflow. This ensures you only pay for the actual computational resources consumed while maintaining top-tier AI performance. \nYou maintain complete ownership. Collaborate at the code level or track changes using GitHub integration. Learn more. \nYes! By connecting your project to GitHub, you can export your code and host it on the server of your choice. \nYes! OnSpace works with Stripe and other payment processors. Just ask OnSpace to configure your preferred payment method.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# OnSpace.AI - Pricing\n\nYou can build apps, landing pages, web applications, and more—all powered by AI.\n\nFree Plan includes 500 daily credits with a 2,000 monthly maximum—once you've consumed 2,000 credits in any given month, you'll need to wait until the monthly cycle resets to access more credits, even if you haven't used your full daily allowance.\n\nAgent Mode operates on usage-based pricing, where costs vary based on request complexity while consistently utilizing premium models like Claude Sonnet 4 throughout your entire workflow. This ensures you only pay for the actual computational resources consumed while maintaining top-tier AI performance.\n\nYou maintain complete ownership. Collaborate at the code level or track changes using GitHub integration. [Learn more](https://docs.onspace.ai/integrations/github-integration).\n\nYes! By connecting your project to GitHub, you can export your code and host it on the server of your choice.\n\nYes! OnSpace works with Stripe and other payment processors. Just ask OnSpace to configure your preferred payment method.",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

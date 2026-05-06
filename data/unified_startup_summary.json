@@ -1,0 +1,207 @@
+[
+  {
+    "startupQuery": "Base44",
+    "recordCount": 30,
+    "channelCounts": {
+      "google_ads": 10,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 10,
+    "xCount": 5,
+    "instagramCount": 0,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Bolt",
+    "recordCount": 30,
+    "channelCounts": {
+      "google_ads": 5,
+      "instagram": 5,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 5,
+    "xCount": 5,
+    "instagramCount": 5,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Builder.ai",
+    "recordCount": 20,
+    "channelCounts": {
+      "google_ads": 10,
+      "reddit": 10
+    },
+    "adCount": 10,
+    "xCount": 0,
+    "instagramCount": 0,
+    "linkedinCount": 0,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Flexity",
+    "recordCount": 10,
+    "channelCounts": {
+      "reddit": 10
+    },
+    "adCount": 0,
+    "xCount": 0,
+    "instagramCount": 0,
+    "linkedinCount": 0,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "FlutterFlow",
+    "recordCount": 35,
+    "channelCounts": {
+      "google_ads": 10,
+      "instagram": 5,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 10,
+    "xCount": 5,
+    "instagramCount": 5,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Glide",
+    "recordCount": 30,
+    "channelCounts": {
+      "google_ads": 5,
+      "instagram": 5,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 5,
+    "xCount": 5,
+    "instagramCount": 5,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Kilo",
+    "recordCount": 25,
+    "channelCounts": {
+      "google_ads": 10,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 10,
+    "xCount": 5,
+    "instagramCount": 0,
+    "linkedinCount": 0,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Lovable",
+    "recordCount": 29,
+    "channelCounts": {
+      "google_ads": 5,
+      "instagram": 4,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 5,
+    "xCount": 5,
+    "instagramCount": 4,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "OnSpace",
+    "recordCount": 10,
+    "channelCounts": {
+      "reddit": 10
+    },
+    "adCount": 0,
+    "xCount": 0,
+    "instagramCount": 0,
+    "linkedinCount": 0,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Replit",
+    "recordCount": 28,
+    "channelCounts": {
+      "google_ads": 3,
+      "linkedin": 5,
+      "reddit": 10,
+      "tiktok": 5,
+      "x": 5
+    },
+    "adCount": 3,
+    "xCount": 5,
+    "instagramCount": 0,
+    "linkedinCount": 5,
+    "tiktokCount": 5,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Softr",
+    "recordCount": 30,
+    "channelCounts": {
+      "google_ads": 10,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 10,
+    "xCount": 5,
+    "instagramCount": 0,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "Thunkable",
+    "recordCount": 35,
+    "channelCounts": {
+      "google_ads": 10,
+      "instagram": 5,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 5
+    },
+    "adCount": 10,
+    "xCount": 5,
+    "instagramCount": 5,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  },
+  {
+    "startupQuery": "v0",
+    "recordCount": 22,
+    "channelCounts": {
+      "google_ads": 5,
+      "linkedin": 5,
+      "reddit": 10,
+      "x": 2
+    },
+    "adCount": 5,
+    "xCount": 2,
+    "instagramCount": 0,
+    "linkedinCount": 5,
+    "tiktokCount": 0,
+    "redditCount": 10
+  }
+]

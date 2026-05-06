@@ -1,0 +1,168 @@
+[{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457/creative/CR05729476210971377665",
+  "advertiserId": "AR03920035274037395457",
+  "advertiserName": "Vercel Inc.",
+  "creativeId": "CR05729476210971377665",
+  "creativeRegions": [
+    "Canada",
+    "United States"
+  ],
+  "firstShown": "2026-01-28T18:54:31.893Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T03:59:57.249Z",
+  "numServedDays": 94,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/13606686902944542480",
+  "regionStats": [
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/13606686902944542480",
+      "clickUrl": "https://www.vercel.com/",
+      "headline": "Vercel: Build. Deploy. Scale.",
+      "description": "wa Vercel Build, deploy, and scale modern web apps faster with Vercel’s global platform."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457/creative/CR03951569207392468993",
+  "advertiserId": "AR03920035274037395457",
+  "advertiserName": "Vercel Inc.",
+  "creativeId": "CR03951569207392468993",
+  "creativeRegions": [
+    "Canada",
+    "United States"
+  ],
+  "firstShown": "2026-02-09T21:00:31.933Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T04:01:56.562Z",
+  "numServedDays": 82,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/5904957365943470254",
+  "regionStats": [
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5904957365943470254",
+      "clickUrl": "https://www.vercel.com/",
+      "headline": "Start A Free Trial On Vercel",
+      "description": "A Vercel Find a plan to power your apps. Compare pricing options or start a free trial today."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457/creative/CR13924620295341080577",
+  "advertiserId": "AR03920035274037395457",
+  "advertiserName": "Vercel Inc.",
+  "creativeId": "CR13924620295341080577",
+  "creativeRegions": [
+    "Canada",
+    "United States"
+  ],
+  "firstShown": "2026-03-25T19:12:29.255Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T10:59:00.549Z",
+  "numServedDays": 38,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/5068445047496182363",
+  "regionStats": [
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5068445047496182363",
+      "clickUrl": "https://www.vercel.com/",
+      "headline": "Vercel's DX Platform",
+      "description": "A Vercel Build, deploy, and scale modern web apps faster with Vercel’s global platform."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457/creative/CR16048721729064796161",
+  "advertiserId": "AR03920035274037395457",
+  "advertiserName": "Vercel Inc.",
+  "creativeId": "CR16048721729064796161",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-02-09T20:53:27.776Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T03:53:13.464Z",
+  "numServedDays": 81,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/11807395491920746768",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/11807395491920746768",
+      "clickUrl": "https://www.vercel.com/",
+      "headline": "Vercel: Build. Deploy. Scale.",
+      "description": "A Vercel Build faster, with a unified Al platform spanning dev to production."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457/creative/CR07451428105740091393",
+  "advertiserId": "AR03920035274037395457",
+  "advertiserName": "Vercel Inc.",
+  "creativeId": "CR07451428105740091393",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2026-03-05T15:55:17.807Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T11:04:23.696Z",
+  "numServedDays": 50,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/7455858897213338771",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR03920035274037395457?hl=en&region=US",
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/7455858897213338771",
+      "clickUrl": "https://www.vercel.com/",
+      "headline": "Vercel: Secure By Default",
+      "description": "A Vercel Vercel allows you to build, deploy, and protect apps with our suite of security features."
+    }
+  ]
+}]

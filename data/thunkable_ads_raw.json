@@ -1,0 +1,2086 @@
+[{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR12286422599306575873",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR12286422599306575873",
+  "creativeRegions": [
+    "Belgium",
+    "Canada",
+    "Greece",
+    "India",
+    "Portugal",
+    "Spain",
+    "United States"
+  ],
+  "firstShown": "2026-01-09T23:35:09.337Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T07:21:02.036Z",
+  "numServedDays": 118,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/307937999312574887",
+  "regionStats": [
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2026-01-14",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-01-20",
+      "lastShown": "2026-04-29",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-01-12",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-01-13",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/307937999312574887",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Student App Dev with Thunkable",
+      "description": "Thunkable Design and launch apps—no coding required. Build your first app today with Thunkable."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR16534052896073842689",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR16534052896073842689",
+  "creativeRegions": [
+    "France",
+    "Germany",
+    "Greece",
+    "India",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Spain",
+    "Thailand",
+    "United States"
+  ],
+  "firstShown": "2026-01-09T21:43:56.966Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T14:35:31.020Z",
+  "numServedDays": 118,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/2317348678914943000",
+  "regionStats": [
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-01-10",
+      "lastShown": "2026-05-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-01-12",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-01-20",
+      "lastShown": "2026-05-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-01-11",
+      "lastShown": "2026-05-02",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-01-11",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-06"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-01-11",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-01-11",
+      "lastShown": "2026-05-01",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-01-09",
+      "lastShown": "2026-05-06",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-01-13",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TH",
+      "regionName": "Thailand",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-06"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/2317348678914943000",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Thunkable Low Code Platform",
+      "description": "Thunkable Build real iOS and Android apps using Thunkable’s no- code platform."
+    },
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/2317348678914943000",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Thunkable Low Code Platform",
+      "description": "Thunkable Build real iOS and Android apps using Thunkable’s no- code platform."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR15126757314796716033",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR15126757314796716033",
+  "creativeRegions": [
+    "India",
+    "Mexico",
+    "Romania",
+    "United States"
+  ],
+  "firstShown": "2026-03-02T15:55:47.268Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T03:32:22.558Z",
+  "numServedDays": 65,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/7679105684159852238",
+  "regionStats": [
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-03-06",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/7679105684159852238",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Build Al Apps Without Code",
+      "description": "Thunkable Build mobile apps using Al and no-code tools. Design, test, and publish faster."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR12374365636694900737",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR12374365636694900737",
+  "creativeRegions": [
+    "Canada",
+    "India",
+    "Nigeria",
+    "United States"
+  ],
+  "firstShown": "2025-11-20T23:59:44.611Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T05:29:18.640Z",
+  "numServedDays": 166,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/9614599581061335306",
+  "regionStats": [
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "NG",
+      "regionName": "Nigeria",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/9614599581061335306",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Learn to Make Apps Today - Learn to Create Apps",
+      "description": "Thunkable Start building apps with drag-and-drop tools. It's easy and fun—no experience needed."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR13709362418570756097",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR13709362418570756097",
+  "creativeRegions": [
+    "United States"
+  ],
+  "firstShown": "2025-11-12T18:54:09.555Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T00:27:33.866Z",
+  "numServedDays": 159,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/10731619236810838832",
+  "regionStats": [
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/10731619236810838832",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "No-Code Mobile App Builder - App Development for Beginners",
+      "description": "Thunkable Thunkable helps you create powerful apps fast. Try it free in your browser."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR04185744267618025473",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR04185744267618025473",
+  "creativeRegions": [
+    "Argentina",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Croatia",
+    "Czechia",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Italy",
+    "Mexico",
+    "Netherlands",
+    "Nigeria",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Saudi Arabia",
+    "South Africa",
+    "Spain",
+    "Thailand",
+    "Turkiye",
+    "United States",
+    "Vietnam"
+  ],
+  "firstShown": "2025-10-16T12:48:54.100Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T00:20:38.225Z",
+  "numServedDays": 202,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/11816762665008724172",
+  "regionStats": [
+    {
+      "regionCode": "AR",
+      "regionName": "Argentina",
+      "lastShown": "2026-05-01"
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2025-10-24",
+      "lastShown": "2026-03-30",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2025-10-16",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2025-10-18",
+      "lastShown": "2026-04-12",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2025-10-18",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2025-10-18",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2025-10-17",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2025-10-17",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2025-10-16",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2025-10-20",
+      "lastShown": "2026-04-23",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2025-10-18",
+      "lastShown": "2026-04-25",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2025-10-17",
+      "lastShown": "2026-04-29",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "NG",
+      "regionName": "Nigeria",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2025-10-17",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2025-10-16",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2025-10-17",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2025-10-18",
+      "lastShown": "2026-05-02",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "SA",
+      "regionName": "Saudi Arabia",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "TH",
+      "regionName": "Thailand",
+      "lastShown": "2026-04-22"
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2025-10-16",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 3000,
+        "upperBound": 4000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 3000,
+            "upperBound": 4000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "VN",
+      "regionName": "Vietnam",
+      "lastShown": "2026-04-29"
+    },
+    {
+      "regionCode": "ZA",
+      "regionName": "South Africa",
+      "lastShown": "2026-04-22"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/11816762665008724172",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Thunkable for Education - No-Code App Development",
+      "description": "Thunkable Start building apps with drag-and-drop tools. It's easy and fun—no experience needed."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR09952281459328811009",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR09952281459328811009",
+  "creativeRegions": [
+    "France",
+    "India",
+    "Mexico",
+    "Poland",
+    "Romania",
+    "Spain",
+    "United States"
+  ],
+  "firstShown": "2026-01-28T04:14:28.959Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T00:37:19.811Z",
+  "numServedDays": 99,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/13408438305577382489",
+  "regionStats": [
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-02-10",
+      "lastShown": "2026-05-01"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-01-29",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-02-11",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-02-16",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/13408438305577382489",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Build Al Apps Without Code",
+      "description": "Thunkable Build mobile apps using Al and no-code tools. Design, test, and publish faster."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR10745890260559855617",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR10745890260559855617",
+  "creativeRegions": [
+    "Bangladesh",
+    "India",
+    "Indonesia",
+    "Spain",
+    "United States"
+  ],
+  "firstShown": "2026-01-24T02:31:46.670Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-05T20:23:25.338Z",
+  "numServedDays": 103,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/6984057354772672716",
+  "regionStats": [
+    {
+      "regionCode": "BD",
+      "regionName": "Bangladesh",
+      "lastShown": "2026-05-04"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-01-24",
+      "lastShown": "2026-03-22",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2026-05-04"
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-02-18"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/6984057354772672716",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Build Apps Without Code - Thunkable App Builder",
+      "description": "& Thunkable Build real apps, not just prototypes. Full logic, data, and design control."
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR12808098260610711553",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR12808098260610711553",
+  "creativeRegions": [
+    "Austria",
+    "Belgium",
+    "Brazil",
+    "Bulgaria",
+    "Canada",
+    "Colombia",
+    "Croatia",
+    "Czechia",
+    "France",
+    "Germany",
+    "Greece",
+    "Hungary",
+    "India",
+    "Indonesia",
+    "Ireland",
+    "Italy",
+    "Malta",
+    "Mexico",
+    "Netherlands",
+    "Nigeria",
+    "Norway",
+    "Peru",
+    "Philippines",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Spain",
+    "Thailand",
+    "Turkiye",
+    "United Arab Emirates",
+    "United Kingdom",
+    "United States",
+    "Vietnam"
+  ],
+  "firstShown": "2026-01-09T21:21:59.310Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T06:40:17.275Z",
+  "numServedDays": 117,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/16651289888285741203",
+  "regionStats": [
+    {
+      "regionCode": "AE",
+      "regionName": "United Arab Emirates",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "AT",
+      "regionName": "Austria",
+      "firstShown": "2026-01-13",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BE",
+      "regionName": "Belgium",
+      "firstShown": "2026-01-10",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2026-01-19",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "BR",
+      "regionName": "Brazil",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CA",
+      "regionName": "Canada",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CO",
+      "regionName": "Colombia",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-01-15",
+      "lastShown": "2026-05-02",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "DE",
+      "regionName": "Germany",
+      "firstShown": "2026-01-12",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-01-12",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-01-17",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "GB",
+      "regionName": "United Kingdom",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "GR",
+      "regionName": "Greece",
+      "firstShown": "2026-01-12",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HR",
+      "regionName": "Croatia",
+      "firstShown": "2026-01-18",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-01-17",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "ID",
+      "regionName": "Indonesia",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "IE",
+      "regionName": "Ireland",
+      "firstShown": "2026-01-16",
+      "lastShown": "2026-04-29",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "IT",
+      "regionName": "Italy",
+      "firstShown": "2026-01-09",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "MT",
+      "regionName": "Malta",
+      "firstShown": "2026-02-26",
+      "lastShown": "2026-04-30"
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "NG",
+      "regionName": "Nigeria",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "NL",
+      "regionName": "Netherlands",
+      "firstShown": "2026-01-13",
+      "lastShown": "2026-05-03",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "NO",
+      "regionName": "Norway",
+      "firstShown": "2026-01-23",
+      "lastShown": "2026-04-22",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PE",
+      "regionName": "Peru",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "PH",
+      "regionName": "Philippines",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-01-14",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-01-10",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        },
+        {
+          "surfaceCode": "YOUTUBE",
+          "surfaceName": "YouTube",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-01-14",
+      "lastShown": "2026-05-04",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "TH",
+      "regionName": "Thailand",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2026-01-09",
+      "lastShown": "2026-05-05",
+      "impressions": {
+        "lowerBound": 0,
+        "upperBound": 1000
+      },
+      "surfaceServingStats": [
+        {
+          "surfaceCode": "SEARCH",
+          "surfaceName": "Google Search",
+          "impressions": {
+            "lowerBound": 0,
+            "upperBound": 1000
+          }
+        }
+      ]
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "VN",
+      "regionName": "Vietnam",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/16651289888285741203",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "Thunkable.com - No-code App Builder",
+      "description": "Thunkable Create real apps with no code—free to start, $19/month to upgrade. Thunkable.com offers powerful no-code... Pricing Build Your First App Pricing Plans Thunkable App Builder First-Time App Builders"
+    }
+  ]
+},
+{
+  "adLibraryUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121/creative/CR04889056664260444161",
+  "advertiserId": "AR04205647953521541121",
+  "advertiserName": "Thunkable, Inc.",
+  "creativeId": "CR04889056664260444161",
+  "creativeRegions": [
+    "Bulgaria",
+    "Czechia",
+    "France",
+    "Hungary",
+    "India",
+    "Lithuania",
+    "Mexico",
+    "Poland",
+    "Portugal",
+    "Romania",
+    "Spain",
+    "Turkiye",
+    "United States"
+  ],
+  "firstShown": "2026-03-02T22:29:59.926Z",
+  "format": "TEXT",
+  "lastShown": "2026-05-06T04:02:59.962Z",
+  "numServedDays": 65,
+  "previewUrl": "https://tpc.googlesyndication.com/archive/simgad/1990281651555520519",
+  "regionStats": [
+    {
+      "regionCode": "BG",
+      "regionName": "Bulgaria",
+      "firstShown": "2026-03-06",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "CZ",
+      "regionName": "Czechia",
+      "firstShown": "2026-03-06",
+      "lastShown": "2026-05-02"
+    },
+    {
+      "regionCode": "ES",
+      "regionName": "Spain",
+      "firstShown": "2026-03-11",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "FR",
+      "regionName": "France",
+      "firstShown": "2026-03-06",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "HU",
+      "regionName": "Hungary",
+      "firstShown": "2026-03-10",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "IN",
+      "regionName": "India",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "LT",
+      "regionName": "Lithuania",
+      "firstShown": "2026-03-05",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "MX",
+      "regionName": "Mexico",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "PL",
+      "regionName": "Poland",
+      "firstShown": "2026-03-06",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "PT",
+      "regionName": "Portugal",
+      "firstShown": "2026-03-06",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "RO",
+      "regionName": "Romania",
+      "firstShown": "2026-03-03",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "TR",
+      "regionName": "Turkiye",
+      "firstShown": "2026-03-04",
+      "lastShown": "2026-05-05"
+    },
+    {
+      "regionCode": "US",
+      "regionName": "United States",
+      "lastShown": "2026-05-05"
+    }
+  ],
+  "startUrl": "https://adstransparency.google.com/advertiser/AR04205647953521541121?hl=en&region=US",
+  "targeting": {
+    "targetingCategory": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": true,
+        "excluded": true
+      }
+    }
+  },
+  "variations": [
+    {
+      "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/1990281651555520519",
+      "clickUrl": "https://www.thunkable.com/",
+      "headline": "No Code App Builder",
+      "description": "Thunkable Thunkable's no-code platform lets you design, build, and launch mobile apps in minutes."
+    }
+  ]
+}]

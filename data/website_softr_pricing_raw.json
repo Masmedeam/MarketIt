@@ -1,0 +1,426 @@
+[{
+  "url": "https://www.softr.io/pricing",
+  "crawl": {
+    "loadedUrl": "https://www.softr.io/pricing",
+    "loadedTime": "2026-05-06T19:03:18.131Z",
+    "referrerUrl": "https://www.softr.io/pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://www.softr.io/pricing",
+    "title": "Plans and pricing - Softr",
+    "description": "Start for free and upgrade to a paid plan to unlock premium features and add your own domain.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Plans and pricing - Softr"
+      },
+      {
+        "property": "og:description",
+        "content": "Start for free and upgrade to a paid plan to unlock premium features and add your own domain."
+      },
+      {
+        "property": "twitter:title",
+        "content": "Plans and pricing - Softr"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Start for free and upgrade to a paid plan to unlock premium features and add your own domain."
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://www.softr.io/pricing#product",
+            "name": "Softr",
+            "description": "Softr is the most flexible way to turn your data and workflows into modern, AI-powered business apps — no code required.",
+            "applicationCategory": "DeveloperTool",
+            "operatingSystem": "Web/Browser",
+            "url": "https://www.softr.io/pricing",
+            "provider": {
+              "@id": "https://www.softr.io/#organization"
+            },
+            "featureList": [
+              "No-Code Interface Builder",
+              "Pre-built & Customizable Templates",
+              "Responsive Design (Web & Mobile)",
+              "Custom Branding & Domains",
+              "Built-in Native Database",
+              "15+ Data Source Integrations (Softr Databases, Airtable, Notion, Google Sheets, SmartSuite, Xano, Monday.com, Supabase, HubSpot, BigQuery, ClickUp, Coda, SQL, REST API)",
+              "Full-stack No-Code AI app builder",
+              "Real-time Data Sync",
+              "Visual Workflow Automation",
+              "AI App Generator",
+              "Ask AI (In-App Assistant for End-Users)",
+              "Database AI Agents",
+              "Granular User Groups & Permissions",
+              "Enterprise-Grade Security (SOC 2)",
+              "Progressive Web Apps (PWA)"
+            ],
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": "4.7",
+              "ratingCount": "628"
+            },
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Free",
+                "price": "0",
+                "priceCurrency": "USD",
+                "description": "Try out the magic of no-code."
+              },
+              {
+                "@type": "Offer",
+                "name": "Basic",
+                "description": "For makers building simple projects.",
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "59",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1M"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "588",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1Y"
+                  }
+                ]
+              },
+              {
+                "@type": "Offer",
+                "name": "Professional",
+                "description": "For companies building portals and internal tools.",
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "167",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1M"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "1668",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1Y"
+                  }
+                ]
+              },
+              {
+                "@type": "Offer",
+                "name": "Business",
+                "description": "For companies building advanced systems at scale.",
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "323",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1M"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "3228",
+                    "priceCurrency": "USD",
+                    "billingDuration": "P1Y"
+                  }
+                ]
+              },
+              {
+                "@type": "Offer",
+                "name": "Enterprise",
+                "description": "For companies that want extra volume, security, and support."
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.softr.io/pricing#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.softr.io"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Pricing",
+                "item": "https://www.softr.io/pricing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://www.softr.io/pricing#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is there a time limit on the Free plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nope, you and your team can use the Free plan for as long as you want!"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a Workspace?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A workspace is a billing unit for your subscription. You can own or be part of as many workspaces as you want, but each one will require its own subscription."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who counts as an App User?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An App User is someone who can log into the Softr app you've built.We will only count users that are in your published apps.If you have public pages that doesn't require login, anonymous users who visit those pages will not count."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I need more than 500 users?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contact us to get a quote here."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between an App Builder and App User?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1. An App Builder is someone who can build and edit Softr apps in your workspace. You may have:‍- Workspace Collaborators — can access all applications in your workspace.- Guest Collaborators — can only access selected applications they’ve been invited to.2. An App User is someone who can log into a Softr app that you have built."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a Custom Domain?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every Softr application comes with a dedicated Softr subdomain (E.g. yourapp.softr.app), but you can also connect it to your own domain.Note that if you connect to different subdomains that share the same root domain, they will each count as a custom domain.Example: if one of your apps connects to app.example.com and the other one to example.com, they’ll be counted as 2 custom domain connections."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I need to add more custom domains?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When you’ve used the free custom domain connection that comes with your workspace and want to connect to an additional domain, we will ask you to confirm the extra charge before completing the connection.Contact us on our customer support chat or send us a note at support@softr.io."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a User Group?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A user group is a \"role\" inside your Softr app.You can assign different permissions to each user group, and add users (either manually or based on conditions) to the groups to simplify permission management.By default, every Softr app comes with 2 user groups:- Logged-in users- Non-logged-in usersIf you're on Professional plan or above, you'll get to create your custom user groups."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is “Records per app” limit?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This is the max number of records you can have in a single app. An app that hits the limit will still work, but it won't process additional records.We divide the usage into 2 buckets:‍Standard data sources- Airtable- Google Sheets- SmartSuite- HubSpot- Monday- Notion‍Advanced:‍- SQL databases- BigQuery- Xano- Supabase"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use Softr Databases on the Free plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! Softr Databases are available for everyone to try, with record limits tailored to each plan so you can build and scale with confidence. The free plan includes up to 1000 records per database (and 5000 records across databases)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import data to Softr Databases?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can bring your existing data into Softr. We currently support CSV import; Airtable import, REST API, and Zapier and Make integrations coming soon to give you more flexibility to add external data."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Softr GDPR compliant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Softr follows GDPR-aligned practices for data protection and privacy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are your cancellation and downgrade refund policies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We want you to be happy with your purchase. If you are unhappy for any reason, we give a full refund of the first payment of a monthly subscription within the first 14 days or the first payment of an annual subscription within the first 30 days.Send us an email at support@softr.io and we will help refund your payment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does Enterprise plan cost and what are its features?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An enterprise plan is a custom plan tailored to your specific needs and the price varies depending on many factors.It includes SSO (for your app users), advanced security compliance, a dedicated customer success manager, priority support and bug fixes, and more.Please contact us via this form to arrange a call with us, to help us understand specifics about your needs and to suggest a price point to best fit your needs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I decide which plan is right for me?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The best way to guide your decision is to use the number of apps and app users as a starting point.If permission control is important to you, we'd recommend at least Professional plan so you can create custom user groups and assign more advanced permissions.If you need any help deciding a plan, feel free to contact us at support@softr.io or via in-app chat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer discounts for non-profits and educational institutions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! If you're a non-profit or an en educational institution, you are eligible to receive any plan for a 30% discount. To apply for a discount please fill out the form here, and we will get back to you soon."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the subscription renewal work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Softr subscriptions auto-renew at the end of each billing period (either monthly or yearly). The billing applies to a single workspace."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you have monthly and yearly billing options?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, you can pay either monthly or yearly. If you choose to purchase an annual plan, it’ll charge the yearly amount at the point of subscription, and renew in a year's time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are your accepted payment methods?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We currently accept all major credit and debit card brands. We don’t accept Paypal payments at this moment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel my subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your Softr subscription, annual or monthly, will automatically renew until you cancel it. You can cancel your subscriptions under Workspace Settings > Plan & Billing billing page of your Softr account. If you do not see that option for any reason or having technical issues canceling, please send us a message on the customer support chat or email us at support@softr.io , and our team will help you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I find my invoices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Workspace owners can access, view, and download their workspace's invoices under Workspace Settings > Plan and billing page, then scroll to the Invoices section."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I change my payment method?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can change your payment method at any time under Workspace Settings > Plan and billing page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer customer support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes absolutely. We pride ourselves in offering exceptional live customer support including our live chat support, community forum, support guides, documentation and video tutorials. These resources are available to all customers on all free and paid plans.You can also always reach out to us via support@softr.io for any additional questions or inquiries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use AI features on the free plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every Softr plan (including Free) comes with monthly AI credits. AI features use these credits, depending on a variety of factors like AI model and output length. You can see credit usage on your Plan & Billing page. AI credits reset each month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I run out of AI credits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If you run out of AI credits during the month, your AI features will pause until your credits reset with your plan or you purchase additional credits. You can buy AI credit add-ons on any paid plan to increase your monthly allowance. Credit add-ons are available as a monthly subscription, and any unused credits can roll over for up to one month. Free AI credits reset each month (no rollover)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Workflows pricing and usage work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Workflows are available on all Softr plans, with usage based on action executions — how many workflow actions run when your workflows are active.Each workflow action counts toward your monthly limit, depending on your plan. (Triggers and flow control steps like Wait, Branch, Filter, and Bulk actions don’t count toward usage. Some actions, such as sending emails, may use more than one action depending on the integration.)The Free plan includes 500 workflow actions per month, so you can build and test workflows for free. You can track your usage anytime under the Plan and billing section of your account. Workflow actions reset each month."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I have additional questions about pricing, where can I find more info?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can check out our support documentation here. If you have any other questions, feel free to send us a message on the customer support team or contact support@softr.io."
+            }
+          }
+        ]
+      }
+    ],
+    "headers": {
+      "date": "Wed, 06 May 2026 19:03:09 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "set-cookie": "_cfuvid=80XyCBkWHypox2VAMnXJfodfyuPAnut9oi9UQdAB6xE-1778094188.970338-1.0.1.1-goQ9lEbqfJ1y2J_ML2JNOplFUahw4Ksuyo2CN1CGJFA; HttpOnly; SameSite=None; Secure; Path=/; Domain=v2.softr.io",
+      "cf-ray": "9f7a3e490dbabba9-FRA",
+      "cf-cache-status": "HIT",
+      "age": "2081",
+      "content-encoding": "gzip",
+      "last-modified": "Wed, 06 May 2026 18:28:27 GMT",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "accept-encoding",
+      "surrogate-control": "max-age=432000",
+      "surrogate-key": "v2.softr.io 6772e8855f7859bc8df95c78 pageId:67b7c37b7d1a62b8c6493aaa 67d7edcd7f248981faf2e4ed",
+      "x-lambda-id": "9487996b-95be-40c8-8043-9a0d00bd2eff",
+      "x-wf-region": "us-east-1",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "server": "my-server",
+      "x-frame-options": "SAMEORIGIN",
+      "x-content-type-options": "nosniff",
+      "referrer-policy": "no-referrer-when-downgrade",
+      "permissions-policy": "geolocation=(self), midi=(), camera=(), usb=(), payment=(self)",
+      "content-security-policy": "upgrade-insecure-requests;",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Plans and pricing - Softr\nBasic\nPublished apps\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nApp builders\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nApp Data\nData sources\nRecords per app - Standard sources\n1,000\n50,000\n100,000\n200,000\nCustom\nRecords per app - Advanced sources\n100,000\n500,000\n1,000,000\n10,000,000\nCustom\nApp users\nApp users / workspace\n10\n20\n100\n500\nCustom\nExtra app users (packs of 10)\n-\n-\n$10/mo\n(up to 250 users)\n-\nCustom\nVisitors\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUser groups / app\nDefault groups\nDefault groups\n3 custom groups\nUnlimited\nUnlimited\nSign-in with password\nSign-in with Google\nSign-in with code\n-\n-\nLast seen date\n-\n-\nFiltered user sync\n-\n-\nDomain-restricted sign up\n-\n-\n-\nSSO (SAML / OpenID) for app users\n-\n-\n-\n-\nBuilding blocks\nStatic blocks\nForm\nBasic\nBasic\nConditional\nConditional\nConditional\nGrid, List, Table, Item details\nTimeline\nAI (Vibe coding block)\nKanban, Map, Payment\n-\nCustom code\n-\nChart, Calendar, Comments, Inbox\n-\n-\nBranding\nCustom domains\n1\n1\n1\n1\nCustom\nExtra custom domain\n-\n$13\n$13\n$13\nCustom\nSoftr branding\nBadge\nLight\nNone\nNone\nNone\nCustom email sender\n-\nActions\nAdd, edit, delete records\nCall API\n-\n-\nExport CSV/PDF\n-\n-\nE-signature field\n-\n-\nInline editing\n-\n-\nLogic & Permissions\nBasic visibility settings\nAdvanced visibility settings\n-\n-\nGlobal data restrictions\nView\nView\nView\nView, Create, Delete, Update\nView, Create, Delete, Update\nAdvanced\nApp history\n1 week\n1 month\n3 month\n1 year\nCustom\nCustom CSS/JS\n-\nEmbed Softr blocks in other sites\n-\n-\nPWA (Progressive Web App)\n-\n-\nMove apps across workspaces\n-\n-\nSoftr API\n-\n-\nDatabases\nRecords per database\n1,000\n10,000\n50,000\n200,000\nCustom\nRecords per workspace\n5,000\n50,000\n500,000\n1 million\nCustom\nFile storage per workspace\n1 GB\n5 GB\n50 GB\n250 GB\nCustom\nSoftr Database API\nWorkflows\nWorkflows and steps\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nAction executions\n500\n2,500\n10,000\n25,000\nCustom\nApp UI triggers & actions\nAI actions\nUtilities\nBranching, Bulk actions,\nFilter, Wait\n+ Run code, Scrape page, Extract PDF \nAll utilities included\nAll utilities included\nAll utilities included\nWebhook & API\n-\n-\nPolling\n15m\n3m\n1m\n1m\n1m\nRun history\n7 days\n30 days\n60 days\n90 days\nCustom\nExecution time\nup to 5m\nup to 10m\nUnlimited\nUnlimited\nUnlimited\nForms\nNew\nForms\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nResponses\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nQuestions\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nUnlimited\nConditional Logic\nMulti-page forms\nForm embedding\nField validation\nPre-fill and hidden fields\nCustom endings\nSend to external destination (Airtable, GSheets, Notion, Webhook and more)\nAI\nAI credits\n5\n10\n50\n100\nCustom\nCredit add-ons\nPaid add-on\nPaid add-on\nPaid add-on\nPaid add-on\nPaid add-on\nAsk AI\nDatabase AI Agents\nSecurity & Support\nSSO (SAML / OpenID) for app users\n-\n-\n-\n-\nSSO for builders\n-\n-\n-\n-\nMultiple SSO configurations per app\n-\n-\n-\n-\nAdvanced app security (IP Blocking)\n-\n-\n-\n-\nAudit Logging \n-\n-\n-\n-\nTeam Spaces coming soon\n-\n-\n-\n-\n-\n-\n-\n-\nCustom agreements & SLAs\n-\n-\n-\n-\nSupport\nLive chat support\nLive chat support\nLive chat support\nPersonalized onboarding call\nMonthly AMAs\n24/7 live chat support\nPersonalized onboarding call\nMonthly AMAs\nPremium support\nProduct specialists\nDedicated CS Manager\nSlack channel\nHire separately",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Plans and pricing - Softr\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b5d025f674b6fb6ed288_layout-alt-04.svg)\n\n### Basic\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nPublished apps\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nApp builders\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f1f66c465636bbd858f9_database-03%402x.svg)\n\n### App Data\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nData sources\n\n![Softr](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/6818aba9422c6a21b5aff9aa_Softr.svg)\n\n![Airtable](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ddc15559b1e75e8fdce_Airtable.svg)\n\n![Google Sheets](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061df9521b2704b4e25b4c_GSheets.svg)\n\n![Notion](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ef8c87b043021c98155_Notion.svg)\n\n![SmartSuite](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f4fc1a63e56b67cffb6_Smart%20Suite.svg)\n\n![Xano](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f8c29015a7f06314ca0_Xano.svg)\n\n![Coda](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68359e6792fa898ffb8fa45b_Icon.svg)\n\n![Softr](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/6818aba9422c6a21b5aff9aa_Softr.svg)\n\n![Airtable](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ddc15559b1e75e8fdce_Airtable.svg)\n\n![Google Sheets](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061df9521b2704b4e25b4c_GSheets.svg)\n\n![Notion](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ef8c87b043021c98155_Notion.svg)\n\n![SmartSuite](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f4fc1a63e56b67cffb6_Smart%20Suite.svg)\n\n![Xano](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f8c29015a7f06314ca0_Xano.svg)\n\n![Coda](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68359e6792fa898ffb8fa45b_Icon.svg)\n\n![Softr](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/6818aba9422c6a21b5aff9aa_Softr.svg)\n\n![Airtable](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ddc15559b1e75e8fdce_Airtable.svg)\n\n![Google Sheets](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061df9521b2704b4e25b4c_GSheets.svg)\n\n![Notion](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ef8c87b043021c98155_Notion.svg)\n\n![SmartSuite](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f4fc1a63e56b67cffb6_Smart%20Suite.svg)\n\n![Xano](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f8c29015a7f06314ca0_Xano.svg)\n\n![Coda](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68359e6792fa898ffb8fa45b_Icon.svg)\n\n![monday.com](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ecff87eb9a4b501a2f6_Monday.svg)\n\n![Supabase](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/683ff97cea17e96ef5db44b0_Supabase.svg)\n\n![ClickUp](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/682ad1e6be47f0d5aa517508_ClickUp%20Logo.svg)\n\n![Softr](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/6818aba9422c6a21b5aff9aa_Softr.svg)\n\n![Airtable](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ddc15559b1e75e8fdce_Airtable.svg)\n\n![Google Sheets](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061df9521b2704b4e25b4c_GSheets.svg)\n\n![Notion](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ef8c87b043021c98155_Notion.svg)\n\n![SmartSuite](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f4fc1a63e56b67cffb6_Smart%20Suite.svg)\n\n![Xano](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f8c29015a7f06314ca0_Xano.svg)\n\n![Coda](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68359e6792fa898ffb8fa45b_Icon.svg)\n\n![monday.com](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ecff87eb9a4b501a2f6_Monday.svg)\n\n![Supabase](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/683ff97cea17e96ef5db44b0_Supabase.svg)\n\n![ClickUp](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/682ad1e6be47f0d5aa517508_ClickUp%20Logo.svg)\n\n![HubSpot](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/69723e681bb3135f8f7c004c_Symbol%20(1).svg)\n\n![BigQuery](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061e3c89a6f28b48052af7_Big%20Query.svg)\n\n![PostgreSQL](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f337f5a40051a3b121d_Postgres.svg)\n\n![SQL Server](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f62b61c75c3d4fcb88a_SQL%20Server.svg)\n\n![Maria DB](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ebbe81f9044b0f23143_Maria%20DB.svg)\n\n![MySQL](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061e18d56988c845aa0958_MySQL.svg)\n\n![REST API](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061e87e3596886a024f4e1_API.svg)\n\n![Softr](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/6818aba9422c6a21b5aff9aa_Softr.svg)\n\n![Airtable](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ddc15559b1e75e8fdce_Airtable.svg)\n\n![Google Sheets](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061df9521b2704b4e25b4c_GSheets.svg)\n\n![Notion](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ef8c87b043021c98155_Notion.svg)\n\n![SmartSuite](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f4fc1a63e56b67cffb6_Smart%20Suite.svg)\n\n![Xano](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f8c29015a7f06314ca0_Xano.svg)\n\n![Coda](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68359e6792fa898ffb8fa45b_Icon.svg)\n\n![monday.com](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ecff87eb9a4b501a2f6_Monday.svg)\n\n![Supabase](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/683ff97cea17e96ef5db44b0_Supabase.svg)\n\n![ClickUp](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/682ad1e6be47f0d5aa517508_ClickUp%20Logo.svg)\n\n![HubSpot](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/69723e681bb3135f8f7c004c_Symbol%20(1).svg)\n\n![BigQuery](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061e3c89a6f28b48052af7_Big%20Query.svg)\n\n![PostgreSQL](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f337f5a40051a3b121d_Postgres.svg)\n\n![SQL Server](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061f62b61c75c3d4fcb88a_SQL%20Server.svg)\n\n![Maria DB](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061ebbe81f9044b0f23143_Maria%20DB.svg)\n\n![MySQL](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061e18d56988c845aa0958_MySQL.svg)\n\n![REST API](https://cdn.prod.website-files.com/67a3700c65457964cf349cd4/68061e87e3596886a024f4e1_API.svg)\n\nRecords per app - Standard sources\n\n1,000\n\n50,000\n\n100,000\n\n200,000\n\nCustom\n\nRecords per app - Advanced sources\n\n100,000\n\n500,000\n\n1,000,000\n\n10,000,000\n\nCustom\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f4b12dc0bb07521e5de9_users-01.svg)\n\n### App users\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nApp users / workspace\n\n10\n\n20\n\n100\n\n500\n\nCustom\n\nExtra app users (packs of 10)\n\n\\-\n\n\\-\n\n$10/mo  \n(up to 250 users)\n\n\\-\n\nCustom\n\nVisitors\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUser groups / app\n\nDefault groups\n\nDefault groups\n\n3 custom groups\n\nUnlimited\n\nUnlimited\n\nSign-in with password\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nSign-in with Google\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nSign-in with code\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nLast seen date\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nFiltered user sync\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nDomain-restricted sign up\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nSSO (SAML / OpenID) for app users\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f87e381ac77f03ea80e3_puzzle-piece-01.svg)\n\n### Building blocks\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nStatic blocks\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nForm\n\nBasic\n\nBasic\n\nConditional\n\nConditional\n\nConditional\n\nGrid, List, Table, Item details\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nTimeline\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nAI (Vibe coding block)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nKanban, Map, Payment\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nCustom code\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nChart, Calendar, Comments, Inbox\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8fa24ae2cb37213d7966d_colors.svg)\n\n### Branding\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nCustom domains\n\n1\n\n1\n\n1\n\n1\n\nCustom\n\nExtra custom domain\n\n\\-\n\n$13\n\n$13\n\n$13\n\nCustom\n\nSoftr branding\n\nBadge\n\nLight\n\nNone\n\nNone\n\nNone\n\nCustom email sender\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8faf8dd1842a1133301de_cursor-click-01.svg)\n\n### Actions\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nAdd, edit, delete records\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nCall API\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nExport CSV/PDF\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nE-signature field\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nInline editing\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8fb4754e81bbd08076151_eye.svg)\n\n### Logic & Permissions\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nBasic visibility settings\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nAdvanced visibility settings\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nGlobal data restrictions\n\nView\n\nView\n\nView\n\nView, Create, Delete, Update\n\nView, Create, Delete, Update\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8fb67148ef5fc5b1ce0a3_settings-02.svg)\n\n### Advanced\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nApp history\n\n1 week\n\n1 month\n\n3 month\n\n1 year\n\nCustom\n\nCustom CSS/JS\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nEmbed Softr blocks in other sites\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nPWA (Progressive Web App)\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nMove apps across workspaces\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nSoftr API\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/685151a5921c34aa6e8414b0_layout-grid-02%20.svg)\n\n### Databases\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nRecords per database\n\n1,000\n\n10,000\n\n50,000\n\n200,000\n\nCustom\n\nRecords per workspace\n\n5,000\n\n50,000\n\n500,000\n\n1 million\n\nCustom\n\nFile storage per workspace\n\n1 GB\n\n5 GB\n\n50 GB\n\n250 GB\n\nCustom\n\nSoftr Database API\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/68f372058b44f7c3ab47f24d_workflows.svg)\n\n### Workflows\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nWorkflows and steps\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nAction executions\n\n500\n\n2,500\n\n10,000\n\n25,000\n\nCustom\n\nApp UI triggers & actions\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nAI actions\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nUtilities\n\nBranching, Bulk actions,  \nFilter, Wait\n\n\\+ Run code, Scrape page, Extract PDF\n\nAll utilities included\n\nAll utilities included\n\nAll utilities included\n\nWebhook & API\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nPolling\n\n15m\n\n3m\n\n1m\n\n1m\n\n1m\n\nRun history\n\n7 days\n\n30 days\n\n60 days\n\n90 days\n\nCustom\n\nExecution time\n\nup to 5m\n\nup to 10m\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/68e4edd415056e37f531704d_text-input.svg)\n\n### Forms\n\nNew\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nForms\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nResponses\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nQuestions\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nConditional Logic\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nMulti-page forms\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nForm embedding\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nField validation\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nPre-fill and hidden fields\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nCustom endings\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nSend to external destination (Airtable, GSheets, Notion, Webhook and [more](https://www.softr.io/integrations))\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/696fad3f21b5646e07593fdd_star-04.svg)\n\n### AI\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nAI credits\n\n5\n\n10\n\n50\n\n100\n\nCustom\n\nCredit add-ons\n\nPaid add-on\n\nPaid add-on\n\nPaid add-on\n\nPaid add-on\n\nPaid add-on\n\nAsk AI\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nDatabase AI Agents\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/691d7f44c3be695ec36ceac0_shield-tick%20(duotone).svg)\n\n### Security & Support\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8b6a077ce08cc3786d775_chevron-up.svg)\n\nSSO (SAML / OpenID) for app users\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nSSO for builders\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nMultiple SSO configurations per app\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nAdvanced app security (IP Blocking)\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nAudit Logging\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nTeam Spaces coming soon\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nCustom agreements & SLAs\n\n\\-\n\n\\-\n\n\\-\n\n\\-\n\n![](https://cdn.prod.website-files.com/6772e8855f7859bc8df95c78/67b8f6fdb6e87edb58facb97_check-circle.svg)\n\nSupport\n\nLive chat support\n\nLive chat support\n\nLive chat support\n\nPersonalized onboarding call\n\nMonthly AMAs\n\n24/7 live chat support\n\nPersonalized onboarding call  \n\nMonthly AMAs\n\nPremium support  \n\nProduct specialists\n\nDedicated CS Manager\n\nSlack channel\n\nHire separately",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

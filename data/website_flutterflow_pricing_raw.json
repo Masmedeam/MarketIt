@@ -1,0 +1,78 @@
+[{
+  "url": "https://flutterflow.io/pricing",
+  "crawl": {
+    "loadedUrl": "https://www.flutterflow.io/pricing",
+    "loadedTime": "2026-05-06T19:01:54.998Z",
+    "referrerUrl": "https://flutterflow.io/pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://www.flutterflow.io/pricing",
+    "title": "FlutterFlow | Pricing",
+    "description": "Start building mobile & web apps for free. Upgrade to export code and deploy to app stores and web.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "FlutterFlow | Pricing"
+      },
+      {
+        "property": "og:description",
+        "content": "Start building mobile & web apps for free. Upgrade to export code and deploy to app stores and web."
+      },
+      {
+        "property": "og:image",
+        "content": "https://cdn.prod.website-files.com/66b33f0fd430d8b41d25ad4c/66e53a4df0ccaa6615d3de90_Social%20Share%20Image-min.png"
+      },
+      {
+        "property": "twitter:title",
+        "content": "FlutterFlow | Pricing"
+      },
+      {
+        "property": "twitter:description",
+        "content": "Start building mobile & web apps for free. Upgrade to export code and deploy to app stores and web."
+      },
+      {
+        "property": "twitter:image",
+        "content": "https://cdn.prod.website-files.com/66b33f0fd430d8b41d25ad4c/66e53a4df0ccaa6615d3de90_Social%20Share%20Image-min.png"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": null,
+    "headers": {
+      "date": "Wed, 06 May 2026 19:01:51 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "cf-ray": "9f7a3c674885130e-YYZ",
+      "cf-cache-status": "HIT",
+      "age": "95244",
+      "content-encoding": "gzip",
+      "last-modified": "Tue, 05 May 2026 18:10:23 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "accept-encoding",
+      "content-security-policy": "frame-ancestors 'self'",
+      "surrogate-control": "max-age=432000",
+      "surrogate-key": "www.flutterflow.io 66b33f0fd430d8b41d25ad4c pageId:66b34553223d89a2c662558d 66c1e9130e6c11373fbf06fc",
+      "x-frame-options": "SAMEORIGIN",
+      "x-lambda-id": "3d189fc4-fc06-47d5-b16f-562663c3783a",
+      "x-wf-region": "us-east-1",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "FlutterFlow | Pricing\nCore platform features\nVisual Development Environment\nDrag & drop builder for creating apps visually\n1K+ Prebuilt Templates\nReady-to-use app templates and components\nProject Count\nNumber of projects you can create\n2 projects\nUnlimited\nUnlimited\nUnlimited\nAI Generation\nAI-powered assistance for building and coding\n5 requests/lifetime\n50 requests/mo\n200 requests/mo\n500 requests/mo\nData & Integrations\nFirebase Integration\nConnect to Firestore, Firebase Auth, and more\nSupabase Integration\nConnect to Supabase for database and auth\nAI Agents\nCreate AI agents with OpenAI, Anthropic, and Google\n0\n1\nUnlimited\nUnlimited\nAPI Endpoints\nConnect to external APIs and services\nUp to 2 API Endpoints\nUnlimited\nUnlimited\nUnlimited\nSwagger/OpenAPI Imports\nImport API specifications automatically\nDevelopment environment\nSeparate databases and configuration values for testing and production\n1 (default only)\n1 (default only)\nUp to 1 additional (+default)\nUp to 2 additional (+default)\nDEVELOPMENT FEATURES\nCode Extensibility\nAdd custom code to extend functionality\nLive Debugging\nTest your app in the browser and hot reload\nVisual Logic Builder\nCreate app logic with a visual editor\nState Management\nManage app data and user interface states\nCustom Code Expressions\nWrite custom expressions and logic\nOne-Click Localization (i18n)\nAutomatically translate your app using Google Translate API\nPush to GitHub\nPush your project code to GitHub\nVS Code Extension\nSync custom code files back and forth between FlutterFlow and VS Code\nAutomated Testing\nRun automated tests on your applications\n1 test per project\nUp to 3 tests per project\nCustom Classes\nBring custom Dart classes into your app\nYAML Editing\nRefactor your project with by editing the YAML representation\nProject API\nProgrammatic access to project data\nCloud Functions\nWrite and deploy Firebase Cloud Functions directly from FlutterFlow\nCLI\nCommand-line interface for downloading code and project management\nConfiguration File Snippets\nDirectly modify Info.plist, main.dart, Android manifest, and other config files\nLocal Run Desktop Emulator\nRun code locally with automatic environment setup\nDesign Features\nDesign Systems\nConsistent color schemes, typographic, icons, and more\nAnimations & Haptic Touch\nAdd animations and haptic feedback to your app\nCustom Fonts & Icons\nUpload and use custom fonts and icons\nCustom Typography Presets\nCreate reusable text styles and presets\nScreenshot Generator\nGenerate app screenshots automatically for App Store review\nFigma Theme Import\nImport color and typography themes from Figma\nFigma Frame Import\nAI-powered import of Figma frames to FlutterFlow\n100 requests/mo\nAdvanced App features\nPush Notifications\nSend notifications to app users\nPayment Integration\nIntegrate Stripe and other payment providers\nAds Integration\nMonetize your app with advertisements\nThird-Party Package Imports\nAdd pub.dev packages and GitHub dependencies\nDebug Panel\nAdvanced debugging tools and console\nCollaboration features\nNumber of Editors\nTeam members who can edit projects\n1\n1\nUp to 2\nUp to 5*\nSingle Project Collaborator Add-Ons\nAllow non-team members to collaborate on a single project\nNone\nNone\nUp to 4 collaborators available for purchase\nUp to 10 collaborators available for purchase\nReal-Time Collaboration\nWork together on projects simultaneously\nProject Commenting\nAdd comments and feedback to projects\nManual Commits\nMake explicit named commits to the current branch for version control\nNumber of Branches\nCreate and manage multiple project branches (all plans include main branch)\n1 (main only)\n1 (main only)\nUp to 2 open branches (+main)\nUp to 5 open branches (+main)\nAutomated Snapshot Backups\nAutomatic project backups and version control\nUp to 1 hour prior\nUp to 1 day prior\nUp to 3 days prior\nUp to 7 days prior\nActivity Logging\nTrack project changes and user activity\nProject Level Access Control\nManage permissions for individual projects\nManage view-only collaborators only\nManage view-only collaborators only\nCentralized Billing\nManage team billing from one account\nLibrary features\nLibrary Imports\nAdd FlutterFlow libraries to your projects\nLibrary Publishing\nPublish your projects as reusable libraries\nDeployment\nWeb Deployment\nDeploy your app as a web application\nFree Subdomains\nDeploy your web app to FlutterFlow subdomains\nUp to 2 \nUp to 20 \nUp to 20 \nUp to 20 \nCustom Domains\nDeploy to your own custom domain\n1 free domain, more available for purchase\n1 free domain, more available for purchase\n1 free domain, more available for purchase\nCustom Web Favicon\nSet custom favicon for web publishing\nFlutterFlow Watermark Removal\nRemove FlutterFlow branding from published apps\nCode Download\nDownload your project's source code\nAPK Download\nDownload Android APK files\nOne-Click Apple & Google Store Deployment\nDeploy directly to app stores with one click\nSupport\nAccount and Billing Support\nHelp with account management and billing questions\nCommunity Support\nAccess to FlutterFlow community forums\nEmail Support\nGet help via email from our support team\nIn-App Support\nChat support directly within FlutterFlow\nDedicated Live Support\nDirect access to dedicated support specialists",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# FlutterFlow | Pricing\n\nCore platform features\n\nVisual Development Environment\n\nDrag & drop builder for creating apps visually\n\n1K+ Prebuilt Templates\n\nReady-to-use app templates and components\n\nProject Count\n\nNumber of projects you can create\n\n2 projects\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nAI Generation\n\nAI-powered assistance for building and coding\n\n5 requests/lifetime\n\n50 requests/mo\n\n200 requests/mo\n\n500 requests/mo\n\nData & Integrations\n\nFirebase Integration\n\nConnect to Firestore, Firebase Auth, and more\n\nSupabase Integration\n\nConnect to Supabase for database and auth\n\nAI Agents\n\nCreate AI agents with OpenAI, Anthropic, and Google\n\n0\n\n1\n\nUnlimited\n\nUnlimited\n\nAPI Endpoints\n\nConnect to external APIs and services\n\nUp to 2 API Endpoints\n\nUnlimited\n\nUnlimited\n\nUnlimited\n\nSwagger/OpenAPI Imports\n\nImport API specifications automatically\n\nDevelopment environment\n\nSeparate databases and configuration values for testing and production\n\n1 (default only)\n\n1 (default only)\n\nUp to 1 additional (+default)\n\nUp to 2 additional (+default)\n\nDEVELOPMENT FEATURES\n\nCode Extensibility\n\nAdd custom code to extend functionality\n\nLive Debugging\n\nTest your app in the browser and hot reload\n\nVisual Logic Builder\n\nCreate app logic with a visual editor\n\nState Management\n\nManage app data and user interface states\n\nCustom Code Expressions\n\nWrite custom expressions and logic\n\nOne-Click Localization (i18n)\n\nAutomatically translate your app using Google Translate API\n\nPush to GitHub\n\nPush your project code to GitHub\n\nVS Code Extension\n\nSync custom code files back and forth between FlutterFlow and VS Code\n\nAutomated Testing\n\nRun automated tests on your applications\n\n1 test per project\n\nUp to 3 tests per project\n\nCustom Classes\n\nBring custom Dart classes into your app\n\nYAML Editing\n\nRefactor your project with by editing the YAML representation\n\nProject API\n\nProgrammatic access to project data\n\nCloud Functions\n\nWrite and deploy Firebase Cloud Functions directly from FlutterFlow\n\nCLI\n\nCommand-line interface for downloading code and project management\n\nConfiguration File Snippets\n\nDirectly modify Info.plist, main.dart, Android manifest, and other config files\n\nLocal Run Desktop Emulator\n\nRun code locally with automatic environment setup\n\nDesign Features\n\nDesign Systems\n\nConsistent color schemes, typographic, icons, and more\n\nAnimations & Haptic Touch\n\nAdd animations and haptic feedback to your app\n\nCustom Fonts & Icons\n\nUpload and use custom fonts and icons\n\nCustom Typography Presets\n\nCreate reusable text styles and presets\n\nScreenshot Generator\n\nGenerate app screenshots automatically for App Store review\n\nFigma Theme Import\n\nImport color and typography themes from Figma\n\nFigma Frame Import\n\nAI-powered import of Figma frames to FlutterFlow\n\n100 requests/mo\n\nAdvanced App features\n\nPush Notifications\n\nSend notifications to app users\n\nPayment Integration\n\nIntegrate Stripe and other payment providers\n\nAds Integration\n\nMonetize your app with advertisements\n\nThird-Party Package Imports\n\nAdd pub.dev packages and GitHub dependencies\n\nDebug Panel\n\nAdvanced debugging tools and console\n\nCollaboration features\n\nNumber of Editors\n\nTeam members who can edit projects\n\n1\n\n1\n\nUp to 2\n\nUp to 5\\*\n\nSingle Project Collaborator Add-Ons\n\nAllow non-team members to collaborate on a single project\n\nNone\n\nNone\n\nUp to 4 collaborators available for purchase\n\nUp to 10 collaborators available for purchase\n\nReal-Time Collaboration\n\nWork together on projects simultaneously\n\nProject Commenting\n\nAdd comments and feedback to projects\n\nManual Commits\n\nMake explicit named commits to the current branch for version control\n\nNumber of Branches\n\nCreate and manage multiple project branches (all plans include main branch)\n\n1 (main only)\n\n1 (main only)\n\nUp to 2 open branches (+main)\n\nUp to 5 open branches (+main)\n\nAutomated Snapshot Backups\n\nAutomatic project backups and version control\n\nUp to 1 hour prior\n\nUp to 1 day prior\n\nUp to 3 days prior\n\nUp to 7 days prior\n\nActivity Logging\n\nTrack project changes and user activity\n\nProject Level Access Control\n\nManage permissions for individual projects\n\nManage view-only collaborators only\n\nManage view-only collaborators only\n\nCentralized Billing\n\nManage team billing from one account\n\nLibrary features\n\nLibrary Imports\n\nAdd FlutterFlow libraries to your projects\n\nLibrary Publishing\n\nPublish your projects as reusable libraries\n\nDeployment\n\nWeb Deployment\n\nDeploy your app as a web application\n\nFree Subdomains\n\nDeploy your web app to FlutterFlow subdomains\n\nUp to 2\n\nUp to 20\n\nUp to 20\n\nUp to 20\n\nCustom Domains\n\nDeploy to your own custom domain\n\n1 free domain, more available for purchase\n\n1 free domain, more available for purchase\n\n1 free domain, more available for purchase\n\nCustom Web Favicon\n\nSet custom favicon for web publishing\n\nFlutterFlow Watermark Removal\n\nRemove FlutterFlow branding from published apps\n\nCode Download\n\nDownload your project's source code\n\nAPK Download\n\nDownload Android APK files\n\nOne-Click Apple & Google Store Deployment\n\nDeploy directly to app stores with one click\n\nSupport\n\nAccount and Billing Support\n\nHelp with account management and billing questions\n\nCommunity Support\n\nAccess to FlutterFlow community forums\n\nEmail Support\n\nGet help via email from our support team\n\nIn-App Support\n\nChat support directly within FlutterFlow\n\nDedicated Live Support\n\nDirect access to dedicated support specialists",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

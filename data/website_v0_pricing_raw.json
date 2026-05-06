@@ -1,0 +1,128 @@
+[{
+  "url": "https://vercel.com/blog/updated-v0-pricing",
+  "crawl": {
+    "loadedUrl": "https://vercel.com/blog/updated-v0-pricing",
+    "loadedTime": "2026-05-06T19:01:25.686Z",
+    "referrerUrl": "https://vercel.com/blog/updated-v0-pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://vercel.com/blog/updated-v0-pricing",
+    "title": "Updated v0 pricing - Vercel",
+    "description": "More flexible pricing for v0 that scales with your usage and lets you pay on-demand through credits.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Updated v0 pricing"
+      },
+      {
+        "property": "og:description",
+        "content": "More flexible pricing for v0 that scales with your usage and lets you pay on-demand through credits."
+      },
+      {
+        "property": "og:url",
+        "content": "https://vercel.com/blog/updated-v0-pricing"
+      },
+      {
+        "property": "og:site_name",
+        "content": "Vercel"
+      },
+      {
+        "property": "og:locale",
+        "content": "en_US"
+      },
+      {
+        "property": "og:image",
+        "content": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/69Rai5PN4npD8zyF1HX1mo/eaa1a604f4c26900271a0503251d6193/OG_Card__39_.png"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": [
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "Updated v0 pricing",
+          "datePublished": "2025-05-13T23:28:45.707Z",
+          "dateModified": "2025-05-19T20:54:49.471Z",
+          "image": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/69Rai5PN4npD8zyF1HX1mo/eaa1a604f4c26900271a0503251d6193/OG_Card__39_.png",
+          "author": [
+            {
+              "@type": "Person",
+              "name": "Aryaman Khandelwal",
+              "jobTitle": "Product Manager AI, v0",
+              "url": "https://x.com/aryamankhawow"
+            }
+          ],
+          "publisher": {
+            "@type": "Organization",
+            "name": "Vercel",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/vercel-wordmark.svg"
+            }
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://vercel.com/blog/updated-v0-pricing"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Blog",
+              "item": "https://vercel.com/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "v0",
+              "item": "https://vercel.com/blog/category/v0"
+            }
+          ]
+        }
+      ]
+    ],
+    "headers": {
+      "accept-ch": "Sec-CH-Prefers-Color-Scheme",
+      "age": "275",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-encoding": "br",
+      "content-type": "text/html; charset=utf-8",
+      "critical-ch": "Sec-CH-Prefers-Color-Scheme",
+      "date": "Wed, 06 May 2026 18:56:49 GMT",
+      "etag": "W/\"zw0y8o9mlabw8t\"",
+      "server": "Vercel",
+      "set-cookie": "_v-consent=%7B%22essential%22%3Atrue%2C%22analytics%22%3Atrue%2C%22marketing%22%3Atrue%2C%22functional%22%3Atrue%2C%22version%22%3A1%7D; Path=/; Max-Age=31536000; SameSite=Lax; Secure; Domain=.vercel.com\n_v-anonymous-id=ZxSCcLCHc-CQYlkNIkTVK; Path=/; Max-Age=7776000; SameSite=Lax; Secure; Domain=.vercel.com\n_v-anonymous-id-renewed=1; Path=/; Max-Age=86400; SameSite=Lax; Secure; Domain=.vercel.com",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+      "x-matched-path": "/precomputed/[experimentCode]/blog/[slug]",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "x-powered-by": "Next.js, Payload",
+      "x-vercel-cache": "STALE",
+      "x-vercel-id": "cle1::iad1::kzffr-1778094085220-cb05197d6a93",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Updated v0 pricing - Vercel\n2 min read\nMay 13, 2025\nWe’re updating how pricing works in v0. Usage is now metered on input and output tokens which convert to credits, instead of fixed message counts.\nThis gives you more predictable pricing as you grow and increases the amount of usage available on our free tier.\nExisting v0 users will transition to the new pricing at the start of your next billing period. New users will start on the improved pricing today.\nLink to headingHow it works\nEach v0 plan now comes with included monthly credits:\nFree users get $5 in included credits every month\nPremium users get $20 in included credits every month\nEach user on a Team plan gets $30 in included credits every month\nNo action is required for existing v0 users. All existing users will automatically move to the new billing model at the start of your next billing cycle. New users will automatically start with the updated billing model. \nUsers on Premium, Team, and Enterprise plans can purchase additional credits as needed. Existing Enterprise contracts remain unchanged. Purchased credits expire after one year and can be shared across your team on Team and Enterprise plans.\nLink to headingUsing credits\nv0 consumes credits from your balance based on input and output tokens:\nLonger prompts and larger outputs use more tokens, so different actions cost different amounts.\nv0 also includes relevant context like chat history, source files, and Vercel-specific knowledge when generating responses. This context is counted as input tokens, and higher-quality responses may use more tokens as a result.\nSome example prompts include:\n“Which rendering strategy should I use for my app?”\n→ Small input, small output = low token usage\n“Build me a crypto app with a dark mode theme”\n→ Medium input, large output = more tokens\n“Generate a multi-page app with a Supabase backend and authentication that incorporates the design from this screenshot”\n→ Large input (from a large attachment), large output = even more tokens\nYou can track usage and remaining credits in your settings page. Team and Enterprise owners can track usage for their entire teams. \nUpdated Billing and Usage tab of your v0 Project Settings. \nLink to headingWhat’s next\nAll new v0 usage, beginning today, will be metered in tokens. You can view the updated pricing on v0's pricing page.",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Updated v0 pricing - Vercel\n\n2 min read\n\nMay 13, 2025\n\nWe’re updating how pricing works in [v0](https://v0.dev/). Usage is now metered on input and output tokens which convert to credits, instead of fixed message counts.\n\nThis gives you more predictable pricing as you grow and increases the amount of usage available on our free tier.\n\nExisting v0 users will transition to the new pricing at the start of your next billing period. New users will start on the improved pricing today.\n\n## [Link to heading](https://vercel.com/blog/updated-v0-pricing#how-it-works)How it works\n\nEach v0 plan now comes with included monthly credits:\n\n*   Free users get $5 in included credits every month\n    \n*   Premium users get $20 in included credits every month\n    \n*   Each user on a Team plan gets $30 in included credits every month\n    \n\n**No action is required for existing v0 users**. All existing users will automatically move to the new billing model at the start of your next billing cycle. New users will automatically start with the updated billing model.\n\nUsers on Premium, Team, and Enterprise plans can purchase additional credits as needed. Existing Enterprise contracts remain unchanged. Purchased credits expire after one year and can be shared across your team on Team and Enterprise plans.\n\n### [Link to heading](https://vercel.com/blog/updated-v0-pricing#using-credits)Using credits\n\nv0 consumes credits from your balance based on input and output tokens:\n\n![](https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F4zmBLToY66U5bC6wnwATCW%2F4b3125c9de428199986661ba40ce79f3%2FCleanShot_2025-05-13_at_17.15.25_2x.png&w=1920&q=75)![](https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2Fd4r5ra5FI5zPnNAULaxrB%2Fe3b7f45fe1e9ec731c0d4ceaf1badabd%2FCleanShot_2025-05-13_at_17.12.08_2x.png&w=1920&q=75)\n\nLonger prompts and larger outputs use more tokens, so different actions cost different amounts.\n\nv0 also includes relevant context like chat history, source files, and Vercel-specific knowledge when generating responses. This context is counted as input tokens, and higher-quality responses may use more tokens as a result.\n\nSome example prompts include:\n\n*   “**Which rendering strategy should I use for my app?**”\n    \n    → Small input, small output = low token usage\n    \n*   “**Build me a crypto app with a dark mode theme**”\n    \n    → Medium input, large output = more tokens\n    \n*   “**Generate a multi-page app with a Supabase backend and authentication that incorporates the design from this screenshot**”\n    \n    → Large input (from a large attachment), large output = even more tokens\n    \n\nYou can track usage and remaining credits in your settings page. Team and Enterprise owners can track usage for their entire teams.\n\n![Updated Billing and Usage tab of your v0 Project Settings. ](https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F7x3ucql8JlSueoHTOqW7TJ%2Fbcfb38da9101ef88f76fbe8640a878a1%2Fimage__33___1_.png&w=1920&q=75)![Updated Billing and Usage tab of your v0 Project Settings. ](https://vercel.com/vc-ap-vercel-marketing/_next/image?url=https%3A%2F%2Fassets.vercel.com%2Fimage%2Fupload%2Fcontentful%2Fimage%2Fe5382hct74si%2F4S5Fn15vZal5v1peJrYTeR%2F0bc8da5e3b16294e665b417d43d4c43c%2Fimage__32___1_.png&w=1920&q=75)\n\nUpdated Billing and Usage tab of your v0 Project Settings.\n\n## [Link to heading](https://vercel.com/blog/updated-v0-pricing#what%E2%80%99s-next)What’s next\n\nAll new v0 usage, beginning today, will be metered in tokens. You can view the updated pricing on [v0's pricing page](https://v0.dev/pricing).",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

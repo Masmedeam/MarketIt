@@ -1,0 +1,83 @@
+[
+  {
+    "startupQuery": "Base44",
+    "posts": 5,
+    "avgLikes": 292.6,
+    "avgComments": 32.6,
+    "avgShares": 16.6,
+    "maxLikes": 634,
+    "maxComments": 52
+  },
+  {
+    "startupQuery": "Bolt",
+    "posts": 5,
+    "avgLikes": 67.8,
+    "avgComments": 5.4,
+    "avgShares": 6.4,
+    "maxLikes": 142,
+    "maxComments": 10
+  },
+  {
+    "startupQuery": "FlutterFlow",
+    "posts": 5,
+    "avgLikes": 45.6,
+    "avgComments": 10.2,
+    "avgShares": 2.4,
+    "maxLikes": 77,
+    "maxComments": 18
+  },
+  {
+    "startupQuery": "Glide",
+    "posts": 5,
+    "avgLikes": 24,
+    "avgComments": 5.6,
+    "avgShares": 1.6,
+    "maxLikes": 44,
+    "maxComments": 14
+  },
+  {
+    "startupQuery": "Lovable",
+    "posts": 5,
+    "avgLikes": 706.8,
+    "avgComments": 45.4,
+    "avgShares": 21.4,
+    "maxLikes": 880,
+    "maxComments": 54
+  },
+  {
+    "startupQuery": "Replit",
+    "posts": 5,
+    "avgLikes": 81.6,
+    "avgComments": 17.2,
+    "avgShares": 11,
+    "maxLikes": 252,
+    "maxComments": 41
+  },
+  {
+    "startupQuery": "Softr",
+    "posts": 5,
+    "avgLikes": 28.8,
+    "avgComments": 2.6,
+    "avgShares": 1.2,
+    "maxLikes": 91,
+    "maxComments": 12
+  },
+  {
+    "startupQuery": "Thunkable",
+    "posts": 5,
+    "avgLikes": 33,
+    "avgComments": 1.6,
+    "avgShares": 5.2,
+    "maxLikes": 56,
+    "maxComments": 5
+  },
+  {
+    "startupQuery": "v0",
+    "posts": 5,
+    "avgLikes": 128,
+    "avgComments": 5,
+    "avgShares": 8.8,
+    "maxLikes": 154,
+    "maxComments": 10
+  }
+]

@@ -1,0 +1,79 @@
+[{
+  "url": "https://thunkable.com/pricing",
+  "crawl": {
+    "loadedUrl": "https://thunkable.com/pricing",
+    "loadedTime": "2026-05-06T19:02:22.191Z",
+    "referrerUrl": "https://thunkable.com/pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://thunkable.com/pricing",
+    "title": "Pricing | Thunkable",
+    "description": "How much does Thunkable cost? Glad you asked! Our no code app development plans start at $0! Start building your no code native mobile apps.",
+    "author": null,
+    "keywords": null,
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Pricing | Thunkable"
+      },
+      {
+        "property": "og:description",
+        "content": "How much does Thunkable cost? Glad you asked! Our no code app development plans start at $0! Start building your no code native mobile apps."
+      },
+      {
+        "property": "og:image",
+        "content": "https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/6407f8dc43fefcf9830aeffc_4.png"
+      },
+      {
+        "property": "twitter:title",
+        "content": "Pricing | Thunkable"
+      },
+      {
+        "property": "twitter:description",
+        "content": "How much does Thunkable cost? Glad you asked! Our no code app development plans start at $0! Start building your no code native mobile apps."
+      },
+      {
+        "property": "twitter:image",
+        "content": "https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/6407f8dc43fefcf9830aeffc_4.png"
+      },
+      {
+        "property": "og:type",
+        "content": "website"
+      }
+    ],
+    "jsonLd": null,
+    "headers": {
+      "date": "Wed, 06 May 2026 19:02:18 GMT",
+      "content-type": "text/html; charset=utf-8",
+      "set-cookie": "_cfuvid=C4stDsNfEVN1E44_MYDUbj0K8Hx472bCzEqj9N0wJ.M-1778094138.148924-1.0.1.1-XJchVvouCtTWFraM9ypJKTZW_i.8fxMc_cZqAdslRBw; HttpOnly; SameSite=None; Secure; Path=/; Domain=thunkable.com",
+      "cf-ray": "9f7a3d0b69280ea2-ORD",
+      "cf-cache-status": "HIT",
+      "age": "157960",
+      "content-encoding": "gzip",
+      "last-modified": "Mon, 04 May 2026 23:19:51 GMT",
+      "server": "cloudflare",
+      "strict-transport-security": "max-age=31536000",
+      "vary": "accept-encoding",
+      "content-security-policy": "frame-ancestors 'self'",
+      "surrogate-control": "max-age=432000",
+      "surrogate-key": "thunkable.com 63b59ece6123439ac23e226f pageId:65085cd0d35542f289dda624 65085cd0d35542f289dda672 65085cd0d35542f289dda676",
+      "x-frame-options": "SAMEORIGIN",
+      "x-lambda-id": "6b078e5d-b760-4423-8415-1d43ceb834ee",
+      "x-wf-region": "us-east-1",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Pricing | Thunkable\nFlexible plans for\neveryone\nFree\n2,000 AI tokens\n3 Public Projects\n5 Screens Per Project\nAccelerator\n$19\n/month\nbilled monthly\n20,000 AI tokens\n5 Public Projects\n1 Private Project\n10 Screens Per Project\nIntercom Support\nrecommended\nBuilder\n$59\n/month\nbilled monthly\n50,000 AI AI tokens\n∞ Public Projects\n10 Private Projects\n∞ Screens per Project\n1 Live Published App\nChat Support\nCustom Branding\nAdvanced\n$189\n/month\nbilled monthly\n100,000 AI tokens\n∞ Public Projects\n∞ Private Projects\n∞ Screens Per Project\n∞ Live Published Apps\nPriority Support\nCustom Branding\nEnterprise\nCustom\nDo you want to introduce Thunkable to your entire team or speak to our sales team to learn more? Fill out the form below and our team will be in touch shortly.\nEducation\nCustom\nThunkable offers special plans and pricing for students, teachers, and districts.\nHow do you determine how many tokens are used each time I use a generative AI feature?\nThe number of tokens used depends on how complicated the task is. Generating an image can use up more tokens than chatting with our Chatbot Helper.\nDo AI Tokens expire?\nYes, they expire and replenish at the end of your billing cycle if you are on a monthly plan. For example, if you are on the Accelerator plan and you have 20,000 tokens and you have used 3,000 so far in the billing period, it will replenish back to 20,000 the following billing period.. If you are on an annual plan, the tokens replenish at the beginning of the next month.\nWhat are AI tokens?\nAI Tokens is essentially credit on the platform that pertains to using generative AI features that help you build mobile apps. Each time you use one of our Generative AI features, it depletes a certain number of tokens from your balance. Each plan type has a certain allotment of tokens, once they are used, you are able to purchase more.\nWhat is the level of support available at each level of subscription?\nAll users are invited to join our Community. We also offer in-product messaging support for all paid plans. Our Advanced users receive priority email support. We recommend contacting our Creator Success team via that in-product chat icon if you need to contact support or get assistance on your app.\nAre there any other costs when using Thunkable?\nYes. You will need a developer license from Google and Apple to publish your apps. These fees may be one-time or annual payments. In addition, you must maintain an active subscription for your published apps to remain active.\nWhat does it mean if my project is public or private?\nPublic projects are shared in the Public Gallery for anyone to preview and remix. Private projects are just that – private. They are not included in the Thunkable Gallery but only for your eyes. If you are working on something new or novel that you want to protect, you should utilize a private project.\nThe Builder plan includes one active app. Does that mean only I have to choose between either Android or iOS?\nNo. The active app is based on the project's App (Bundle) ID. You are free to publish a project to the Google Play Store, Apple AppStore, or the Web. You can maintain one live app on the Builder plan and unlimited published apps on the Advanced plan. We do not make you choose a single platform for publishing. \nCan I share a private project with another user?\nPrivate projects can only be shared with other paid subscribers. Please note: If you share your project with another user, they can share the project and make the project public.\nI have signed up for an account. Do I need to upgrade my subscription if I want to keep my current app projects private?\nOur Free plan does not include private projects. All paid plans include private projects. Maintaining a paid subscription will allow you to keep your projects private. If you downgrade to Free, your projects will be put into read-only mode and may be deleted after inactivity for a significant amount of time.\nWhat happens to my private project and published apps when my Thunkable membership expires?\nIf your Thunkable subscription expires, your private project will be set to private “read-only” mode. You will not be able to edit or maintain your app unless you renew your subscription. And if your subscription expires, any published apps will become unavailable for your end users. (For users on Pro or Business plans, your published apps will be unaffected if your account expires).\nWhat is the difference between testing and distribution downloads?\nA testing download is meant for you to test your app when it is installed on a device. These downloads will expire after 72 hours. A distribution download is meant to be circulated with your user outside of the app marketplaces and will not expire. As long as your paid subscription remains active, these apps will remain available for your end users.\nWhat Will You Create?\nReady to take your first steps towards developing that amazing idea? Get started on your app for free.\nStart for Free\nYour idea can be live today.\nSign up",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Pricing | Thunkable\n\n## Flexible plans for  \neveryone\n\n## Free\n\n2,000 AI tokens\n\n3 Public Projects\n\n5 Screens Per Project\n\n## Accelerator\n\n$19\n\n/month\n\nbilled monthly\n\n20,000 AI tokens\n\n5 Public Projects\n\n1 Private Project\n\n10 Screens Per Project\n\nIntercom Support  \n\nrecommended\n\n## Builder\n\n$59\n\n/month\n\nbilled monthly\n\n50,000 AI AI tokens\n\n∞ Public Projects\n\n10 Private Projects  \n\n∞ Screens per Project  \n\n1 Live Published App  \n\nChat Support  \n\nCustom Branding  \n\n## Advanced\n\n$189\n\n/month\n\nbilled monthly\n\n100,000 AI tokens\n\n∞ Public Projects\n\n∞ Private Projects\n\n∞  Screens Per Project\n\n∞  Live Published Apps\n\nPriority Support  \n\nCustom Branding  \n\n## Enterprise\n\nCustom\n\nDo you want to introduce Thunkable to your entire team or speak to our sales team to learn more? Fill out the form below and our team will be in touch shortly.\n\n## Education\n\nCustom\n\nThunkable offers special plans and pricing for students, teachers, and districts.  \n\nHow do you determine how many tokens are used each time I use a generative AI feature?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nThe number of tokens used depends on how complicated the task is. Generating an image can use up more tokens than chatting with our Chatbot Helper.\n\nDo AI Tokens expire?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nYes, they expire and replenish at the end of your billing cycle if you are on a monthly plan. For example, if you are on the Accelerator plan and you have 20,000 tokens and you have used 3,000 so far in the billing period, it will replenish back to 20,000 the following billing period.. If you are on an annual plan, the tokens replenish at the beginning of the next month.\n\nWhat are AI tokens?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nAI Tokens is essentially credit on the platform that pertains to using generative AI features that help you build mobile apps. Each time you use one of our Generative AI features, it depletes a certain number of tokens from your balance. Each plan type has a certain allotment of tokens, once they are used, you are able to purchase more.\n\nWhat is the level of support available at each level of subscription?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nAll users are invited to join our Community. We also offer in-product messaging support for all paid plans. Our Advanced users receive priority email support. We recommend contacting our Creator Success team via that in-product chat icon if you need to contact support or get assistance on your app.\n\nAre there any other costs when using Thunkable?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nYes. You will need a developer license from Google and Apple to publish your apps. These fees may be one-time or annual payments. In addition, you must maintain an active subscription for your published apps to remain active.\n\nWhat does it mean if my project is public or private?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nPublic projects are shared in the Public Gallery for anyone to preview and remix. Private projects are just that – private. They are not included in the Thunkable Gallery but only for your eyes. If you are working on something new or novel that you want to protect, you should utilize a private project.\n\nThe Builder plan includes one active app. Does that mean only I have to choose between either Android or iOS?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nNo. The active app is based on the project's App (Bundle) ID. You are free to publish a project to the Google Play Store, Apple AppStore, or the Web. You can maintain one live app on the Builder plan and unlimited published apps on the Advanced plan. We do not make you choose a single platform for publishing.\n\nCan I share a private project with another user?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nPrivate projects can only be shared with other paid subscribers. Please note: If you share your project with another user, they can share the project and make the project public.\n\nI have signed up for an account. Do I need to upgrade my subscription if I want to keep my current app projects private?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nOur Free plan does not include private projects. All paid plans include private projects. Maintaining a paid subscription will allow you to keep your projects private. If you downgrade to Free, your projects will be put into read-only mode and may be deleted after inactivity for a significant amount of time.\n\nWhat happens to my private project and published apps when my Thunkable membership expires?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nIf your Thunkable subscription expires, your private project will be set to private “read-only” mode. You will not be able to edit or maintain your app unless you renew your subscription. And if your subscription expires, any published apps will become unavailable for your end users. (For users on Pro or Business plans, your published apps will be unaffected if your account expires).\n\nWhat is the difference between testing and distribution downloads?\n\n![Accordion button chevron.](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63b59ece6123434e143e2297_icon_chevron.svg)\n\nA testing download is meant for you to test your app when it is installed on a device. These downloads will expire after 72 hours.  A distribution download is meant to be circulated with your user outside of the app marketplaces and will not expire. As long as your paid subscription remains active, these apps will remain available for your end users.\n\n## What Will You Create?\n\nReady to take your first steps towards developing that amazing idea? Get started on your app for free.\n\nStart for Free\n\n![](https://cdn.prod.website-files.com/63b59ece6123439ac23e226f/63ec68e6e7fe5068f38eebbe_thunkable-mobile-phones-illustration.png)\n\nYour idea can be live today.\n\n[\n\nSign up\n\n](https://ai.thunkable.com/signup)",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]

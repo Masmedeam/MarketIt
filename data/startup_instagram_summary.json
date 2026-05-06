@@ -1,0 +1,47 @@
+[
+  {
+    "startupQuery": "Bolt",
+    "posts": 5,
+    "avgLikes": 49.2,
+    "avgComments": 5.2,
+    "avgViews": 592.2,
+    "maxLikes": 108,
+    "maxComments": 8
+  },
+  {
+    "startupQuery": "FlutterFlow",
+    "posts": 5,
+    "avgLikes": 16.8,
+    "avgComments": 0.8,
+    "avgViews": 0,
+    "maxLikes": 27,
+    "maxComments": 1
+  },
+  {
+    "startupQuery": "Glide",
+    "posts": 5,
+    "avgLikes": 46,
+    "avgComments": 7.8,
+    "avgViews": 482,
+    "maxLikes": 108,
+    "maxComments": 13
+  },
+  {
+    "startupQuery": "Lovable",
+    "posts": 4,
+    "avgLikes": 1992.5,
+    "avgComments": 212.75,
+    "avgViews": 56690.5,
+    "maxLikes": 4739,
+    "maxComments": 497
+  },
+  {
+    "startupQuery": "Thunkable",
+    "posts": 5,
+    "avgLikes": 1.8,
+    "avgComments": 0.6,
+    "avgViews": 30.4,
+    "maxLikes": 10,
+    "maxComments": 2
+  }
+]

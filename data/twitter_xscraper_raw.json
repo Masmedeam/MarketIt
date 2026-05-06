@@ -1,0 +1,496 @@
+[{
+  "type": "search_tweet",
+  "query": "Replit",
+  "tweet_url": "https://x.com/00Q__/status/2052085844719415689",
+  "tweet_id": "2052085844719415689",
+  "author": {
+    "fullname": "Emma Crypto Strategy",
+    "username": "@00Q__",
+    "avatar": "https://pbs.twimg.com/profile_images/2047098132669050880/rh-EJeKJ_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 5:59 PM UTC",
+  "date_short": "3m",
+  "text": "Great clarity in this, open to connect 🌟",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Replit"
+},
+{
+  "type": "search_tweet",
+  "query": "Replit",
+  "tweet_url": "https://x.com/ReplitSupport/status/2052085560425005327",
+  "tweet_id": "2052085560425005327",
+  "author": {
+    "fullname": "Replit Support",
+    "username": "@ReplitSupport",
+    "avatar": "https://pbs.twimg.com/profile_images/2031896811531878406/BHy9zO7a_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 5:58 PM UTC",
+  "date_short": "4m",
+  "text": "Hi Jason! Thanks for reaching out. Our team is aware of this and they're working on a fix to stop these phantom notifications.",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Replit"
+},
+{
+  "type": "search_tweet",
+  "query": "Bolt",
+  "tweet_url": "https://x.com/DataScienceDojo/status/2052085989598736529",
+  "tweet_id": "2052085989598736529",
+  "author": {
+    "fullname": "Data Science Dojo",
+    "username": "@DataScienceDojo",
+    "avatar": "https://pbs.twimg.com/profile_images/1740442175081717761/bodOvWRp_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:00 PM UTC",
+  "date_short": "2m",
+  "text": "💡 Most engineering teams treat authorization as something you bolt on after the product works. Get the core experience right, prove demand, then harden. That sequencing made sense for most of software history — but it breaks the moment AI agents enter the picture.\n\nHere's what the math actually looks like when you scale RBAC on an enterprise AI platform:\n- 15 roles → Small team, 5 functions × 3 regions. Clean, auditable, makes sense on a whiteboard\n- 360 roles → Mid-market org, multiple products, regions, and access contexts layered in\n- 18,000 roles → Enterprise AI platform with agent types factored in. A 1,200x increase from where you started\n\nThat's not a policy problem you can manage your way out of. It's a structural failure of the model.\n\nRBAC was built for humans with stable roles. AI agents are neither stable nor human-shaped in how they access data:\n\nReBAC solves this at the root. Instead of explicit role combinations, permissions are derived from relationships between entities in a graph:\n\nAnd this isn't just an engineering decision. Authorization architecture directly determines which enterprise sales cycles advance and which stall in security review — before your product's merits are ever reached.\n\nRead the full breakdown — RBAC vs ReBAC for enterprise AI, what role explosion really costs, and why this is as much a revenue question as a technical one — in our latest blog:hubs.la/Q04fFjJJ0#agenticai#enterpriseai#aigovernance#aisecurity",
+  "hashtags": [
+    "#agenticai",
+    "#enterpriseai",
+    "#aigovernance",
+    "#aisecurity"
+  ],
+  "mentions": [],
+  "urls": [
+    "https://hubs.la/Q04fFjJJ0"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HHp5VUxWIAM_JaS.png?name=small&format=webp",
+      "thumbnail": "https://pbs.twimg.com/media/HHp5VUxWIAM_JaS.png?name=small&format=webp"
+    }
+  ],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Bolt"
+},
+{
+  "type": "search_tweet",
+  "query": "Bolt",
+  "tweet_url": "https://x.com/SSayain2/status/2052085700984451135",
+  "tweet_id": "2052085700984451135",
+  "author": {
+    "fullname": "Lokishi",
+    "username": "@SSayain2",
+    "avatar": "https://pbs.twimg.com/profile_images/1900137840056430593/4qQV7_10_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 5:58 PM UTC",
+  "date_short": "3m",
+  "text": "Ey same, but on bolt uythola uzwiiiiile",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Bolt"
+},
+{
+  "type": "search_tweet",
+  "query": "Lovable",
+  "tweet_url": "https://x.com/wonderwox/status/2052086512528048632",
+  "tweet_id": "2052086512528048632",
+  "author": {
+    "fullname": "Bee",
+    "username": "@wonderwox",
+    "avatar": "https://pbs.twimg.com/profile_images/2051820164140994560/tM-XdHRL_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:02 PM UTC",
+  "date_short": "51s",
+  "text": "Amazing work!!!",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Lovable"
+},
+{
+  "type": "search_tweet",
+  "query": "Lovable",
+  "tweet_url": "https://x.com/floppydisk559/status/2052086125129290022",
+  "tweet_id": "2052086125129290022",
+  "author": {
+    "fullname": "Perez",
+    "username": "@floppydisk559",
+    "avatar": "https://pbs.twimg.com/profile_images/1072194457620090884/kanDJASu_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:00 PM UTC",
+  "date_short": "2m",
+  "text": "Currently i cant say us chicago cubs fans have terrible fans right now. Or even when we were in a bad losing year....maybe thats why us fans were called the lovable losers for a while..",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Lovable"
+},
+{
+  "type": "search_tweet",
+  "query": "Glide",
+  "tweet_url": "https://x.com/PUBGM_DE/status/2052086100655525921",
+  "tweet_id": "2052086100655525921",
+  "author": {
+    "fullname": "PUBG MOBILE (DE, AT, CH - Deutsch)",
+    "username": "@PUBGM_DE",
+    "avatar": "https://pbs.twimg.com/profile_images/2048794710546989056/v4SjucEw_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:00 PM UTC",
+  "date_short": "2m",
+  "text": "Eine legendäre Fahrt im Battleground.\nSpüre die Power der Harley-Davidson CVO™ Road Glide® ST.\n\nPUBG x PUBG MOBILE x Harley-Davidson\nAb 13. Mai (PC & Mobile), 21. Mai (Konsole)pubgmobile.go.link/HARLEYDAV…#PUBG#PUBGxHarleyDavidson#PUBGMOBILE#PUBGMxHarleyDavidson",
+  "hashtags": [
+    "#PUBG",
+    "#PUBGxHarleyDavidson",
+    "#PUBGMOBILE",
+    "#PUBGMxHarleyDavidson"
+  ],
+  "mentions": [],
+  "urls": [
+    "https://pubgmobile.go.link/HARLEYDAVIDSON"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HHp5at5XAAQLfOH.jpg?name=small&format=webp",
+      "thumbnail": "https://pbs.twimg.com/media/HHp5at5XAAQLfOH.jpg?name=small&format=webp"
+    }
+  ],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Glide"
+},
+{
+  "type": "search_tweet",
+  "query": "Glide",
+  "tweet_url": "https://x.com/pubgm_france/status/2052086100647190966",
+  "tweet_id": "2052086100647190966",
+  "author": {
+    "fullname": "PUBGM_FR",
+    "username": "@pubgm_france",
+    "avatar": "https://pbs.twimg.com/profile_images/2048776091255660544/55upfXfa_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:00 PM UTC",
+  "date_short": "2m",
+  "text": "Une moto légendaire arrive sur le champ de bataille 🏍️\nLibérez la puissance de la Harley-Davidson CVO™ Road Glide® ST 🔥\n\nPUBG × PUBG MOBILE × Harley-Davidson\nDisponible le 13 mai\n📱pubgmobile.go.link/HARLEYDAV…#PUBG#PUBGxHarleyDavidson#PUBGMOBILE#PUBGMxHarleyDavidson",
+  "hashtags": [
+    "#PUBG",
+    "#PUBGxHarleyDavidson",
+    "#PUBGMOBILE",
+    "#PUBGMxHarleyDavidson"
+  ],
+  "mentions": [],
+  "urls": [
+    "https://pubgmobile.go.link/HARLEYDAVIDSON"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "url": "https://pbs.twimg.com/media/HHp5attXUAEqtBv.jpg?name=small&format=webp",
+      "thumbnail": "https://pbs.twimg.com/media/HHp5attXUAEqtBv.jpg?name=small&format=webp"
+    }
+  ],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Glide"
+},
+{
+  "type": "search_tweet",
+  "query": "v0",
+  "tweet_url": "https://x.com/Kerroudjm/status/2052082159758856702",
+  "tweet_id": "2052082159758856702",
+  "author": {
+    "fullname": "Mo",
+    "username": "@Kerroudjm",
+    "avatar": "https://pbs.twimg.com/profile_images/1969459467092701184/QtQiIzQH_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 5:44 PM UTC",
+  "date_short": "18m",
+  "text": "Thanks a lot mate! Really appreciate ☺️🙌🏼",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "v0"
+},
+{
+  "type": "search_tweet",
+  "query": "v0",
+  "tweet_url": "https://x.com/CynthiaSta60032/status/2052075416253309037",
+  "tweet_id": "2052075416253309037",
+  "author": {
+    "fullname": "晨希🌸🌸",
+    "username": "@CynthiaSta60032",
+    "avatar": "https://pbs.twimg.com/profile_images/2052075427838001156/AsD1V1AI_bigger.png",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 5:17 PM UTC",
+  "date_short": "45m",
+  "text": "小狗求主⁠人抱抱😋⁠💖V0",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "v0"
+},
+{
+  "type": "search_tweet",
+  "query": "Base44",
+  "tweet_url": "https://x.com/iamwillkode/status/2052086093743538549",
+  "tweet_id": "2052086093743538549",
+  "author": {
+    "fullname": "Will (Kode) Burgess",
+    "username": "@iamwillkode",
+    "avatar": "https://pbs.twimg.com/profile_images/2008252295369105408/PR6iaBJ4_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:00 PM UTC",
+  "date_short": "2m",
+  "text": "Enhance efficiency with connectors!\n\nUtilize connectors for Base44-managed access to external tools. It keeps your workflow clean and efficient!#Base44#Connectors#Efficiency#Base44Tips",
+  "hashtags": [
+    "#Base44",
+    "#Connectors",
+    "#Efficiency",
+    "#Base44Tips"
+  ],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Base44"
+},
+{
+  "type": "search_tweet",
+  "query": "Base44",
+  "tweet_url": "https://x.com/OfriZafrir/status/2052084642593829123",
+  "tweet_id": "2052084642593829123",
+  "author": {
+    "fullname": "Ofri Zafrir",
+    "username": "@OfriZafrir",
+    "avatar": "https://pbs.twimg.com/profile_images/2051721067228524545/9nEOrj20_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 5:54 PM UTC",
+  "date_short": "8m",
+  "text": "2 months in as a UX Designer at@Base44Last week I pushed 5 PRs to production.\n\nFrom sketch to research to prod. That's actually the job here.\n\nWe're hiring a Product Designer. Message me or apply:careers.base44.com",
+  "hashtags": [],
+  "mentions": [
+    "@Base44"
+  ],
+  "urls": [
+    "http://careers.base44.com"
+  ],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Base44"
+},
+{
+  "type": "search_tweet",
+  "query": "Softr",
+  "tweet_url": "https://x.com/kwaleemah/status/2051942662454816955",
+  "tweet_id": "2051942662454816955",
+  "author": {
+    "fullname": "Qualima U.",
+    "username": "@kwaleemah",
+    "avatar": "https://pbs.twimg.com/profile_images/2042197941276823552/O5eSewvG_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 8:30 AM UTC",
+  "date_short": "9h",
+  "text": "I need the learning resources for the no code tools like softr and airtable. \n\nI am serious and ready to learn 🙏🏾",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Softr"
+},
+{
+  "type": "search_tweet",
+  "query": "Softr",
+  "tweet_url": "https://x.com/Tiamiyu85333169/status/2051936340611125682",
+  "tweet_id": "2051936340611125682",
+  "author": {
+    "fullname": "Hay-kay",
+    "username": "@Tiamiyu85333169",
+    "avatar": "https://pbs.twimg.com/profile_images/1956056903861014528/0cpidu1Y_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 8:05 AM UTC",
+  "date_short": "9h",
+  "text": "I would be glad if I could get these resources from you, sir..Softr, Noloco, and Airtable",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Softr"
+},
+{
+  "type": "search_tweet",
+  "query": "Kilo",
+  "tweet_url": "https://x.com/Ruhiulewis/status/2052086853700894916",
+  "tweet_id": "2052086853700894916",
+  "author": {
+    "fullname": "Ruhiulewis",
+    "username": "@Ruhiulewis",
+    "avatar": "https://pbs.twimg.com/profile_images/1681378660752711681/9tDro3K4_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:03 PM UTC",
+  "date_short": "2m",
+  "text": "Kilo saba😂😂",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Kilo"
+},
+{
+  "type": "search_tweet",
+  "query": "Kilo",
+  "tweet_url": "https://x.com/M_F_Nature/status/2052086676520923456",
+  "tweet_id": "2052086676520923456",
+  "author": {
+    "fullname": "Marta und Frqnk",
+    "username": "@M_F_Nature",
+    "avatar": "https://pbs.twimg.com/profile_images/1975688307670454272/8FND9XB2_bigger.jpg",
+    "verified": false,
+    "verified_type": null
+  },
+  "date": "May 6, 2026 · 6:02 PM UTC",
+  "date_short": "2m",
+  "text": "2 Kilo Schweinebauch.",
+  "hashtags": [],
+  "mentions": [],
+  "urls": [],
+  "media": [],
+  "stats": {
+    "comments": 0,
+    "retweets": 0,
+    "quotes": 0,
+    "likes": 0
+  },
+  "scrape_date": "2026-05-06T18:02:24.991183+00:00",
+  "search_query": "Kilo"
+}]

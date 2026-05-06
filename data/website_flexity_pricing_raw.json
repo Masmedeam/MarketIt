@@ -1,0 +1,98 @@
+[{
+  "url": "https://www.flexity.ai/pricing",
+  "crawl": {
+    "loadedUrl": "https://www.flexity.ai/pricing",
+    "loadedTime": "2026-05-06T19:04:41.140Z",
+    "referrerUrl": "https://www.flexity.ai/pricing",
+    "httpStatusCode": 200,
+    "depth": 0,
+    "contentType": "text/html; charset=utf-8"
+  },
+  "metadata": {
+    "canonicalUrl": "https://flexity.ai/pricing",
+    "title": "Pricing — AI App Builder Plans | Flexity.AI | Flexity.AI",
+    "description": "Start free with 50 AI generations/month. Pro at $20/mo for unlimited builds. Team at $49/mo for collaboration. No hidden fees, cancel anytime.",
+    "author": null,
+    "keywords": "AI app builder pricing,Flexity pricing,AI code generator cost,no-code builder pricing,Lovable alternative pricing",
+    "languageCode": "en",
+    "openGraph": [
+      {
+        "property": "og:title",
+        "content": "Pricing — Flexity.AI"
+      },
+      {
+        "property": "og:description",
+        "content": "Start free. Build unlimited with Pro. Simple, transparent pricing."
+      },
+      {
+        "property": "og:url",
+        "content": "https://flexity.ai/pricing"
+      },
+      {
+        "property": "og:image",
+        "content": "https://flexity.ai/og-image.png"
+      },
+      {
+        "property": "og:image:width",
+        "content": "1200"
+      },
+      {
+        "property": "og:image:height",
+        "content": "630"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Flexity.AI",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "url": "https://flexity.ai",
+        "description": "Build production-ready web apps by chatting with AI. Multi-model, live preview, one-click deploy.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free tier available"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "ratingCount": "1200"
+        }
+      }
+    ],
+    "headers": {
+      "access-control-allow-origin": "*",
+      "age": "1189051",
+      "cache-control": "public, max-age=0, must-revalidate",
+      "content-disposition": "inline",
+      "content-encoding": "br",
+      "content-type": "text/html; charset=utf-8",
+      "date": "Wed, 06 May 2026 19:04:40 GMT",
+      "etag": "W/\"c77dfff110080754e1787dddc2d81c19\"",
+      "permissions-policy": "camera=(), microphone=(), geolocation=()",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "server": "Vercel",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+      "x-content-type-options": "nosniff",
+      "x-frame-options": "SAMEORIGIN",
+      "x-matched-path": "/pricing",
+      "x-nextjs-prerender": "1",
+      "x-nextjs-stale-time": "300",
+      "x-vercel-cache": "HIT",
+      "x-vercel-id": "cle1::kzffr-1778094280674-c8aa2a23f768",
+      "x-firefox-spdy": "h2"
+    }
+  },
+  "screenshotUrl": null,
+  "text": "Pricing — AI App Builder Plans | Flexity.AI\nSimple, transparent pricing\nStart free. Scale as you grow. No hidden fees.\nFree\nPerfect for trying out Flexity.AI\n$0forever\nGet started free\nFree credits on sign-up\nAll AI models (GPT, Claude, Gemini)\nCloud sandboxes\nLive preview\nCode editor\nGitHub export\nMost popular\nPro\nFor builders who ship daily\n$20/month\n350 credits/month\nAll AI models + priority access\nBring your own API keys\nFaster sandboxes\nVersion history\nDeploy to custom domains\nPriority support\nTeam\nFor teams building together\n$49/user/month\nEverything in Pro\n1,200 credits/month\nTeam workspaces\nShared projects\nAdmin dashboard\nSSO & SAML\nAudit logs\nDedicated support\nNeed more credits?\nOne-time credit packs — no subscription required\nQuestions?\nWe're here to help. Reach out anytime.\nsupport@flexity.ai →",
+  "html": null,
+  "htmlUrl": null,
+  "markdown": "# Pricing — AI App Builder Plans | Flexity.AI\n\n## Simple, transparent pricing\n\nStart free. Scale as you grow. No hidden fees.\n\n### Free\n\nPerfect for trying out Flexity.AI\n\n$0forever\n\n[Get started free](https://www.flexity.ai/sign-in)\n\n*   Free credits on sign-up\n*   All AI models (GPT, Claude, Gemini)\n*   Cloud sandboxes\n*   Live preview\n*   Code editor\n*   GitHub export\n\nMost popular\n\n### Pro\n\nFor builders who ship daily\n\n$20/month\n\n*   350 credits/month\n*   All AI models + priority access\n*   Bring your own API keys\n*   Faster sandboxes\n*   Version history\n*   Deploy to custom domains\n*   Priority support\n\n### Team\n\nFor teams building together\n\n$49/user/month\n\n*   Everything in Pro\n*   1,200 credits/month\n*   Team workspaces\n*   Shared projects\n*   Admin dashboard\n*   SSO & SAML\n*   Audit logs\n*   Dedicated support\n\n## Need more credits?\n\nOne-time credit packs — no subscription required\n\n## Questions?\n\nWe're here to help. Reach out anytime.\n\n[support@flexity.ai →](mailto:support@flexity.ai)",
+  "debug": {
+    "requestHandlerMode": "browser"
+  }
+}]
